@@ -125,7 +125,7 @@ La cabecera y el pie de página están repetidos en cada HTML (17 archivos). Si 
 
 - Fotos en WebP, con una versión de 800 px y otra a tamaño completo (máximo 1600 px), usando `srcset` y `sizes`.
 - Iconos de apps en WebP al doble del tamaño mostrado.
-- Las imágenes para redes sociales (`og:image`) en JPG o PNG, a 1200×630. Cada app tiene la suya (`og-asistente-taxista-salou.jpg`, `og-placablava.jpg`, `og-placablava-ca.jpg` y `og-diveprelude.jpg`), compartida por todas sus páginas. Se generan a partir de una página HTML de 1200×630 con el mismo estilo de la web, capturada con Chrome sin interfaz:
+- Las imágenes para redes sociales (`og:image`) en JPG o PNG, a 1200×630. Cada app tiene la suya (`og-asistente-taxista-salou.jpg`, `og-placablava.jpg`, `og-placablava-ca.jpg` y `og-diveprelude.jpg`), compartida por todas sus páginas, y lo mismo cada ficha de `proyectos/` (`og-taxi-assistant.jpg`, `og-taxi-zone-mapper.jpg`, `og-cuestionarioapp.jpg`). Se generan a partir de una página HTML de 1200×630 con el mismo estilo de la web, capturada con Chrome sin interfaz:
 
   ```bash
   "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars --allow-file-access-from-files --window-size=1200,630 --screenshot=og.png plantilla.html
