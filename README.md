@@ -33,6 +33,7 @@ Web personal de Xavier Gómez: portfolio, trayectoria y páginas públicas de su
 │   ├── _middleware.js              Redirige fxavigomez-web.pages.dev al dominio propio
 │   └── api/contact.js              POST /api/contact: valida, comprueba Turnstile y envía con Resend
 ├── docs/DESIGN.md                  Sistema de diseño (colores, tipografía, espaciado, movimiento)
+├── scripts/version-assets.py      Pone la versión (?v=) a los enlaces de CSS y JS
 └── README.md
 ```
 
@@ -79,6 +80,16 @@ La clave pública de Turnstile (sitekey) está en `index.html`, en el atributo `
 `_headers` define la CSP. Si añades un recurso externo (script, imagen, fuente, iframe), hay que permitir su dominio en la directiva correspondiente o el navegador lo bloqueará. Ahora mismo solo se permiten Cloudflare Turnstile y Cloudflare Web Analytics; todo lo demás (fuentes, imágenes, insignias de las tiendas) se sirve desde el propio dominio. Los estilos solo pueden venir de archivos CSS: no uses `style="..."` ni bloques `<style>` en el HTML.
 
 ## Tareas habituales
+
+### Después de cambiar un CSS o un JS
+
+Cloudflare indica a los navegadores que guarden los archivos de `assets/` durante horas. Para que los visitantes reciban la versión nueva justo después de publicar, los enlaces llevan una versión calculada a partir del contenido del archivo (`/assets/home.css?v=d473073df8`). Antes de hacer commit, ejecuta:
+
+```bash
+python3 scripts/version-assets.py
+```
+
+Actualiza solo los enlaces de los archivos que han cambiado, en todas las páginas. Si lo olvidas, nada se rompe, pero quien ya haya visitado la web puede ver los estilos antiguos durante unas horas.
 
 ### Cambiar o añadir un texto de la portada
 
