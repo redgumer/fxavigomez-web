@@ -15,6 +15,7 @@ Web personal de Xavier Gómez: portfolio, trayectoria y páginas públicas de su
 ├── public/                         Todo lo que se publica en fxavigomez.es
 │   ├── index.html                  Portada (ES, CA, EN, TH)
 │   ├── 404.html                    Página de error propia (Cloudflare la sirve sola)
+│   ├── privacidad/                 Política de privacidad de la web (formulario, anti-bots, estadística)
 │   ├── asistente-taxista-salou/    Landing de la app + privacidad, términos y eliminación de cuenta
 │   ├── placablava/                 Landing + privacidad y condiciones en castellano
 │   │   └── ca/                     Las mismas páginas en catalán
@@ -106,7 +107,7 @@ Un cambio de texto no está terminado hasta que está en los cuatro idiomas.
 2. Cada página enlaza `base.css` y `app-pages.css`, y lleva el enlace "saltar al contenido" y `<main id="main">`.
 3. Añade la tarjeta en la sección de proyectos de `index.html` (y sus textos en `i18n.js`), el enlace en el pie de página, las URLs en `sitemap.xml` y la entrada en `llms.txt`.
 
-La cabecera y el pie de página están repetidos en cada HTML (12 archivos). Si cambias uno, cambia todos: por ejemplo, un enlace nuevo en el pie va en la portada, en las 10 páginas de apps y en `404.html`.
+La cabecera y el pie de página están repetidos en cada HTML (13 archivos). Si cambias uno, cambia todos: por ejemplo, un enlace nuevo en el pie va en la portada, en las 10 páginas de apps, en `privacidad/` y en `404.html`.
 
 ### Imágenes
 
@@ -116,11 +117,16 @@ La cabecera y el pie de página están repetidos en cada HTML (12 archivos). Si 
 
 Con `cwebp` (Homebrew): `cwebp -q 80 -resize 800 0 foto.jpg -o foto-800.webp`.
 
+### Privacidad
+
+`/privacidad/` describe lo que hace de verdad la web: el formulario reenvía el mensaje por correo (Resend) sin guardarlo, Turnstile verifica que es una persona y Cloudflare Web Analytics cuenta visitas sin cookies. Si añades algo que trate datos (cookies, un boletín, otro servicio externo), actualiza esa página y su fecha antes de publicarlo. El aviso corto junto al formulario está en `i18n.js` (`privacy` y `privacyLink`).
+
 ## Páginas públicas
 
 | Ruta | Contenido |
 |---|---|
 | `/` | Portada |
+| `/privacidad/` | Política de privacidad de la web |
 | `/asistente-taxista-salou/` | Información y soporte |
 | `/asistente-taxista-salou/privacidad/` | Política de privacidad |
 | `/asistente-taxista-salou/terminos/` | Condiciones del servicio |

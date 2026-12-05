@@ -302,6 +302,28 @@ body { background: var(--d-base); color: var(--d-text); }
   gap: 4px 16px;
 }
 .card--featured .stack { color: var(--d-muted); }
+/* Real screenshots rising from the bottom edge of the featured card */
+.card--featured { overflow: hidden; }
+.shots {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 16px;
+  height: 320px;
+  margin: 40px -40px -40px;
+  padding: 0 24px;
+  overflow: hidden;
+}
+.shot {
+  flex: none;
+  width: min(30%, 176px);
+  margin-top: 48px;
+  border: 4px solid var(--d-high);
+  border-radius: var(--r-2xl);
+  box-shadow: var(--shadow-dark);
+  background: var(--d-base);
+}
+.shot--main { margin-top: 8px; }
 
 /* ───────── Story ───────── */
 .story { position: relative; view-timeline: --story; }
@@ -479,7 +501,9 @@ body { background: var(--d-base); color: var(--d-text); }
 .field input:-webkit-autofill { -webkit-text-fill-color: var(--d-text); -webkit-box-shadow: 0 0 0 1000px var(--d-high) inset; caret-color: var(--d-text); }
 .turnstile { margin: 8px 0 24px; min-height: 65px; }
 .form-foot { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
-.form-note { max-width: 40ch; font-size: var(--fs-xs); line-height: var(--lh-xs); color: var(--d-muted); }
+.form-note { max-width: 48ch; font-size: var(--fs-xs); line-height: var(--lh-xs); color: var(--d-muted); }
+.form-note a { color: var(--d-text); text-underline-offset: .2em; text-decoration-color: rgba(227, 155, 91, .6); transition: color var(--t-fade) var(--ease); }
+.form-note a:hover { color: var(--accent); }
 .form-status { margin-top: 16px; font-size: var(--fs-sm); line-height: var(--lh-sm); color: var(--d-muted); }
 .form-status[data-state="ok"] { color: var(--d-text); }
 .form-status[data-state="error"] { color: var(--accent); }
@@ -551,6 +575,9 @@ body { background: var(--d-base); color: var(--d-text); }
   .body { font-size: var(--fs-base); line-height: var(--lh-base); }
   .card--b, .card--c, .card--d, .card--e { grid-column: 1 / -1; }
   .card, .card--featured { padding: 24px; }
+  .shots { height: 240px; margin: 32px -24px -24px; padding: 0 16px; gap: 12px; }
+  .shot { margin-top: 32px; border-radius: var(--r-xl); }
+  .shot--main { margin-top: 4px; }
   .timeline { grid-template-columns: 1fr; }
   .stop .time { margin-bottom: 16px; }
   .gallery { grid-template-columns: 1fr; grid-template-rows: 320px 240px 240px; }
@@ -619,6 +646,7 @@ body { background: var(--d-base); color: var(--d-text); }
 @keyframes draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes sink { from { opacity: 0; } to { opacity: .88; } }
 @keyframes photo-drift { from { translate: 0 -5%; } to { translate: 0 5%; } }
+@keyframes shot-rise { from { translate: 0 64px; } }
 @keyframes progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
 @supports (animation-timeline: view()) {
@@ -675,6 +703,10 @@ body { background: var(--d-base); color: var(--d-text); }
 
     /* Gallery photos move slightly inside their frames (not the diploma, its text must stay whole) */
     .photo:not(.award) img { scale: 1.12; animation: photo-drift linear both; animation-timeline: view(); }
+
+    /* Featured card: the screenshots rise into place */
+    .shot { animation: shot-rise linear both; animation-timeline: view(); animation-range: entry 0% cover 35%; }
+    .shot--main { animation-range: entry 0% cover 30%; }
 
     /* Technology: each skill line draws in accent */
     .skill::before {

@@ -27,6 +27,7 @@ La portada está disponible en castellano, catalán, inglés y tailandés (el id
 - [Contacto](https://fxavigomez.es/#contacto): Formulario de contacto privado. También es la vía de soporte de las apps.
 - [Instagram](https://www.instagram.com/fxavigomez/)
 - [YouTube](https://www.youtube.com/c/XaviGomezC)
+- [Política de privacidad de la web](https://fxavigomez.es/privacidad/): Qué datos trata el formulario de contacto, la verificación anti-bots y la estadística de visitas sin cookies.
 
 ## Asistente Taxista Salou: textos legales
 

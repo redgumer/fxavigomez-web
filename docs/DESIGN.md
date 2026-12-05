@@ -116,6 +116,7 @@ Con `prefers-reduced-motion: reduce` no hay ninguna de estas animaciones, ni las
 | Estado de proyecto | `.status`, `.status--live` | Cuadrado de 8 px; en acento si está publicada |
 | Cabecera | `.site-header` + `.bar` | Flotante, translúcida y redondeada; en móvil, menú a pantalla completa |
 | Enlace "saltar al contenido" | `.skip-link` | Obligatorio en todas las páginas |
+| Capturas de app | `.shots` + `.shot` | Capturas reales de la app, a 400 px de ancho en WebP, con marco de 4 px y radio de 24 px. Asoman por el borde inferior de la tarjeta destacada y suben al hacer scroll |
 
 ## Iconos
 

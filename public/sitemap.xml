@@ -83,4 +83,10 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://fxavigomez.es/placablava/condiciones/"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://fxavigomez.es/placablava/ca/condicions/"/>
   </url>
+  <url>
+    <loc>https://fxavigomez.es/privacidad/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>
