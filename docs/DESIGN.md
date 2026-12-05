@@ -105,6 +105,7 @@ Va en el bloque "Motion" de `home.css`. Salvo el vídeo de fondo del buceo, es s
 
 - Un velo de `#0C1B2B` al 75 % mantiene el contraste AA del texto encima, y los bordes superior e inferior se funden con el color del capítulo.
 - `.diving` usa `overflow: clip` y no `hidden`: con `hidden`, el vídeo dejaría de quedarse fijo.
+- `app.js` descarga el vídeo entero y lo reproduce desde memoria (`blob:`), porque Cloudflare Pages no atiende descargas parciales y sin ellas el navegador no puede saltar a un punto del vídeo. Por eso la CSP de `_headers` incluye `media-src 'self' blob:`.
 - Con `prefers-reduced-motion: reduce`, con el ahorro de datos activado o sin JavaScript, se ve la imagen fija `descenso-poster.webp`.
 
 El vídeo lo generó Veo (Google) a partir de un guion; el original y el recortado están en `media-src/`, que no se sube al repositorio. Para cambiarlo, codifícalo con un fotograma clave cada dos (si no, ir hacia atrás va a saltos):

@@ -86,7 +86,7 @@ La clave pública de Turnstile (sitekey) está en `index.html`, en el atributo `
 
 ### Política de seguridad
 
-`_headers` define la CSP. Si añades un recurso externo (script, imagen, fuente, iframe), hay que permitir su dominio en la directiva correspondiente o el navegador lo bloqueará. Ahora mismo solo se permiten Cloudflare Turnstile y Cloudflare Web Analytics; todo lo demás (fuentes, imágenes, insignias de las tiendas) se sirve desde el propio dominio. Los estilos solo pueden venir de archivos CSS: no uses `style="..."` ni bloques `<style>` en el HTML.
+`_headers` define la CSP. Si añades un recurso externo (script, imagen, fuente, iframe), hay que permitir su dominio en la directiva correspondiente o el navegador lo bloqueará. Ahora mismo solo se permiten Cloudflare Turnstile y Cloudflare Web Analytics; todo lo demás (fuentes, imágenes, insignias de las tiendas, el vídeo) se sirve desde el propio dominio. El vídeo de fondo del buceo se reproduce desde memoria, por eso `media-src` permite también `blob:`. Los estilos solo pueden venir de archivos CSS: no uses `style="..."` ni bloques `<style>` en el HTML.
 
 ## Tareas habituales
 

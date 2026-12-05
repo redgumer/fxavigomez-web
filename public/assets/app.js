@@ -76,7 +76,13 @@
       diveVideo.addEventListener('loadedmetadata',onScroll);
       new IntersectionObserver(([entry])=>{
         if(entry.isIntersecting){
-          if(!diveVideo.getAttribute('src')){diveVideo.src=diveVideo.dataset.src;diveVideo.preload='auto';diveVideo.load()}
+          if(!diveVideo.dataset.loading){
+            /* Downloaded whole and played from memory: Cloudflare Pages ignores byte ranges, and without them the browser cannot seek */
+            diveVideo.dataset.loading='1';
+            fetch(diveVideo.dataset.src).then(r=>{if(!r.ok)throw new Error(r.status);return r.blob()})
+              .then(b=>{diveVideo.src=URL.createObjectURL(b)})
+              .catch(err=>{console.warn('Diving video not loaded',err)});
+          }
           if(!listening){listening=true;window.addEventListener('scroll',onScroll,{passive:true});onScroll()}
         }else if(listening){listening=false;window.removeEventListener('scroll',onScroll)}
       },{rootMargin:'100% 0px'}).observe(diving);
