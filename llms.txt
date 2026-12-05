@@ -1,41 +1,40 @@
 # Xavier Gómez
 
-> Web personal de Xavier Gómez sobre trayectoria, tecnología, desarrollo de software y proyectos propios.
+> Web personal de Xavier Gómez, estudiante de Ingeniería Informática en la Universitat Rovira i Virgili (URV) y desarrollador de apps para Android e iOS. Incluye sus proyectos, su trayectoria y las páginas públicas de sus aplicaciones.
 
-La página principal reúne información pública sobre Xavier Gómez, su experiencia profesional, sus estudios de Ingeniería Informática, su etapa en el buceo profesional y los proyectos digitales que desarrolla.
+La portada está disponible en castellano, catalán, inglés y tailandés (el idioma se cambia en la propia página; la URL es la misma). Las páginas de PlacaBlava existen en castellano y en catalán.
 
-## Página principal
+## Portada
 
-- [Xavier Gómez](https://fxavigomez.es/): Perfil personal, trayectoria, tecnología y proyectos.
+- [Xavier Gómez](https://fxavigomez.es/): Presentación, proyectos, trayectoria, tecnología y contacto.
 
-## Proyectos destacados
+## Proyectos
 
-- [Asistente Taxista Salou](https://fxavigomez.es/asistente-taxista-salou/): Web pública oficial, soporte y acceso a la información legal de la aplicación.
-- [Asistente Taxista Salou en Google Play](https://play.google.com/store/apps/details?id=com.taxisalou.app): Aplicación Android publicada para consultas y utilidades del trabajo diario del taxi.
-- [Asistente Taxista Salou en App Store](https://apps.apple.com/es/app/asistente-taxista-salou/id6821425402): Versión para iPhone y iPad publicada en la App Store.
-- [PlacaBlava](https://fxavigomez.es/placablava/): App en pruebas que lee la matrícula azul de taxis y VTC en Cataluña y ayuda a comprobar su autorización en el registro oficial. Información, privacidad y condiciones.
-- [Proyectos de desarrollo](https://fxavigomez.es/#proyectos): Selección de aplicaciones Android y iOS, herramientas y proyectos web.
-- [Tecnología](https://fxavigomez.es/#tecnologia): Áreas y herramientas de desarrollo con las que trabaja actualmente.
+- [Asistente Taxista Salou](https://fxavigomez.es/asistente-taxista-salou/): App publicada para Android, iPhone y iPad con consultas y herramientas para taxistas de Salou y su entorno. Aplicación independiente y no oficial. Información, soporte y textos legales.
+- [Asistente Taxista Salou en Google Play](https://play.google.com/store/apps/details?id=com.taxisalou.app)
+- [Asistente Taxista Salou en App Store](https://apps.apple.com/es/app/asistente-taxista-salou/id6821425402)
+- [PlacaBlava](https://fxavigomez.es/placablava/): App en pruebas, todavía no publicada en las tiendas. Lee la matrícula azul de taxis y VTC en Cataluña y ayuda a comprobar en el registro oficial si tienen autorización en vigor. Aplicación independiente y no oficial.
+- [Todos los proyectos](https://fxavigomez.es/#proyectos): También Taxi Assistant y Taxi Zone Mapper (Android) y CuestionarioApp (Windows).
 
 ## Trayectoria
 
-- [Sobre mí](https://fxavigomez.es/#sobre-mi): Recorrido personal y profesional.
-- [Etapa de buceo profesional](https://fxavigomez.es/#ssi): Experiencia formando profesionales e instructores de buceo.
-- [Presente](https://fxavigomez.es/#presente): Regreso al desarrollo de software y estudios de Ingeniería Informática.
+- [Sobre mí](https://fxavigomez.es/#sobre-mi): Recorrido personal y profesional, de Cambrils a la informática, y el presente.
+- [Etapa de buceo profesional](https://fxavigomez.es/#ssi): Siete años en Tailandia, donde convirtió el buceo en su profesión y en 2016 alcanzó el nivel de SSI Instructor Trainer; premio Instructor Trainer of the Year de SSI en 2017 y 2018.
+- [Tecnología](https://fxavigomez.es/#tecnologia): Android y Kotlin, Swift y SwiftUI, web y Git.
 
 ## Contacto y perfiles públicos
 
-- [Contacto](https://fxavigomez.es/#contacto): Formulario de contacto privado.
-- [Instagram](https://www.instagram.com/fxavigomez/): Perfil público.
-- [YouTube](https://www.youtube.com/c/XaviGomezC): Canal público.
+- [Contacto](https://fxavigomez.es/#contacto): Formulario de contacto privado. También es la vía de soporte de las apps.
+- [Instagram](https://www.instagram.com/fxavigomez/)
+- [YouTube](https://www.youtube.com/c/XaviGomezC)
 
-## Asistente Taxista Salou
+## Asistente Taxista Salou: textos legales
 
 - [Política de privacidad](https://fxavigomez.es/asistente-taxista-salou/privacidad/)
 - [Condiciones del servicio](https://fxavigomez.es/asistente-taxista-salou/terminos/)
 - [Eliminación de cuenta](https://fxavigomez.es/asistente-taxista-salou/eliminar-cuenta/)
 
-## PlacaBlava
+## PlacaBlava: información y textos legales
 
 - [Información (castellano)](https://fxavigomez.es/placablava/) · [Informació (català)](https://fxavigomez.es/placablava/ca/)
 - [Política de privacidad](https://fxavigomez.es/placablava/privacidad/) · [Política de privacitat](https://fxavigomez.es/placablava/ca/privacitat/)
@@ -43,4 +42,4 @@ La página principal reúne información pública sobre Xavier Gómez, su experi
 
 ## Notas para agentes
 
-El contenido canónico del sitio es https://fxavigomez.es/. Las secciones con fragmentos (#) forman parte de la misma página y no son documentos independientes.
+El contenido canónico del sitio es https://fxavigomez.es/. Las secciones con fragmentos (#) forman parte de la misma página y no son documentos independientes. Ninguna de las apps está afiliada a administraciones públicas, asociaciones ni empresas del sector del taxi o VTC.
