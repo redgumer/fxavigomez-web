@@ -356,7 +356,22 @@ body { background: var(--d-base); color: var(--d-text); }
 .present .lead { font-size: var(--fs-xl); line-height: var(--lh-xl); margin-bottom: 16px; }
 
 /* ───────── Diving chapter ───────── */
-.diving { background: var(--sea-base); color: var(--d-text); overflow: hidden; }
+.diving { background: var(--sea-base); color: var(--d-text); overflow: clip; }
+/* Background dive: a video that follows the scroll behind the whole chapter.
+   The stage sticks to the screen while the chapter scrolls past (overflow: clip on
+   .diving keeps sticky working); a deep sea veil keeps the text readable, and the
+   top and bottom edges fade into the chapter colour. app.js moves the video. */
+.dive-bg { position: absolute; inset: 0; z-index: -2; pointer-events: none; }
+.dive-bg__stage { position: sticky; top: 0; height: 100vh; height: 100dvh; overflow: hidden; }
+.dive-bg video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.dive-bg__stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, var(--sea-base), rgba(12, 27, 43, 0) 18%, rgba(12, 27, 43, 0) 82%, var(--sea-base)),
+    rgba(12, 27, 43, .75);
+}
 .diving .body { color: var(--sea-muted); }
 .diving .split { margin-bottom: 80px; }
 .diving .lead { margin-bottom: 24px; }

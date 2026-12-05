@@ -31,6 +31,7 @@ Web personal de Xavier Gómez: portfolio, trayectoria y páginas públicas de su
 │   │   ├── i18n.js                 Textos de la portada en los cuatro idiomas
 │   │   ├── app.js                  Comportamiento de la portada (idioma, menú, formulario…)
 │   │   ├── fonts/                  Manrope y Noto Sans Thai (WOFF2)
+│   │   ├── video/                  Vídeo de fondo del capítulo de buceo y su imagen fija
 │   │   └── images/                 Fotos, iconos, logos e insignias de las tiendas
 │   ├── _headers                    Cabeceras HTTP: política de seguridad (CSP), HSTS, etc.
 │   ├── robots.txt, sitemap.xml     Indexación
@@ -39,7 +40,9 @@ Web personal de Xavier Gómez: portfolio, trayectoria y páginas públicas de su
 │   ├── _middleware.js              Redirige fxavigomez-web.pages.dev al dominio propio
 │   └── api/contact.js              POST /api/contact: valida, comprueba Turnstile y envía con Resend
 ├── docs/DESIGN.md                  Sistema de diseño (colores, tipografía, espaciado, movimiento)
+├── media-src/                      Originales de vídeo (no se suben al repositorio, ver .gitignore)
 ├── scripts/version-assets.py      Pone la versión (?v=) a los enlaces de CSS y JS
+├── scripts/serve.py               Servidor local como Cloudflare (cabeceras, 404, descargas parciales)
 └── README.md
 ```
 
@@ -51,7 +54,7 @@ No hace falta instalar nada. Desde la raíz del repositorio:
 python3 -m http.server 8787 --directory public
 ```
 
-y abre http://localhost:8787. Las rutas son absolutas (`/assets/...`), así que hay que servir la carpeta `public/`, no abrir los archivos con doble clic. Este servidor no aplica `_headers`, así que no detecta problemas de la política de seguridad.
+y abre http://localhost:8787. Las rutas son absolutas (`/assets/...`), así que hay que servir la carpeta `public/`, no abrir los archivos con doble clic. Este servidor no aplica `_headers` ni admite descargas parciales, así que no detecta problemas de la política de seguridad y el vídeo de fondo del buceo no avanza con el scroll. Para probar eso, usa `python3 scripts/serve.py 8788`, que aplica `_headers`, sirve la página 404 y admite descargas parciales como Cloudflare.
 
 En local el formulario no envía mensajes: Turnstile solo funciona en los dominios autorizados y `/api/contact` necesita el entorno de Cloudflare.
 

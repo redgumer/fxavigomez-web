@@ -86,7 +86,7 @@ Degradado de texto de izquierda a derecha: `#F5F3EE` → `#A8A296` sobre oscuro,
 
 ### Animación ligada al scroll
 
-Va en el bloque "Motion" de `home.css`. Es solo CSS (`animation-timeline: scroll()` / `view()`), sin JavaScript ni librerías. Está dentro de `@supports (animation-timeline: view())`: en los navegadores que no lo soportan, la página se ve estática y completa.
+Va en el bloque "Motion" de `home.css`. Salvo el vídeo de fondo del buceo, es solo CSS (`animation-timeline: scroll()` / `view()`), sin JavaScript ni librerías. Está dentro de `@supports (animation-timeline: view())`: en los navegadores que no lo soportan, la página se ve estática y completa.
 
 | Efecto | Dónde |
 |---|---|
@@ -94,9 +94,24 @@ Va en el bloque "Motion" de `home.css`. Es solo CSS (`animation-timeline: scroll
 | La foto de portada baja más despacio que la página y el texto se eleva y se desvanece | Portada |
 | La línea de cada etapa se dibuja al llegar (en escritorio, de izquierda a derecha como una sola línea) | Historia |
 | La página "se hunde": la sección se tiñe de `#0C1B2B` mientras sale, y el capítulo de buceo empieza sin corte | Historia → buceo |
+| De fondo, un buceador baja de la superficie a la arena al ritmo del scroll (hacia arriba, vuelve a subir), bajo un velo azul | Buceo |
 | Burbujas que suben lentamente (decorativas, `aria-hidden`) | Buceo |
 | Las fotos se desplazan un poco dentro del marco, salvo el diploma | Galería |
 | La línea de cada área se dibuja en acento | Tecnología |
+
+### Vídeo de fondo del capítulo de buceo
+
+`.dive-bg`, dentro de la sección `#ssi` de `index.html`, con sus estilos en `home.css` y su comportamiento en `app.js`. El vídeo queda fijo en pantalla mientras pasa el capítulo y no se reproduce solo: `app.js` lo mueve al punto que corresponde según lo que se ha bajado dentro de la sección. Es decorativo (`aria-hidden`), sin sonido ni controles, y solo se descarga cuando el capítulo está cerca.
+
+- Un velo de `#0C1B2B` al 75 % mantiene el contraste AA del texto encima, y los bordes superior e inferior se funden con el color del capítulo.
+- `.diving` usa `overflow: clip` y no `hidden`: con `hidden`, el vídeo dejaría de quedarse fijo.
+- Con `prefers-reduced-motion: reduce`, con el ahorro de datos activado o sin JavaScript, se ve la imagen fija `descenso-poster.webp`.
+
+El vídeo lo generó Veo (Google) a partir de un guion; el original y el recortado están en `media-src/`, que no se sube al repositorio. Para cambiarlo, codifícalo con un fotograma clave cada dos (si no, ir hacia atrás va a saltos):
+
+```bash
+ffmpeg -i original.mp4 -an -c:v libx264 -profile:v high -preset slow -crf 28 -g 2 -keyint_min 2 -sc_threshold 0 -pix_fmt yuv420p -movflags +faststart public/assets/video/descenso.mp4
+```
 
 Además, al cargar, los elementos de la portada entran escalonados (80 ms entre ellos) y las tarjetas de proyectos aparecen una tras otra.
 

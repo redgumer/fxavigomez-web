@@ -56,6 +56,32 @@
       document.querySelectorAll('.reveal').forEach(el=>el.classList.add('is-visible'));
     }
 
+    /* Diving chapter background: the diver descends as the chapter scrolls past.
+       The video only loads when the chapter is near, and stays a still frame with
+       reduced motion or data saver. */
+    const diving=document.getElementById('ssi'),diveVideo=diving&&diving.querySelector('.dive-bg video');
+    const saveData=navigator.connection&&navigator.connection.saveData;
+    if(diveVideo&&'IntersectionObserver' in window&&!saveData&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      let target=0,current=0,ticking=false,listening=false;
+      const progress=()=>{const r=diving.getBoundingClientRect(),run=r.height-window.innerHeight;return run>0?Math.min(1,Math.max(0,-r.top/run)):0};
+      function step(){
+        if(!diveVideo.duration){ticking=false;return}
+        if(diveVideo.seeking){requestAnimationFrame(step);return}
+        current+=(target-current)*.25;
+        if(Math.abs(target-current)<.001)current=target;
+        diveVideo.currentTime=current*(diveVideo.duration-.05);
+        if(current!==target)requestAnimationFrame(step);else ticking=false;
+      }
+      const onScroll=()=>{target=progress();if(!ticking){ticking=true;requestAnimationFrame(step)}};
+      diveVideo.addEventListener('loadedmetadata',onScroll);
+      new IntersectionObserver(([entry])=>{
+        if(entry.isIntersecting){
+          if(!diveVideo.getAttribute('src')){diveVideo.src=diveVideo.dataset.src;diveVideo.preload='auto';diveVideo.load()}
+          if(!listening){listening=true;window.addEventListener('scroll',onScroll,{passive:true});onScroll()}
+        }else if(listening){listening=false;window.removeEventListener('scroll',onScroll)}
+      },{rootMargin:'100% 0px'}).observe(diving);
+    }
+
     /* Lightbox */
     const lb=document.getElementById('lightbox'),lbImg=lb.querySelector('img'),lbClose=lb.querySelector('button');
     document.querySelectorAll('.photo button').forEach(btn=>btn.addEventListener('click',()=>{
