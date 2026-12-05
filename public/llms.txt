@@ -14,12 +14,16 @@ La portada está disponible en castellano, catalán, inglés y tailandés (el id
 - [Asistente Taxista Salou en Google Play](https://play.google.com/store/apps/details?id=com.taxisalou.app)
 - [Asistente Taxista Salou en App Store](https://apps.apple.com/es/app/asistente-taxista-salou/id6821425402)
 - [PlacaBlava](https://fxavigomez.es/placablava/): App en pruebas, todavía no publicada en las tiendas. Lee la matrícula azul de taxis y VTC en Cataluña y ayuda a comprobar en el registro oficial si tienen autorización en vigor. Aplicación independiente y no oficial.
-- [Todos los proyectos](https://fxavigomez.es/#proyectos): También Taxi Assistant y Taxi Zone Mapper (Android) y CuestionarioApp (Windows).
+- [DivePrelude](https://fxavigomez.es/proyectos/diveprelude/): App Android en desarrollo para preparar inmersiones: catálogo de puntos de buceo de Koh Tao (Tailandia) con mapa, fichas y uso sin conexión. Nace de sus años como instructor de buceo. Todavía no está en las tiendas.
+- [Taxi Assistant](https://fxavigomez.es/proyectos/taxi-assistant/): Herramienta Android personal para el día a día del taxi (lectura de pantalla con OCR, recomendaciones, voz y rutas).
+- [Taxi Zone Mapper](https://fxavigomez.es/proyectos/taxi-zone-mapper/): Utilidad Android para grabar zonas con GPS y exportarlas en CSV.
+- [CuestionarioApp](https://fxavigomez.es/proyectos/cuestionarioapp/): App de escritorio para Windows (C# y SQLite) para estudiar con preguntas tipo test.
+- [Todos los proyectos](https://fxavigomez.es/#proyectos)
 
 ## Trayectoria
 
 - [Sobre mí](https://fxavigomez.es/#sobre-mi): Recorrido personal y profesional, de Cambrils a la informática, y el presente.
-- [Etapa de buceo profesional](https://fxavigomez.es/#ssi): Siete años en Tailandia, donde convirtió el buceo en su profesión y en 2016 alcanzó el nivel de SSI Instructor Trainer; premio Instructor Trainer of the Year de SSI en 2017 y 2018.
+- [Etapa de buceo profesional](https://fxavigomez.es/#ssi): Siete años en Tailandia, donde convirtió el buceo en su profesión y en 2016 alcanzó el nivel de SSI Instructor Trainer; premio Instructor Trainer of the Year de SSI en 2017 y 2018. Esa experiencia es el origen de DivePrelude.
 - [Tecnología](https://fxavigomez.es/#tecnologia): Android y Kotlin, Swift y SwiftUI, web y Git.
 
 ## Contacto y perfiles públicos

@@ -3,6 +3,10 @@
    Elements use data-i18n="key" for text and data-i18n-aria="key" for aria-label. */
 window.I18N = {
   es: {
+    inDev: "En desarrollo",
+    divePrelude: "App Android para preparar inmersiones: un mapa con los puntos de buceo y fichas con profundidad, dificultad, acceso, fauna y riesgos. Empieza con 48 puntos de Koh Tao, en Tailandia.",
+    projectLink: "Ver la ficha del proyecto",
+    ssiApp: "Hoy esa experiencia vuelve en forma de app.",
     navAbout: "Sobre mí",
     navProjects: "Proyectos",
     navTech: "Tecnología",
@@ -102,6 +106,10 @@ window.I18N = {
     errFix: "Revisa los campos marcados."
   },
   ca: {
+    inDev: "En desenvolupament",
+    divePrelude: "App Android per preparar immersions: un mapa amb els punts de busseig i fitxes amb profunditat, dificultat, accés, fauna i riscos. Comença amb 48 punts de Koh Tao, a Tailàndia.",
+    projectLink: "Veure la fitxa del projecte",
+    ssiApp: "Avui aquesta experiència torna en forma d’app.",
     navAbout: "Sobre mi",
     navProjects: "Projectes",
     navTech: "Tecnologia",
@@ -201,6 +209,10 @@ window.I18N = {
     errFix: "Revisa els camps marcats."
   },
   en: {
+    inDev: "In development",
+    divePrelude: "Android app to plan dives: a map of dive sites and site guides with depth, difficulty, access, marine life and hazards. It starts with 48 sites in Koh Tao, Thailand.",
+    projectLink: "See the project page",
+    ssiApp: "Today that experience comes back as an app.",
     navAbout: "About me",
     navProjects: "Projects",
     navTech: "Technology",
@@ -300,6 +312,10 @@ window.I18N = {
     errFix: "Check the highlighted fields."
   },
   th: {
+    inDev: "กำลังพัฒนา",
+    divePrelude: "แอป Android สำหรับเตรียมการดำน้ำ: แผนที่จุดดำน้ำและข้อมูลแต่ละจุด ทั้งความลึก ระดับความยาก การเดินทาง สัตว์ทะเล และความเสี่ยง เริ่มต้นด้วย 48 จุดที่เกาะเต่า ประเทศไทย",
+    projectLink: "ดูรายละเอียดโครงการ",
+    ssiApp: "วันนี้ประสบการณ์นั้นกลับมาในรูปแบบแอป",
     navAbout: "เกี่ยวกับผม",
     navProjects: "โปรเจกต์",
     navTech: "เทคโนโลยี",

@@ -19,6 +19,11 @@ Web personal de Xavier Gómez: portfolio, trayectoria y páginas públicas de su
 │   ├── asistente-taxista-salou/    Landing de la app + privacidad, términos y eliminación de cuenta
 │   ├── placablava/                 Landing + privacidad y condiciones en castellano
 │   │   └── ca/                     Las mismas páginas en catalán
+│   ├── proyectos/                  Fichas de los proyectos sin página propia de app
+│   │   ├── diveprelude/            App de buceo (en desarrollo)
+│   │   ├── taxi-assistant/
+│   │   ├── taxi-zone-mapper/
+│   │   └── cuestionarioapp/
 │   ├── assets/
 │   │   ├── base.css                Tokens de diseño y estilos comunes, incluido el pie de página
 │   │   ├── home.css                Estilos de la portada
@@ -107,13 +112,17 @@ Un cambio de texto no está terminado hasta que está en los cuatro idiomas.
 2. Cada página enlaza `base.css` y `app-pages.css`, y lleva el enlace "saltar al contenido" y `<main id="main">`.
 3. Añade la tarjeta en la sección de proyectos de `index.html` (y sus textos en `i18n.js`), el enlace en el pie de página, las URLs en `sitemap.xml` y la entrada en `llms.txt`.
 
-La cabecera y el pie de página están repetidos en cada HTML (13 archivos). Si cambias uno, cambia todos: por ejemplo, un enlace nuevo en el pie va en la portada, en las 10 páginas de apps, en `privacidad/` y en `404.html`.
+### Añadir la ficha de un proyecto
+
+Para un proyecto que todavía no tiene web propia (en desarrollo, de uso personal o de la universidad), copia una carpeta de `public/proyectos/` y adapta el contenido. La ficha cuenta qué es, por qué existe, cómo está hecha (bloque `.facts`) y en qué estado está, con capturas reales si las hay (`.project-shots`). Usa datos sacados del propio repositorio del proyecto: no inventes cifras ni funciones. Después, enlázala desde su tarjeta de la portada (`data-i18n="projectLink"`), el pie de página, `sitemap.xml` y `llms.txt`. Si el icono del proyecto tiene que viajar de la tarjeta a la ficha, añade su selector de `view-transition-name` en `base.css`.
+
+La cabecera y el pie de página están repetidos en cada HTML (17 archivos). Si cambias uno, cambia todos: por ejemplo, un enlace nuevo en el pie va en la portada, en las 10 páginas de apps, en las 4 fichas de `proyectos/`, en `privacidad/` y en `404.html`.
 
 ### Imágenes
 
 - Fotos en WebP, con una versión de 800 px y otra a tamaño completo (máximo 1600 px), usando `srcset` y `sizes`.
 - Iconos de apps en WebP al doble del tamaño mostrado.
-- Las imágenes para redes sociales (`og:image`) en JPG o PNG, a 1200×630. Cada app tiene la suya (`og-asistente-taxista-salou.jpg`, `og-placablava.jpg` y `og-placablava-ca.jpg`), compartida por todas sus páginas. Se generan a partir de una página HTML de 1200×630 con el mismo estilo de la web, capturada con Chrome sin interfaz:
+- Las imágenes para redes sociales (`og:image`) en JPG o PNG, a 1200×630. Cada app tiene la suya (`og-asistente-taxista-salou.jpg`, `og-placablava.jpg`, `og-placablava-ca.jpg` y `og-diveprelude.jpg`), compartida por todas sus páginas. Se generan a partir de una página HTML de 1200×630 con el mismo estilo de la web, capturada con Chrome sin interfaz:
 
   ```bash
   "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars --allow-file-access-from-files --window-size=1200,630 --screenshot=og.png plantilla.html
@@ -143,5 +152,7 @@ Con `cwebp` (Homebrew): `cwebp -q 80 -resize 800 0 foto.jpg -o foto-800.webp`.
 | `/placablava/` · `/placablava/ca/` | Información (castellano · catalán) |
 | `/placablava/privacidad/` · `/placablava/ca/privacitat/` | Privacidad |
 | `/placablava/condiciones/` · `/placablava/ca/condicions/` | Condiciones de uso |
+| `/proyectos/diveprelude/` | Ficha de DivePrelude (app de buceo en desarrollo) |
+| `/proyectos/taxi-assistant/` · `/proyectos/taxi-zone-mapper/` · `/proyectos/cuestionarioapp/` | Fichas del resto de proyectos |
 
 Los textos legales de Asistente Taxista Salou se migraron de las páginas antiguas de Firebase Hosting. Firebase sigue siendo infraestructura técnica de la app; fxavigomez.es es su identidad pública.

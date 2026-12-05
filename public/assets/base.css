@@ -203,6 +203,9 @@ p { text-wrap: pretty; }
 /* The same app icon on the home page and on its own page morphs between both */
 img[src*="asistente-taxista-salou-logo"] { view-transition-name: app-taxi-salou; }
 img[src*="placablava-icon"] { view-transition-name: app-placablava; }
+img[src*="diveprelude-icon"] { view-transition-name: app-diveprelude; }
+img[src*="taxi-assistant-icon"] { view-transition-name: app-taxi-assistant; }
+img[src*="taxi-zone-mapper-icon"] { view-transition-name: app-taxi-zone-mapper; }
 
 /* Scroll reveal */
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity 700ms var(--ease), transform 700ms var(--ease); }

@@ -102,7 +102,7 @@ Además, al cargar, los elementos de la portada entran escalonados (80 ms entre 
 
 ### Transiciones entre páginas
 
-`base.css` activa `@view-transition` para navegar entre la portada y las páginas de apps. La cabecera se mantiene en su sitio, y el icono de la app pasa de la tarjeta de la portada a la página de la app. Para eso, cada página tiene que tener como mucho una imagen de cada icono. Si una app nueva necesita el mismo efecto, añade su selector junto a los de `app-taxi-salou` y `app-placablava`.
+`base.css` activa `@view-transition` para navegar entre la portada y las páginas de apps. La cabecera se mantiene en su sitio, y el icono de la app pasa de la tarjeta de la portada a la página de la app. Para eso, cada página tiene que tener como mucho una imagen de cada icono. Lo mismo pasa con los iconos de las fichas de `proyectos/` (`app-diveprelude`, `app-taxi-assistant`, `app-taxi-zone-mapper`). Si una app nueva necesita el mismo efecto, añade su selector junto a los demás.
 
 Con `prefers-reduced-motion: reduce` no hay ninguna de estas animaciones, ni las transiciones entre páginas.
 
@@ -116,6 +116,9 @@ Con `prefers-reduced-motion: reduce` no hay ninguna de estas animaciones, ni las
 | Estado de proyecto | `.status`, `.status--live` | Cuadrado de 8 px; en acento si está publicada |
 | Cabecera | `.site-header` + `.bar` | Flotante, translúcida y redondeada; en móvil, menú a pantalla completa |
 | Enlace "saltar al contenido" | `.skip-link` | Obligatorio en todas las páginas |
+| Capturas en una ficha | `.project-shots` | Fila de capturas reales (WebP de 400 px) en las fichas de `proyectos/`; en móvil se reducen y se juntan |
+| Datos de un proyecto | `.facts` | Lista de pares término y valor (tecnología, estado, fechas) en las fichas |
+| Navegación entre fichas | `.project-nav` | Vuelta a la sección de proyectos de la portada |
 | Capturas de app | `.shots` + `.shot` | Capturas reales de la app, a 400 px de ancho en WebP, con marco de 4 px y radio de 24 px. Asoman por el borde inferior de la tarjeta destacada y suben al hacer scroll |
 
 ## Iconos

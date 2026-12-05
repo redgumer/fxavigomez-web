@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taxi Assistant · App Android para el trabajo diario del taxi</title>
+  <meta name="description" content="Taxi Assistant es una app Android personal para el trabajo diario del taxi: lee la pantalla con OCR, la combina con GPS, vuelos, trenes e histórico y recomienda dónde esperar.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+  <meta name="theme-color" content="#14120F">
+  <link rel="canonical" href="https://fxavigomez.es/proyectos/taxi-assistant/">
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/images/favicon-64.png">
+  <link rel="preload" as="font" href="/assets/fonts/manrope-latin-wght-normal.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/base.css?v=202ee271b6">
+  <link rel="stylesheet" href="/assets/app-pages.css?v=7e7e405126">
+  <meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Xavier Gómez">
+  <meta property="og:title" content="Taxi Assistant — proyecto de Xavier Gómez"><meta property="og:description" content="Taxi Assistant es una app Android personal para el trabajo diario del taxi: lee la pantalla con OCR, la combina con GPS, vuelos, trenes e histórico y recomienda dónde esperar."><meta property="og:url" content="https://fxavigomez.es/proyectos/taxi-assistant/"><meta property="og:image" content="https://fxavigomez.es/assets/images/og-xavier.jpg"><meta property="og:image:alt" content="Xavier Gómez">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://fxavigomez.es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Proyectos",
+        "item": "https://fxavigomez.es/#proyectos"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Taxi Assistant",
+        "item": "https://fxavigomez.es/proyectos/taxi-assistant/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header"><div class="site-header__inner"><a class="brand" href="/" aria-label="Volver a fxavigomez.es"><img src="/assets/images/redgumer-logo-96.webp" alt="" width="44" height="44">Xavier Gómez</a><nav class="site-nav" aria-label="Navegación principal"><a href="/">Web personal</a><a href="/#proyectos">Proyectos</a><a href="/#contacto">Contacto</a></nav></div></header>
+  <main id="main">
+    <section class="hero">
+      <div class="hero__inner">
+        <div>
+          <div class="eyebrow">Proyecto · Uso personal</div>
+          <h1>Taxi Assistant</h1>
+          <p class="hero__lead">Una app Android que uso como herramienta propia en el día a día del taxi. Registra lo que aparece en pantalla, lo combina con el GPS, los vuelos, los trenes y el histórico, y propone dónde conviene esperar.</p>
+        </div>
+        <img class="app-logo" src="/assets/images/taxi-assistant-icon.svg" alt="Icono de Taxi Assistant" width="512" height="512">
+      </div>
+    </section>
+
+    <section class="content" aria-labelledby="sobre">
+      <div class="intro-grid">
+        <div>
+          <div class="section-label">Qué resuelve</div>
+          <h2 class="section-title" id="sobre">Decidir con datos, no a ojo.</h2>
+        </div>
+        <div class="prose">
+          <p>En el taxi, cada decisión de dónde esperar cuenta. Taxi Assistant convierte la información que ya tengo delante, la de la pantalla y la de mi posición, en un registro ordenado y en una recomendación concreta.</p><p>Con el tiempo, ese registro se ha convertido en un histórico propio de demanda por zona, día y franja horaria, que la app usa para afinar sus propuestas.</p>
+        </div>
+      </div>
+
+      <ol class="steps" aria-label="Qué hace"><li><h3>Lee la pantalla</h3><p>Reconocimiento de texto (OCR) para registrar posiciones, colas y paradas sin escribir nada a mano.</p></li><li><h3>Recomienda dónde esperar</h3><p>Un motor que pondera la presión de cada zona, los vuelos que llegan, los trenes de Renfe y el histórico, y lo cuenta por voz.</p></li><li><h3>Guarda y recupera todo</h3><p>Histórico local con copias de seguridad completas en Google Drive y restauración desde un archivo.</p></li></ol>
+
+      <div class="facts"><div><h2>Cómo está hecha</h2><ul><li><strong>Kotlin</strong> nativo para Android.</li><li><strong>ML Kit</strong> para el reconocimiento de texto en el propio móvil.</li><li><strong>Room</strong> para el histórico local.</li><li><strong>GPS y Google Routes</strong> para validar la posición y los desplazamientos.</li><li><strong>Google Drive</strong> para las copias de seguridad.</li></ul></div><div><h2>Estado</h2><ul><li>Desarrollada entre abril y agosto de 2026, con más de 280 cambios en el repositorio.</li><li>Herramienta personal: no está publicada en las tiendas.</li><li>Pruebas automáticas solo en emulador, para no tocar nunca los datos reales del móvil.</li></ul></div></div>
+
+      <aside class="support" aria-labelledby="contacto-proyecto">
+        <h2 id="contacto-proyecto">¿Quieres saber más?</h2>
+        <p>Si te interesa el proyecto o quieres comentar algo, escríbeme desde el formulario de contacto. Indica «Taxi Assistant» en el asunto.</p>
+        <a class="button" href="/#contacto">Ir al formulario de contacto</a>
+      </aside>
+
+      <nav class="project-nav" aria-label="Más proyectos"><a href="/#proyectos">← Todos los proyectos</a></nav>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="foot-grid">
+        <div><a class="foot-brand" href="/"><img src="/assets/images/redgumer-logo-96.webp" alt="" width="40" height="40" loading="lazy" decoding="async">Xavier Gómez</a></div>
+        <div class="foot-col"><h2>Proyectos</h2><ul><li><a href="/asistente-taxista-salou/">Asistente Taxista Salou</a></li><li><a href="/placablava/">PlacaBlava</a></li><li><a href="/proyectos/diveprelude/">DivePrelude</a></li></ul></div>
+        <div class="foot-col"><h2>Dónde encontrarme</h2><ul><li><a href="https://www.instagram.com/fxavigomez/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.youtube.com/c/XaviGomezC" target="_blank" rel="noopener noreferrer">YouTube</a></li><li><a href="/#contacto">Contacto</a></li></ul></div>
+      </div>
+      <div class="foot-legal"><span>© 2026 Xavier Gómez · fxavigomez.es · <a href="/privacidad/">Privacidad de esta web</a></span></div>
+    </div>
+  </footer>
+</body>
+</html>

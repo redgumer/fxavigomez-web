@@ -12,8 +12,8 @@
   <link rel="preload" as="image" href="assets/images/hero-xavier.webp" type="image/webp" media="(min-width: 701px)" fetchpriority="high">
   <link rel="preload" as="image" href="assets/images/hero-xavier-mobile.webp" type="image/webp" media="(max-width: 700px)" fetchpriority="high">
   <link rel="preload" as="font" href="/assets/fonts/manrope-latin-wght-normal.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/base.css?v=387f332c07">
-  <link rel="stylesheet" href="/assets/home.css?v=cae277db56">
+  <link rel="stylesheet" href="/assets/base.css?v=202ee271b6">
+  <link rel="stylesheet" href="/assets/home.css?v=54f856a89b">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon-64.png">
 
   <meta property="og:type" content="website">
@@ -161,6 +161,17 @@
 
           <article class="card card--b reveal">
             <div class="card-top">
+              <img class="app-icon" src="/assets/images/diveprelude-icon.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div><span class="status" data-i18n="inDev">En desarrollo</span><span class="platforms">Android</span></div>
+            </div>
+            <h3>DivePrelude</h3>
+            <p data-i18n="divePrelude">App Android para preparar inmersiones: un mapa con los puntos de buceo y fichas con profundidad, dificultad, acceso, fauna y riesgos. Empieza con 48 puntos de Koh Tao, en Tailandia.</p>
+            <div class="card-links"><a class="text-link" href="/proyectos/diveprelude/" data-i18n="projectLink">Ver la ficha del proyecto</a></div>
+            <ul class="stack"><li>Kotlin</li><li>Compose</li><li>Room</li><li>Mapbox</li></ul>
+          </article>
+
+          <article class="card card--c reveal">
+            <div class="card-top">
               <img class="app-icon" src="/assets/images/placablava-icon.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
               <div><span class="status" data-i18n="testing">En pruebas</span><span class="platforms">Android · iOS</span></div>
             </div>
@@ -170,33 +181,36 @@
             <ul class="stack"><li>Flutter</li><li>OCR</li><li>Apple Vision</li><li>ML Kit</li></ul>
           </article>
 
-          <article class="card card--c reveal">
+          <article class="card card--d reveal">
             <div class="card-top">
               <img class="app-icon" src="/assets/images/taxi-assistant-icon.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
               <div><span class="status" data-i18n="projectLabel">Proyecto</span><span class="platforms">Android</span></div>
             </div>
             <h3>Taxi Assistant</h3>
             <p data-i18n="taxiAssistant">Aplicación Android para registrar y organizar información del trabajo diario del taxi, con OCR, geolocalización, almacenamiento local y gestión segura del histórico.</p>
+            <div class="card-links"><a class="text-link" href="/proyectos/taxi-assistant/" data-i18n="projectLink">Ver la ficha del proyecto</a></div>
             <ul class="stack"><li>Android</li><li>OCR</li><li>Room</li><li>GPS</li></ul>
           </article>
 
-          <article class="card card--d reveal">
+          <article class="card card--e reveal">
             <div class="card-top">
               <img class="app-icon" src="/assets/images/taxi-zone-mapper-icon.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
               <div><span class="status" data-i18n="projectLabel">Proyecto</span><span class="platforms">Android</span></div>
             </div>
             <h3>Taxi Zone Mapper</h3>
             <p data-i18n="taxiMapper">Herramienta Android creada para capturar y estructurar información de zonas mediante geolocalización y reconocimiento de texto con ML Kit.</p>
+            <div class="card-links"><a class="text-link" href="/proyectos/taxi-zone-mapper/" data-i18n="projectLink">Ver la ficha del proyecto</a></div>
             <ul class="stack"><li>Kotlin</li><li>Android</li><li>ML Kit</li><li>GPS</li></ul>
           </article>
 
-          <article class="card card--e reveal">
+          <article class="card card--f reveal">
             <div class="card-top">
               <div class="app-icon generic-icon" aria-hidden="true">Q</div>
               <div><span class="status" data-i18n="completed">Completada</span><span class="platforms">Windows</span></div>
             </div>
             <h3>CuestionarioApp</h3>
             <p data-i18n="quiz">Aplicación de escritorio para Windows desarrollada en C# y .NET, con interfaz WinForms, sistema de acceso y base de datos SQLite para trabajar con cuestionarios.</p>
+            <div class="card-links"><a class="text-link" href="/proyectos/cuestionarioapp/" data-i18n="projectLink">Ver la ficha del proyecto</a></div>
             <ul class="stack"><li>C#</li><li>.NET 8</li><li>WinForms</li><li>SQLite</li></ul>
           </article>
         </div>
@@ -242,6 +256,7 @@
           <li class="stat"><span class="big nums">2017 · 2018</span><strong>Instructor Trainer of the Year</strong><p data-i18n="stat3">Reconocimiento de SSI recibido durante dos años consecutivos.</p></li>
         </ul>
         <p class="career reveal" data-i18n="career">Una lesión de espalda terminó cerrando mi etapa profesional en el buceo. Fue el momento de cambiar de dirección y recuperar una parte de mí que siempre había estado ahí: la tecnología.</p>
+        <p class="dive-app reveal"><span data-i18n="ssiApp">Hoy esa experiencia vuelve en forma de app.</span> <a class="text-link" href="/proyectos/diveprelude/">DivePrelude</a></p>
         <div class="archive reveal">
           <div class="archive-head"><h3 data-i18n="archiveTitle">Archivo de una etapa importante</h3><p data-i18n="archiveIntro">Formación de instructores, preparación de inmersiones y el reconocimiento de SSI de 2018.</p></div>
           <div class="gallery">
@@ -297,7 +312,7 @@
     <div class="footer__inner">
       <div class="foot-grid">
         <div><a class="foot-brand" href="#inicio"><img src="/assets/images/redgumer-logo-96.webp" alt="" width="40" height="40" loading="lazy" decoding="async">Xavier Gómez</a></div>
-        <div class="foot-col"><h2 data-i18n="footProjects">Proyectos</h2><ul><li><a href="/asistente-taxista-salou/">Asistente Taxista Salou</a></li><li><a href="/placablava/">PlacaBlava</a></li></ul></div>
+        <div class="foot-col"><h2 data-i18n="footProjects">Proyectos</h2><ul><li><a href="/asistente-taxista-salou/">Asistente Taxista Salou</a></li><li><a href="/placablava/">PlacaBlava</a></li><li><a href="/proyectos/diveprelude/">DivePrelude</a></li></ul></div>
         <div class="foot-col"><h2 data-i18n="footFollow">Dónde encontrarme</h2><ul><li><a href="https://www.instagram.com/fxavigomez/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.youtube.com/c/XaviGomezC" target="_blank" rel="noopener noreferrer">YouTube</a></li><li><a href="#contacto" data-i18n="navContact">Contacto</a></li></ul></div>
       </div>
       <div class="foot-legal"><span>© 2026 Xavier Gómez · fxavigomez.es · <a href="/privacidad/" data-i18n="footPrivacy">Privacidad de esta web</a></span><span>Apple y el logotipo de Apple son marcas comerciales de Apple Inc.</span></div>
@@ -309,7 +324,7 @@
     <img src="" alt="">
   </dialog>
 
-  <script src="/assets/i18n.js?v=b59756fb36" defer></script>
+  <script src="/assets/i18n.js?v=77911954a2" defer></script>
   <script src="/assets/app.js?v=212566ac16" defer></script>
 </body>
 </html>
