@@ -41,13 +41,13 @@ body { background: var(--d-base); color: var(--d-text); }
 .is-light { background: var(--l-base); color: var(--l-text); }
 .is-light.is-raised { background: var(--l-raised); }
 .is-light .kicker { color: var(--accent-ink); }
-.is-light .body, .is-light .muted { color: var(--l-muted); }
+.is-light .body { color: var(--l-muted); }
 .is-light .text-link { color: var(--accent-ink); text-decoration-color: rgba(138, 86, 38, .4); }
 .is-light .text-link:hover { text-decoration-color: currentColor; }
 .is-light :focus-visible { outline-color: var(--accent-ink); }
 
 /* Dark sections */
-.is-dark .body, .is-dark .muted { color: var(--d-muted); }
+.is-dark .body { color: var(--d-muted); }
 .is-dark .text-link { color: var(--d-text); text-decoration-color: rgba(227, 155, 91, .6); }
 .is-dark .text-link:hover { color: var(--accent); }
 
@@ -319,7 +319,7 @@ body { background: var(--d-base); color: var(--d-text); }
 
 /* ───────── Diving chapter ───────── */
 .diving { background: var(--sea-base); color: var(--d-text); }
-.diving .body, .diving .muted { color: var(--sea-muted); }
+.diving .body { color: var(--sea-muted); }
 .diving .split { margin-bottom: 80px; }
 .diving .lead { margin-bottom: 24px; }
 .stats {
