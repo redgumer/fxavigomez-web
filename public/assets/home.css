@@ -468,17 +468,6 @@ body { background: var(--d-base); color: var(--d-text); }
 .form-status[data-state="ok"] { color: var(--d-text); }
 .form-status[data-state="error"] { color: var(--accent); }
 
-/* ───────── Footer ───────── */
-.site-footer { padding: 64px 48px 48px; background: var(--d-base); color: var(--d-muted); border-top: 1px solid var(--d-line); }
-.foot-grid { display: grid; grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr)); gap: 48px; }
-.foot-brand { display: inline-flex; align-items: center; gap: 12px; color: var(--d-text); font-weight: 600; text-decoration: none; }
-.foot-brand img { width: 40px; height: 40px; border-radius: var(--r-full); }
-.foot-col h2 { margin-bottom: 16px; font-size: var(--fs-sm); line-height: var(--lh-sm); font-weight: 600; color: var(--d-text); }
-.foot-col ul { list-style: none; display: grid; gap: 8px; }
-.foot-col a { font-size: var(--fs-sm); line-height: var(--lh-sm); text-decoration: none; transition: color var(--t-fade) var(--ease); }
-.foot-col a:hover { color: var(--d-text); }
-.foot-legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--d-line); font-size: var(--fs-xs); line-height: var(--lh-xs); }
-
 /* ───────── Responsive ───────── */
 @media (max-width: 1080px) {
   .card--featured { grid-column: 1 / -1; grid-row: auto; }
@@ -495,9 +484,6 @@ body { background: var(--d-base); color: var(--d-text); }
   .stats { grid-template-columns: 1fr; gap: 40px; }
   .present { grid-template-columns: 1fr; gap: 24px; padding: 32px; }
   .present img { width: 96px; height: 96px; }
-  .foot-grid { grid-template-columns: 1fr 1fr; }
-  .foot-grid > :first-child { grid-column: 1 / -1; }
-  .site-footer { padding-inline: 24px; }
 
   /* Mobile menu */
   .menu-btn { display: block; }
@@ -562,7 +548,6 @@ body { background: var(--d-base); color: var(--d-text); }
   .form { padding: 24px; }
   .form-foot { flex-direction: column; align-items: stretch; }
   .career { margin-left: 0; }
-  .foot-grid { grid-template-columns: 1fr; }
   .brand span { display: none; }
 }
 

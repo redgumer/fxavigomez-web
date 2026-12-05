@@ -1,0 +1,130 @@
+/* fxavigomez.es · home page behaviour. Translations live in assets/i18n.js. */
+    const tr=window.I18N;
+
+    document.documentElement.classList.remove('no-js');
+    let currentLang='es';
+    const t=k=>(tr[currentLang]&&tr[currentLang][k])||tr.es[k]||'';
+
+    /* Language */
+    const nodes=document.querySelectorAll('[data-i18n]'),ariaNodes=document.querySelectorAll('[data-i18n-aria]'),langButtons=document.querySelectorAll('[data-lang]');
+    const status=document.getElementById('formStatus');
+    function setLang(lang){
+      if(!tr[lang])lang='es';
+      currentLang=lang;
+      document.documentElement.lang=lang;
+      nodes.forEach(n=>{const k=n.dataset.i18n;if(!k){if(n===status)n.textContent='';return}const v=t(k);if(v)n.textContent=v});
+      ariaNodes.forEach(n=>{const v=t(n.dataset.i18nAria);if(v)n.setAttribute('aria-label',v)});
+      langButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
+      updateMenuLabel();
+      document.querySelectorAll('#contactForm [aria-invalid="true"]').forEach(validateField);
+      try{localStorage.setItem('fxavi-lang',lang)}catch(e){}
+    }
+    langButtons.forEach(b=>b.addEventListener('click',()=>{setLang(b.dataset.lang);closeMenu()}));
+
+    /* Mobile menu */
+    const menuBtn=document.querySelector('.menu-btn'),menuLabel=menuBtn.querySelector('.visually-hidden'),panel=document.getElementById('menuPanel');
+    const mobileQuery=window.matchMedia('(max-width: 900px)');
+    function updateMenuLabel(){const open=document.body.classList.contains('menu-open');menuLabel.textContent=t(open?'menuClose':'menuOpen')}
+    function syncPanel(){panel.inert=mobileQuery.matches&&!document.body.classList.contains('menu-open')}
+    function openMenu(){document.body.classList.add('menu-open');menuBtn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';syncPanel();updateMenuLabel();const first=panel.querySelector('a');if(first)first.focus({preventScroll:true})}
+    function closeMenu(){if(!document.body.classList.contains('menu-open'))return;document.body.classList.remove('menu-open');menuBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';syncPanel();updateMenuLabel()}
+    menuBtn.addEventListener('click',()=>document.body.classList.contains('menu-open')?(closeMenu(),menuBtn.focus()):openMenu());
+    panel.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',closeMenu));
+    mobileQuery.addEventListener('change',()=>{if(!mobileQuery.matches)closeMenu();syncPanel()});
+    syncPanel();
+
+    setLang((()=>{try{return localStorage.getItem('fxavi-lang')}catch(e){return null}})()||'es');
+
+    /* Current section in navigation */
+    const navLinks=[...document.querySelectorAll('.nav a')];
+    const sections=navLinks.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    if('IntersectionObserver' in window){
+      const navObserver=new IntersectionObserver(entries=>{
+        entries.forEach(entry=>{
+          if(!entry.isIntersecting)return;
+          navLinks.forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+entry.target.id));
+          navLinks.forEach(a=>{if(a.hasAttribute('aria-current'))a.setAttribute('aria-current','true')});
+        });
+      },{rootMargin:'-45% 0px -50% 0px'});
+      sections.forEach(s=>navObserver.observe(s));
+      const hero=document.getElementById('inicio');
+      new IntersectionObserver(([e])=>{if(e.isIntersecting)navLinks.forEach(a=>a.removeAttribute('aria-current'))},{rootMargin:'-45% 0px -50% 0px'}).observe(hero);
+
+      /* Scroll reveals, once per element */
+      const revealObserver=new IntersectionObserver(entries=>{
+        entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');revealObserver.unobserve(entry.target)}});
+      },{rootMargin:'0px 0px -10% 0px'});
+      document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+    }else{
+      document.querySelectorAll('.reveal').forEach(el=>el.classList.add('is-visible'));
+    }
+
+    /* Lightbox */
+    const lb=document.getElementById('lightbox'),lbImg=lb.querySelector('img'),lbClose=lb.querySelector('button');
+    document.querySelectorAll('.photo button').forEach(btn=>btn.addEventListener('click',()=>{
+      const img=btn.querySelector('img');
+      lbImg.src=btn.dataset.full;lbImg.alt=img?img.alt:'';
+      lb.showModal();
+    }));
+    lbClose.addEventListener('click',()=>lb.close());
+    lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+    lb.addEventListener('close',()=>{lbImg.removeAttribute('src')});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+
+    /* Contact form */
+    let turnstileToken='';
+    const form=document.getElementById('contactForm'),submit=document.getElementById('submitBtn');
+    function setStatus(key,state){status.textContent=key?t(key):'';if(state)status.dataset.state=state;else delete status.dataset.state;status.dataset.i18n=key||''}
+    window.onTurnstileSuccess=tok=>{turnstileToken=tok;submit.disabled=false;if(!status.dataset.state)setStatus('')};
+    window.onTurnstileExpired=()=>{turnstileToken='';submit.disabled=true;setStatus('formExpired')};
+    window.onTurnstileError=code=>{turnstileToken='';submit.disabled=true;setStatus('formTsError','error');console.error('Turnstile error:',code)};
+
+    function loadTurnstile(){
+      if(document.querySelector('script[data-turnstile-loader]'))return;
+      const s=document.createElement('script');
+      s.src='https://challenges.cloudflare.com/turnstile/v0/api.js';
+      s.async=true;s.defer=true;s.dataset.turnstileLoader='true';
+      document.head.appendChild(s);
+    }
+    if('IntersectionObserver' in window){
+      const turnstileObserver=new IntersectionObserver(entries=>{
+        if(entries.some(entry=>entry.isIntersecting)){loadTurnstile();turnstileObserver.disconnect()}
+      },{rootMargin:'500px 0px'});
+      turnstileObserver.observe(form);
+    }else{loadTurnstile()}
+
+    const emailPattern=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    function validateField(field){
+      const err=document.getElementById(field.id+'-error');
+      let key='';
+      if(!field.value.trim())key='errRequired';
+      else if(field.type==='email'&&!emailPattern.test(field.value.trim()))key='errEmail';
+      field.setAttribute('aria-invalid',key?'true':'false');
+      if(err)err.textContent=key?t(key):'';
+      return !key;
+    }
+    const fields=[...form.querySelectorAll('input[required],textarea[required]')];
+    fields.forEach(f=>{
+      f.addEventListener('blur',()=>{if(f.value)validateField(f)});
+      f.addEventListener('input',()=>{if(f.getAttribute('aria-invalid')==='true')validateField(f)});
+    });
+
+    form.addEventListener('submit',async e=>{
+      e.preventDefault();
+      const invalid=fields.filter(f=>!validateField(f));
+      if(invalid.length){setStatus('errFix','error');invalid[0].focus();return}
+      if(!turnstileToken){setStatus('formVerify');return}
+      submit.disabled=true;
+      setStatus('formSending');
+      const f=new FormData(form);
+      let ok=false;
+      try{
+        const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:f.get('name'),email:f.get('email'),subject:f.get('subject'),message:f.get('message'),turnstileToken})});
+        ok=r.ok;
+        if(!ok)console.error('Contact request failed:',r.status);
+      }catch(err){console.error('Contact request error:',err)}
+      if(ok){form.reset();fields.forEach(x=>x.removeAttribute('aria-invalid'));setStatus('formOk','ok')}
+      else setStatus('formFail','error');
+      turnstileToken='';
+      try{window.turnstile?.reset?.()}catch(err){console.warn('Turnstile reset skipped',err)}
+    });

@@ -1,6 +1,6 @@
 # Sistema de diseño de fxavigomez.es
 
-Fuente única de los valores visuales del sitio. Los tokens viven en `assets/base.css` (variables CSS en `:root`); este documento explica qué significan y cómo usarlos. Si un valor no está aquí, no se inventa: se añade primero a este documento y a `base.css`.
+Fuente única de los valores visuales del sitio. Los tokens viven en `public/assets/base.css` (variables CSS en `:root`); este documento explica qué significan y cómo usarlos. Si un valor no está aquí, no se inventa: se añade primero a este documento y a `base.css`.
 
 ## Principios
 

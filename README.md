@@ -6,31 +6,34 @@ Web personal de Xavier Gómez: portfolio, trayectoria y páginas públicas de su
 - **Alojamiento:** Cloudflare Pages, con despliegue automático desde la rama `main`
 - **Tecnología:** HTML, CSS y JavaScript sin framework ni paso de compilación, más una Cloudflare Pages Function para el formulario de contacto
 
-> Importante: Cloudflare Pages publica la raíz de este repositorio tal cual. Todo archivo que se suba aquí (este README incluido) se puede abrir desde la web, salvo `functions/` y `_headers`. No subas notas privadas, borradores ni datos personales.
+> Importante: Cloudflare Pages publica solo la carpeta `public/`, tal cual. Todo lo que pongas ahí se puede abrir desde la web. La documentación, este README y cualquier nota van fuera de `public/`.
 
 ## Estructura
 
 ```
 /
-├── index.html                  Portada (ES, CA, EN, TH desde assets/app.js)
-├── 404.html                    Página de error propia (Cloudflare la sirve sola)
-├── asistente-taxista-salou/    Landing de la app + privacidad, términos y eliminación de cuenta
-├── placablava/                 Landing + privacidad y condiciones en castellano
-│   └── ca/                     Las mismas páginas en catalán
-├── assets/
-│   ├── base.css                Tokens de diseño y estilos comunes (todas las páginas)
-│   ├── home.css                Estilos de la portada
-│   ├── app-pages.css           Estilos de las páginas de apps y legales
-│   ├── app.js                  Traducciones y comportamiento de la portada
-│   ├── fonts/                  Manrope y Noto Sans Thai (WOFF2, alojadas aquí)
-│   └── images/                 Fotos, iconos y logos
-├── functions/
-│   ├── _middleware.js          Redirige fxavigomez-web.pages.dev al dominio propio
-│   └── api/contact.js          POST /api/contact: valida, comprueba Turnstile y envía con Resend
-├── _headers                    Cabeceras HTTP: política de seguridad (CSP), HSTS, etc.
-├── robots.txt, sitemap.xml     Indexación
-├── llms.txt                    Resumen del sitio para asistentes de IA
-└── docs/DESIGN.md              Sistema de diseño (colores, tipografía, espaciado, movimiento)
+├── public/                         Todo lo que se publica en fxavigomez.es
+│   ├── index.html                  Portada (ES, CA, EN, TH)
+│   ├── 404.html                    Página de error propia (Cloudflare la sirve sola)
+│   ├── asistente-taxista-salou/    Landing de la app + privacidad, términos y eliminación de cuenta
+│   ├── placablava/                 Landing + privacidad y condiciones en castellano
+│   │   └── ca/                     Las mismas páginas en catalán
+│   ├── assets/
+│   │   ├── base.css                Tokens de diseño y estilos comunes, incluido el pie de página
+│   │   ├── home.css                Estilos de la portada
+│   │   ├── app-pages.css           Estilos de las páginas de apps y legales
+│   │   ├── i18n.js                 Textos de la portada en los cuatro idiomas
+│   │   ├── app.js                  Comportamiento de la portada (idioma, menú, formulario…)
+│   │   ├── fonts/                  Manrope y Noto Sans Thai (WOFF2)
+│   │   └── images/                 Fotos, iconos, logos e insignias de las tiendas
+│   ├── _headers                    Cabeceras HTTP: política de seguridad (CSP), HSTS, etc.
+│   ├── robots.txt, sitemap.xml     Indexación
+│   └── llms.txt                    Resumen del sitio para asistentes de IA
+├── functions/                      Cloudflare Pages Functions (no se publican como archivos)
+│   ├── _middleware.js              Redirige fxavigomez-web.pages.dev al dominio propio
+│   └── api/contact.js              POST /api/contact: valida, comprueba Turnstile y envía con Resend
+├── docs/DESIGN.md                  Sistema de diseño (colores, tipografía, espaciado, movimiento)
+└── README.md
 ```
 
 ## Desarrollo local
@@ -38,16 +41,27 @@ Web personal de Xavier Gómez: portfolio, trayectoria y páginas públicas de su
 No hace falta instalar nada. Desde la raíz del repositorio:
 
 ```bash
-python3 -m http.server 8787
+python3 -m http.server 8787 --directory public
 ```
 
-y abre http://localhost:8787. Las rutas son absolutas (`/assets/...`), así que hay que servir la raíz, no abrir los archivos con doble clic.
+y abre http://localhost:8787. Las rutas son absolutas (`/assets/...`), así que hay que servir la carpeta `public/`, no abrir los archivos con doble clic. Este servidor no aplica `_headers`, así que no detecta problemas de la política de seguridad.
 
 En local el formulario no envía mensajes: Turnstile solo funciona en los dominios autorizados y `/api/contact` necesita el entorno de Cloudflare.
 
 ## Despliegue
 
 Cada push a `main` se publica en fxavigomez.es en unos segundos. Para cambios grandes, trabaja en una rama y abre un pull request.
+
+Configuración del proyecto en Cloudflare Pages (Settings → Builds & deployments):
+
+| Opción | Valor |
+|---|---|
+| Rama de producción | `main` |
+| Comando de compilación | ninguno |
+| Directorio de salida | `public` |
+| Directorio raíz | el del repositorio (vacío) |
+
+`functions/` tiene que quedarse en la raíz del repositorio, no dentro de `public/`.
 
 ### Variables de entorno (Cloudflare Pages → Settings → Variables)
 
@@ -62,26 +76,26 @@ La clave pública de Turnstile (sitekey) está en `index.html`, en el atributo `
 
 ### Política de seguridad
 
-`_headers` define la CSP. Si añades un recurso externo (script, imagen, fuente, iframe), hay que permitir su dominio en la directiva correspondiente o el navegador lo bloqueará. Ahora mismo se permiten: Cloudflare Turnstile, Cloudflare Web Analytics y las insignias oficiales de App Store y Google Play.
+`_headers` define la CSP. Si añades un recurso externo (script, imagen, fuente, iframe), hay que permitir su dominio en la directiva correspondiente o el navegador lo bloqueará. Ahora mismo solo se permiten Cloudflare Turnstile y Cloudflare Web Analytics; todo lo demás (fuentes, imágenes, insignias de las tiendas) se sirve desde el propio dominio. Los estilos solo pueden venir de archivos CSS: no uses `style="..."` ni bloques `<style>` en el HTML.
 
 ## Tareas habituales
 
 ### Cambiar o añadir un texto de la portada
 
-Los textos de la portada están en `assets/app.js`, en el objeto `tr`, con una clave por texto y un bloque por idioma (`es`, `ca`, `en`, `th`).
+Los textos de la portada están en `public/assets/i18n.js`, con una clave por texto y un bloque por idioma (`es`, `ca`, `en`, `th`).
 
 1. Añade la clave a los cuatro idiomas. Si falta en alguno, se muestra la versión en castellano.
-2. En `index.html`, pon el texto en castellano dentro del elemento y la clave en `data-i18n="clave"`. Para etiquetas accesibles (`aria-label`) usa `data-i18n-aria="clave"`.
+2. En `public/index.html`, pon el texto en castellano dentro del elemento y la clave en `data-i18n="clave"`. Para etiquetas accesibles (`aria-label`) usa `data-i18n-aria="clave"`.
 
 Un cambio de texto no está terminado hasta que está en los cuatro idiomas.
 
 ### Añadir una app nueva
 
-1. Copia la carpeta de una app existente (por ejemplo `placablava/`) y adapta textos, metadatos (`<title>`, descripción, `og:*`, JSON-LD) y enlaces.
+1. Copia la carpeta de una app existente (por ejemplo `public/placablava/`) y adapta textos, metadatos (`<title>`, descripción, `og:*`, JSON-LD) y enlaces.
 2. Cada página enlaza `base.css` y `app-pages.css`, y lleva el enlace "saltar al contenido" y `<main id="main">`.
-3. Añade la tarjeta en la sección de proyectos de `index.html` (y sus textos en `app.js`), el enlace en el pie de la portada, las URLs en `sitemap.xml` y la entrada en `llms.txt`.
+3. Añade la tarjeta en la sección de proyectos de `index.html` (y sus textos en `i18n.js`), el enlace en el pie de página, las URLs en `sitemap.xml` y la entrada en `llms.txt`.
 
-La cabecera y el pie de las páginas de apps están repetidos en cada archivo: si cambias uno, cambia todos.
+La cabecera y el pie de página están repetidos en cada HTML (12 archivos). Si cambias uno, cambia todos: por ejemplo, un enlace nuevo en el pie va en la portada, en las 10 páginas de apps y en `404.html`.
 
 ### Imágenes
 
