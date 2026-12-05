@@ -4,36 +4,137 @@
       en:{navAbout:'About me',navProjects:'Projects',navTech:'Technology',navContact:'Contact',eyebrow:'Technology · projects · learning',intro:'From technology to professional diving and back to code. Today I study Computer Engineering at URV and build my own digital projects.',pill1:'Computer Engineering · URV',pill2:'Independent projects',scroll:'A story still evolving ↓',aboutKicker:'About me',aboutTitle:'A path that was never linear.',aboutLead:'Technology has always been close to me, although my route to Computer Engineering took me through many different places before returning to code.',aboutBody:'I was born in Cambrils in 1981. I started with design, networks and hardware, built a small technology business and later changed direction completely. I lived in Thailand for seven years, where diving became my profession and I eventually trained other instructors. A back injury closed that chapter and opened another one: today I keep studying, coding and building projects of my own.',t1title:'I was born in Cambrils',t2title:'I started DIIX',t3title:'I lived in Thailand',t4title:'I trained diving instructors',t5title:'I returned to computing',timelineTitle:'My story, step by step',timelineHint:'My diving career ↓',nextThailand:'Before returning to code, there was another life ↓',nextPresent:'From Thailand to the present ↓',nextProjects:'What I am building now ↓',nextTech:'The tools behind the projects ↓',nextContact:'Let’s talk ↓',t1:'As a child, I was interested in computers, design and video games.',t2time:'2003–2009 (approx.)',t2:'Between the ages of 22 and 28, I worked in design, networking and computers and started my own business.',t3time:'Later',thailand:'Thailand',t3:'I moved to Thailand and lived there for seven years. There, my diving hobby became my profession.',t4:'In 2016, I qualified as an SSI Instructor Trainer. During this period, I trained instructors and received awards in 2017 and 2018.',today:'Today',degree:'Computer Engineering',t5:'After leaving professional diving, I returned to technology. I now study at URV and develop applications.',ssiKicker:'Thailand · SSI',ssiTitle:'From instructor to training instructors.',ssiLead:'Diving started as a way to learn something new and eventually became a professional career.',ssiBody:'In September 2016 I reached SSI Instructor Trainer level. Over the following years I moved into training instructors so they could teach others. SSI recognised that journey with the Instructor Trainer of the Year award in 2017 and 2018.',seven:'7 years',livingThailand:'Living in Thailand',stat1:'A personal and professional chapter that shaped a large part of my journey.',stat2:'Training professionals and instructors within the SSI system.',stat3:'SSI recognition received in two consecutive years.',career:'A back injury closed my professional diving chapter. It was time to change direction and return to a part of me that had always been there: technology.',archiveTitle:'Archive of an important chapter',archiveIntro:'Instructor training, dive preparation and the 2018 SSI recognition.',cap1:'Training diving professionals and instructors in Thailand.',cap2:'Preparation and training: the practical side of a profession that was much more than diving.',cap3:'SSI Instructor Trainer of the Year 2018.',presentKicker:'The present',presentTitle:'Back to code, with a different perspective.',presentLead:'Technology is not a new chapter: it is the thread that has kept reappearing throughout my life.',presentBody:'I currently study Computer Engineering at Universitat Rovira i Virgili and spend much of my learning time building real things.',projectsKicker:'Projects',projectsTitle:'Learning by building.',projectsIntro:'Here I bring together the applications and projects I have built so far, from personal tools to projects that are still evolving.',published:'Published',testing:'In testing',placablava:'Android and iOS app that reads the blue plate of taxis and ride-hailing cars and helps check the official register for a valid licence. Reading happens on the phone and no photos are stored.',placablavaLink:'Information and privacy',inDev:'In development',projectLabel:'Project',completed:'Completed',taxi:'Android and iOS app with useful tools for taxi drivers: flights, trains, events, pharmacies, fares and professional features based on account permissions.',community:'Community',taxiAssistant:'Android application for recording and organising day-to-day taxi information, with OCR, geolocation, local storage and safe management of historical data.',taxiMapper:'Android tool created to capture and structure zone information using geolocation and ML Kit text recognition.',quiz:'Windows desktop application built with C# and .NET, using WinForms, a login system and an SQLite database for working with questionnaires.',web:'This website itself: a personal space, portfolio and career archive built with a simple, fast and low-cost architecture.',techKicker:'Technology',techTitle:'Tools I am turning into a craft.',techIntro:'I prefer to show the areas I am genuinely working on and keep them updated as I progress.',skill1:'Android applications, mobile interfaces, data persistence, geolocation and Android Auto.',skill2:'HTML, CSS, JavaScript, version control and automated deployments.',appleTitle:'Apple · iOS and iPadOS',skill3:'Developing with Swift and SwiftUI on macOS, with Asistente Taxista Salou already published on the App Store for iPhone and iPad.',contactKicker:'Contact',contactTitle:'If you want to talk, you can find me here.',contactBody:'For projects, technology or any proposal that makes sense.',name:'Name',email:'Email',subject:'Subject',message:'Message',privacy:'Your email is not published. The form uses Cloudflare Turnstile.',send:'Send message',formWaiting:'Verifying that you are a person…'},
       th:{navAbout:'เกี่ยวกับผม',navProjects:'โปรเจกต์',navTech:'เทคโนโลยี',navContact:'ติดต่อ',eyebrow:'เทคโนโลยี · โปรเจกต์ · การเรียนรู้',intro:'จากเทคโนโลยีสู่การดำน้ำอาชีพ และกลับมาสู่การเขียนโค้ด ปัจจุบันผมเรียน Computer Engineering ที่ URV และพัฒนาโปรเจกต์ของตัวเอง',pill1:'Computer Engineering · URV',pill2:'โปรเจกต์ส่วนตัว',scroll:'เรื่องราวที่ยังคงพัฒนา ↓',aboutKicker:'เกี่ยวกับผม',aboutTitle:'เส้นทางที่ไม่เคยเป็นเส้นตรง',aboutLead:'เทคโนโลยีอยู่ใกล้ตัวผมมาตลอด แม้เส้นทางสู่ Computer Engineering จะพาผมไปผ่านหลายบทของชีวิตก่อนกลับมาสู่การเขียนโค้ดอีกครั้ง',aboutBody:'ผมเกิดที่ Cambrils ในปี 1981 เริ่มต้นจากงานออกแบบ ระบบเครือข่าย และฮาร์ดแวร์ เคยสร้างธุรกิจเทคโนโลยีขนาดเล็ก ก่อนเปลี่ยนเส้นทางชีวิตอย่างสิ้นเชิง ผมใช้ชีวิตในประเทศไทยเจ็ดปี ที่ซึ่งการดำน้ำกลายเป็นอาชีพและผมได้ฝึกอบรมครูสอนดำน้ำคนอื่น ๆ',t1title:'ผมเกิดที่ Cambrils',t2title:'ผมก่อตั้ง DIIX',t3title:'ผมใช้ชีวิตในประเทศไทย',t4title:'ผมฝึกอบรมครูสอนดำน้ำ',t5title:'ผมกลับมาทำงานด้านคอมพิวเตอร์',timelineTitle:'เรื่องราวของผม ทีละขั้นตอน',timelineHint:'เรื่องราวการทำงานด้านดำน้ำ ↓',nextThailand:'ก่อนกลับมาสู่การเขียนโค้ด ยังมีอีกช่วงชีวิตหนึ่ง ↓',nextPresent:'จากประเทศไทยสู่ปัจจุบัน ↓',nextProjects:'สิ่งที่ผมกำลังสร้างในตอนนี้ ↓',nextTech:'เครื่องมือเบื้องหลังโปรเจกต์ ↓',nextContact:'มาคุยกัน ↓',t1:'ตั้งแต่เด็ก ผมสนใจคอมพิวเตอร์ การออกแบบ และวิดีโอเกม',t2time:'ราวปี 2003–2009',t2:'ช่วงอายุ 22 ถึง 28 ปี ผมทำงานด้านการออกแบบ เครือข่าย และคอมพิวเตอร์ และก่อตั้งธุรกิจของตัวเอง',t3time:'ต่อมา',thailand:'ประเทศไทย',t3:'ผมย้ายมาอยู่ประเทศไทยเป็นเวลาเจ็ดปี และเปลี่ยนงานอดิเรกอย่างการดำน้ำให้กลายเป็นอาชีพ',t4:'ในปี 2016 ผมได้รับคุณวุฒิ SSI Instructor Trainer และทำงานฝึกอบรมครูสอนดำน้ำ พร้อมได้รับรางวัลในปี 2017 และ 2018',today:'ปัจจุบัน',degree:'Computer Engineering',t5:'หลังเลิกทำงานดำน้ำแบบมืออาชีพ ผมกลับมาศึกษาด้านคอมพิวเตอร์ ปัจจุบันเรียนที่ URV และพัฒนาแอปพลิเคชัน',ssiKicker:'ประเทศไทย · SSI',ssiTitle:'จากครูสอนดำน้ำสู่ผู้ฝึกสอนครู',ssiLead:'การดำน้ำเริ่มจากการเรียนรู้สิ่งใหม่และกลายเป็นอาชีพเต็มตัว',ssiBody:'เดือนกันยายน 2016 ผมก้าวสู่ระดับ SSI Instructor Trainer และต่อมาได้ฝึกอบรมครูสอนดำน้ำให้สามารถสอนผู้อื่นได้ เส้นทางนี้ได้รับการยอมรับจาก SSI ด้วยรางวัล Instructor Trainer of the Year ในปี 2017 และ 2018',seven:'7 ปี',livingThailand:'ใช้ชีวิตในประเทศไทย',stat1:'ช่วงเวลาสำคัญทั้งในชีวิตส่วนตัวและอาชีพ',stat2:'ฝึกอบรมมืออาชีพและครูสอนดำน้ำในระบบ SSI',stat3:'รางวัลจาก SSI สองปีติดต่อกัน',career:'อาการบาดเจ็บที่หลังทำให้บทอาชีพดำน้ำสิ้นสุดลง และเป็นเวลาที่จะกลับมาสู่เทคโนโลยีอีกครั้ง',archiveTitle:'ภาพจากช่วงเวลาสำคัญ',archiveIntro:'การฝึกอบรมครูสอนดำน้ำ การเตรียมการดำน้ำ และรางวัล SSI ปี 2018',cap1:'ฝึกอบรมมืออาชีพและครูสอนดำน้ำในประเทศไทย',cap2:'การเตรียมและฝึกซ้อม ส่วนสำคัญของอาชีพที่มีมากกว่าการดำน้ำ',cap3:'SSI Instructor Trainer of the Year 2018',presentKicker:'ปัจจุบัน',presentTitle:'กลับมาสู่โค้ดด้วยมุมมองใหม่',presentLead:'เทคโนโลยีไม่ใช่บทใหม่ แต่เป็นเส้นเรื่องที่กลับมาในชีวิตผมเสมอ',presentBody:'ปัจจุบันผมเรียน Computer Engineering ที่ Universitat Rovira i Virgili และใช้การสร้างโปรเจกต์จริงเป็นส่วนสำคัญของการเรียนรู้',projectsKicker:'โปรเจกต์',projectsTitle:'เรียนรู้ด้วยการสร้าง',projectsIntro:'ที่นี่ผมรวบรวมแอปและโปรเจกต์ที่พัฒนามาจนถึงตอนนี้ ตั้งแต่เครื่องมือส่วนตัวไปจนถึงโปรเจกต์ที่ยังพัฒนาต่อเนื่อง',published:'เผยแพร่แล้ว',inDev:'กำลังพัฒนา',projectLabel:'โปรเจกต์',completed:'เสร็จสมบูรณ์',taxi:'แอปสำหรับ Android และ iOS พร้อมข้อมูลและเครื่องมือสำหรับคนขับแท็กซี่ เช่น เที่ยวบิน รถไฟ กิจกรรม ร้านขายยา ค่าโดยสาร และฟีเจอร์สำหรับผู้ได้รับอนุญาต',community:'ชุมชน',taxiAssistant:'แอป Android สำหรับบันทึกและจัดระเบียบข้อมูลการทำงานประจำวันของแท็กซี่ พร้อม OCR ตำแหน่งทางภูมิศาสตร์ การจัดเก็บข้อมูลในเครื่อง และการจัดการประวัติอย่างปลอดภัย',taxiMapper:'เครื่องมือ Android สำหรับรวบรวมและจัดโครงสร้างข้อมูลพื้นที่โดยใช้ตำแหน่งทางภูมิศาสตร์และการรู้จำข้อความด้วย ML Kit',quiz:'แอปเดสก์ท็อปสำหรับ Windows พัฒนาด้วย C# และ .NET ใช้ WinForms ระบบเข้าสู่ระบบ และฐานข้อมูล SQLite สำหรับจัดการแบบทดสอบ',web:'เว็บไซต์นี้เอง: พื้นที่ส่วนตัว พอร์ตโฟลิโอ และบันทึกเส้นทางชีวิต ด้วยสถาปัตยกรรมที่เรียบง่ายและประหยัด',techKicker:'เทคโนโลยี',techTitle:'เครื่องมือที่กำลังกลายเป็นทักษะอาชีพ',techIntro:'ผมเลือกแสดงเฉพาะสิ่งที่กำลังลงมือทำจริงและจะอัปเดตตามพัฒนาการ',skill1:'แอป Android อินเทอร์เฟซมือถือ การจัดเก็บข้อมูล ตำแหน่ง และ Android Auto',skill2:'HTML, CSS, JavaScript, Git และการ deploy อัตโนมัติ',appleTitle:'Apple · iOS และ iPadOS',skill3:'พัฒนาแอปด้วย Swift และ SwiftUI บน macOS โดย Asistente Taxista Salou เผยแพร่บน App Store สำหรับ iPhone และ iPad แล้ว',contactKicker:'ติดต่อ',contactTitle:'ถ้าต้องการคุย ติดต่อผมได้ที่นี่',contactBody:'สำหรับโปรเจกต์ เทคโนโลยี หรือข้อเสนอที่น่าสนใจ',name:'ชื่อ',email:'อีเมล',subject:'หัวข้อ',message:'ข้อความ',privacy:'อีเมลของคุณจะไม่ถูกเผยแพร่ แบบฟอร์มนี้ใช้ Cloudflare Turnstile',send:'ส่งข้อความ',formWaiting:'กำลังตรวจสอบว่าเป็นบุคคลจริง…'}
     };
-    const nodes=document.querySelectorAll('[data-i18n]'),buttons=document.querySelectorAll('[data-lang]');
-    function setLang(lang){const d=tr[lang]||tr.es;document.documentElement.lang=lang;nodes.forEach(n=>{const k=n.dataset.i18n;if(d[k])n.textContent=d[k]});buttons.forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));localStorage.setItem('fxavi-lang',lang)}
-    buttons.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));setLang(localStorage.getItem('fxavi-lang')||'es');
 
-    const lb=document.getElementById('lightbox'),lbImg=lb.querySelector('img'),lbClose=lb.querySelector('button');document.querySelectorAll('.photo').forEach(p=>p.addEventListener('click',()=>{lbImg.src=p.dataset.full;lb.classList.add('open');lb.setAttribute('aria-hidden','false');lbClose.removeAttribute('tabindex');lbClose.focus()}));function closeLB(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');lbClose.setAttribute('tabindex','-1');lbImg.src='assets/images/ssi-training.jpg'}lbClose.addEventListener('click',closeLB);lb.addEventListener('click',e=>{if(e.target===lb)closeLB()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLB()});
+    /* Strings added in the 2027 redesign */
+    Object.assign(tr.es,{skip:'Saltar al contenido',navLabel:'Principal',langLabel:'Idioma',menuOpen:'Abrir menú',menuClose:'Cerrar menú',eyebrow:'Apps para Android e iOS · Ingeniería Informática en la URV',ctaProjects:'Ver mis apps',ctaContact:'Escríbeme',taxiLink:'Información, soporte y privacidad',footProjects:'Proyectos',footFollow:'Dónde encontrarme',lbOpen:'Ampliar foto',lbClose:'Cerrar',formSending:'Enviando el mensaje…',formOk:'Mensaje enviado. Te responderé por correo lo antes posible.',formFail:'No se ha podido enviar el mensaje. Vuelve a intentarlo en unos minutos.',formVerify:'Espera a que termine la verificación de seguridad.',formExpired:'La verificación ha caducado. Espera un momento para volver a verificar.',formTsError:'No se ha podido completar la verificación de seguridad. Recarga la página para intentarlo de nuevo.',errRequired:'Este campo es obligatorio.',errEmail:'Escribe un correo válido, por ejemplo nombre@dominio.com.',errFix:'Revisa los campos marcados.'});
+    Object.assign(tr.ca,{skip:'Salta al contingut',navLabel:'Principal',langLabel:'Idioma',menuOpen:'Obre el menú',menuClose:'Tanca el menú',eyebrow:'Apps per a Android i iOS · Enginyeria Informàtica a la URV',ctaProjects:'Veure les meves apps',ctaContact:'Escriu-me',taxiLink:'Informació, suport i privadesa',footProjects:'Projectes',footFollow:'On trobar-me',lbOpen:'Amplia la foto',lbClose:'Tanca',formSending:'Enviant el missatge…',formOk:'Missatge enviat. Et respondré per correu tan aviat com pugui.',formFail:'No s’ha pogut enviar el missatge. Torna-ho a provar d’aquí a uns minuts.',formVerify:'Espera que acabi la verificació de seguretat.',formExpired:'La verificació ha caducat. Espera un moment per tornar a verificar.',formTsError:'No s’ha pogut completar la verificació de seguretat. Recarrega la pàgina per tornar-ho a provar.',errRequired:'Aquest camp és obligatori.',errEmail:'Escriu un correu vàlid, per exemple nom@domini.com.',errFix:'Revisa els camps marcats.'});
+    Object.assign(tr.en,{skip:'Skip to content',navLabel:'Main',langLabel:'Language',menuOpen:'Open menu',menuClose:'Close menu',eyebrow:'Android and iOS apps · Computer Engineering at URV',ctaProjects:'See my apps',ctaContact:'Write to me',taxiLink:'Information, support and privacy',footProjects:'Projects',footFollow:'Where to find me',lbOpen:'Enlarge photo',lbClose:'Close',formSending:'Sending your message…',formOk:'Message sent. I will reply by email as soon as I can.',formFail:'The message could not be sent. Please try again in a few minutes.',formVerify:'Wait for the security check to finish.',formExpired:'The security check expired. Wait a moment for it to run again.',formTsError:'The security check could not be completed. Reload the page to try again.',errRequired:'This field is required.',errEmail:'Enter a valid email, for example name@domain.com.',errFix:'Check the highlighted fields.'});
+    Object.assign(tr.th,{skip:'ข้ามไปยังเนื้อหา',navLabel:'เมนูหลัก',langLabel:'ภาษา',menuOpen:'เปิดเมนู',menuClose:'ปิดเมนู',eyebrow:'แอป Android และ iOS · วิศวกรรมคอมพิวเตอร์ที่ URV',ctaProjects:'ดูแอปของผม',ctaContact:'ติดต่อผม',taxiLink:'ข้อมูล การช่วยเหลือ และความเป็นส่วนตัว',footProjects:'โปรเจกต์',footFollow:'ติดตามผมได้ที่',lbOpen:'ขยายรูปภาพ',lbClose:'ปิด',formSending:'กำลังส่งข้อความ…',formOk:'ส่งข้อความแล้ว ผมจะตอบกลับทางอีเมลโดยเร็วที่สุด',formFail:'ไม่สามารถส่งข้อความได้ โปรดลองอีกครั้งในอีกสักครู่',formVerify:'โปรดรอให้การตรวจสอบความปลอดภัยเสร็จสิ้น',formExpired:'การตรวจสอบหมดอายุแล้ว โปรดรอสักครู่เพื่อตรวจสอบอีกครั้ง',formTsError:'ไม่สามารถตรวจสอบความปลอดภัยได้ โปรดโหลดหน้าใหม่แล้วลองอีกครั้ง',errRequired:'โปรดกรอกช่องนี้',errEmail:'โปรดใส่อีเมลที่ถูกต้อง เช่น name@domain.com',errFix:'โปรดตรวจสอบช่องที่มีเครื่องหมาย',testing:'อยู่ระหว่างทดสอบ',placablava:'แอปสำหรับ Android และ iOS ที่อ่านป้ายทะเบียนสีน้ำเงินของแท็กซี่และรถ VTC และช่วยตรวจสอบในทะเบียนทางการว่ายังมีใบอนุญาตที่ใช้ได้อยู่หรือไม่ การอ่านทำบนโทรศัพท์โดยตรงและไม่มีการเก็บรูปภาพ',placablavaLink:'ข้อมูลและความเป็นส่วนตัว'});
 
-    let turnstileToken='';const submit=document.getElementById('submitBtn'),status=document.getElementById('formStatus');
-    window.onTurnstileSuccess=t=>{turnstileToken=t;submit.disabled=false;status.textContent=''};
-    window.onTurnstileExpired=()=>{turnstileToken='';submit.disabled=true;status.textContent='La verificación ha caducado. Espera un momento para volver a verificar.'};
-    window.onTurnstileError=code=>{turnstileToken='';submit.disabled=true;status.textContent='No se ha podido completar la verificación de seguridad.';console.error('Turnstile error:',code)};
+    document.documentElement.classList.remove('no-js');
+    let currentLang='es';
+    const t=k=>(tr[currentLang]&&tr[currentLang][k])||tr.es[k]||'';
+
+    /* Language */
+    const nodes=document.querySelectorAll('[data-i18n]'),ariaNodes=document.querySelectorAll('[data-i18n-aria]'),langButtons=document.querySelectorAll('[data-lang]');
+    const status=document.getElementById('formStatus');
+    function setLang(lang){
+      if(!tr[lang])lang='es';
+      currentLang=lang;
+      document.documentElement.lang=lang;
+      nodes.forEach(n=>{const k=n.dataset.i18n;if(!k){if(n===status)n.textContent='';return}const v=t(k);if(v)n.textContent=v});
+      ariaNodes.forEach(n=>{const v=t(n.dataset.i18nAria);if(v)n.setAttribute('aria-label',v)});
+      langButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
+      updateMenuLabel();
+      document.querySelectorAll('#contactForm [aria-invalid="true"]').forEach(validateField);
+      try{localStorage.setItem('fxavi-lang',lang)}catch(e){}
+    }
+    langButtons.forEach(b=>b.addEventListener('click',()=>{setLang(b.dataset.lang);closeMenu()}));
+
+    /* Mobile menu */
+    const menuBtn=document.querySelector('.menu-btn'),menuLabel=menuBtn.querySelector('.visually-hidden'),panel=document.getElementById('menuPanel');
+    const mobileQuery=window.matchMedia('(max-width: 900px)');
+    function updateMenuLabel(){const open=document.body.classList.contains('menu-open');menuLabel.textContent=t(open?'menuClose':'menuOpen')}
+    function syncPanel(){panel.inert=mobileQuery.matches&&!document.body.classList.contains('menu-open')}
+    function openMenu(){document.body.classList.add('menu-open');menuBtn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';syncPanel();updateMenuLabel();const first=panel.querySelector('a');if(first)first.focus({preventScroll:true})}
+    function closeMenu(){if(!document.body.classList.contains('menu-open'))return;document.body.classList.remove('menu-open');menuBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';syncPanel();updateMenuLabel()}
+    menuBtn.addEventListener('click',()=>document.body.classList.contains('menu-open')?(closeMenu(),menuBtn.focus()):openMenu());
+    panel.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',closeMenu));
+    mobileQuery.addEventListener('change',()=>{if(!mobileQuery.matches)closeMenu();syncPanel()});
+    syncPanel();
+
+    setLang((()=>{try{return localStorage.getItem('fxavi-lang')}catch(e){return null}})()||'es');
+
+    /* Current section in navigation */
+    const navLinks=[...document.querySelectorAll('.nav a')];
+    const sections=navLinks.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    if('IntersectionObserver' in window){
+      const navObserver=new IntersectionObserver(entries=>{
+        entries.forEach(entry=>{
+          if(!entry.isIntersecting)return;
+          navLinks.forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+entry.target.id));
+          navLinks.forEach(a=>{if(a.hasAttribute('aria-current'))a.setAttribute('aria-current','true')});
+        });
+      },{rootMargin:'-45% 0px -50% 0px'});
+      sections.forEach(s=>navObserver.observe(s));
+      const hero=document.getElementById('inicio');
+      new IntersectionObserver(([e])=>{if(e.isIntersecting)navLinks.forEach(a=>a.removeAttribute('aria-current'))},{rootMargin:'-45% 0px -50% 0px'}).observe(hero);
+
+      /* Scroll reveals, once per element */
+      const revealObserver=new IntersectionObserver(entries=>{
+        entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');revealObserver.unobserve(entry.target)}});
+      },{rootMargin:'0px 0px -10% 0px'});
+      document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+    }else{
+      document.querySelectorAll('.reveal').forEach(el=>el.classList.add('is-visible'));
+    }
+
+    /* Lightbox */
+    const lb=document.getElementById('lightbox'),lbImg=lb.querySelector('img'),lbClose=lb.querySelector('button');
+    document.querySelectorAll('.photo button').forEach(btn=>btn.addEventListener('click',()=>{
+      const img=btn.querySelector('img');
+      lbImg.src=btn.dataset.full;lbImg.alt=img?img.alt:'';
+      lb.showModal();
+    }));
+    lbClose.addEventListener('click',()=>lb.close());
+    lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+    lb.addEventListener('close',()=>{lbImg.removeAttribute('src')});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+
+    /* Contact form */
+    let turnstileToken='';
+    const form=document.getElementById('contactForm'),submit=document.getElementById('submitBtn');
+    function setStatus(key,state){status.textContent=key?t(key):'';if(state)status.dataset.state=state;else delete status.dataset.state;status.dataset.i18n=key||''}
+    window.onTurnstileSuccess=tok=>{turnstileToken=tok;submit.disabled=false;if(!status.dataset.state)setStatus('')};
+    window.onTurnstileExpired=()=>{turnstileToken='';submit.disabled=true;setStatus('formExpired')};
+    window.onTurnstileError=code=>{turnstileToken='';submit.disabled=true;setStatus('formTsError','error');console.error('Turnstile error:',code)};
 
     function loadTurnstile(){
       if(document.querySelector('script[data-turnstile-loader]'))return;
       const s=document.createElement('script');
       s.src='https://challenges.cloudflare.com/turnstile/v0/api.js';
-      s.async=true;
-      s.defer=true;
-      s.dataset.turnstileLoader='true';
+      s.async=true;s.defer=true;s.dataset.turnstileLoader='true';
       document.head.appendChild(s);
     }
-    const contactForm=document.getElementById('contactForm');
     if('IntersectionObserver' in window){
       const turnstileObserver=new IntersectionObserver(entries=>{
-        if(entries.some(entry=>entry.isIntersecting)){
-          loadTurnstile();
-          turnstileObserver.disconnect();
-        }
+        if(entries.some(entry=>entry.isIntersecting)){loadTurnstile();turnstileObserver.disconnect()}
       },{rootMargin:'500px 0px'});
-      turnstileObserver.observe(contactForm);
-    }else{
-      loadTurnstile();
+      turnstileObserver.observe(form);
+    }else{loadTurnstile()}
+
+    const emailPattern=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    function validateField(field){
+      const err=document.getElementById(field.id+'-error');
+      let key='';
+      if(!field.value.trim())key='errRequired';
+      else if(field.type==='email'&&!emailPattern.test(field.value.trim()))key='errEmail';
+      field.setAttribute('aria-invalid',key?'true':'false');
+      if(err)err.textContent=key?t(key):'';
+      return !key;
     }
-    document.getElementById('contactForm').addEventListener('submit',async e=>{e.preventDefault();if(!e.currentTarget.reportValidity())return;if(!turnstileToken){status.textContent='Espera a que termine la verificación de seguridad.';return}submit.disabled=true;const f=new FormData(e.currentTarget);status.textContent='';try{const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:f.get('name'),email:f.get('email'),subject:f.get('subject'),message:f.get('message'),turnstileToken})});if(r.ok){e.currentTarget.reset()}else{console.error('Contact request failed:',r.status)}}catch(err){console.error('Contact request error:',err)}finally{status.textContent='';turnstileToken='';submit.disabled=true;try{window.turnstile?.reset?.()}catch(err){console.warn('Turnstile reset skipped',err)}}});
+    const fields=[...form.querySelectorAll('input[required],textarea[required]')];
+    fields.forEach(f=>{
+      f.addEventListener('blur',()=>{if(f.value)validateField(f)});
+      f.addEventListener('input',()=>{if(f.getAttribute('aria-invalid')==='true')validateField(f)});
+    });
+
+    form.addEventListener('submit',async e=>{
+      e.preventDefault();
+      const invalid=fields.filter(f=>!validateField(f));
+      if(invalid.length){setStatus('errFix','error');invalid[0].focus();return}
+      if(!turnstileToken){setStatus('formVerify');return}
+      submit.disabled=true;
+      setStatus('formSending');
+      const f=new FormData(form);
+      let ok=false;
+      try{
+        const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:f.get('name'),email:f.get('email'),subject:f.get('subject'),message:f.get('message'),turnstileToken})});
+        ok=r.ok;
+        if(!ok)console.error('Contact request failed:',r.status);
+      }catch(err){console.error('Contact request error:',err)}
+      if(ok){form.reset();fields.forEach(x=>x.removeAttribute('aria-invalid'));setStatus('formOk','ok')}
+      else setStatus('formFail','error');
+      turnstileToken='';
+      try{window.turnstile?.reset?.()}catch(err){console.warn('Turnstile reset skipped',err)}
+    });

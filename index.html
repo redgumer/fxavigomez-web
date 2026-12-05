@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="no-js">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -7,10 +7,13 @@
   <meta name="description" content="Web personal de Xavier Gómez, estudiante de Ingeniería Informática y desarrollador de proyectos Android, iOS y web. Tecnología, trayectoria y proyectos propios.">
   <meta name="author" content="Xavier Gómez">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
-  <meta name="theme-color" content="#081019">
+  <meta name="theme-color" content="#14120F">
   <link rel="canonical" href="https://fxavigomez.es/">
   <link rel="preload" as="image" href="assets/images/hero-xavier.webp" type="image/webp" media="(min-width: 701px)" fetchpriority="high">
   <link rel="preload" as="image" href="assets/images/hero-xavier-mobile.webp" type="image/webp" media="(max-width: 700px)" fetchpriority="high">
+  <link rel="preload" as="font" href="/assets/fonts/manrope-latin-wght-normal.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/base.css">
+  <link rel="stylesheet" href="/assets/home.css">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon-64.png">
 
   <meta property="og:type" content="website">
@@ -19,13 +22,16 @@
   <meta property="og:title" content="Xavier Gómez | Tecnología, desarrollo y proyectos">
   <meta property="og:description" content="Trayectoria, tecnología y proyectos propios de Xavier Gómez: desarrollo Android, iOS y web, Ingeniería Informática y aprendizaje continuo.">
   <meta property="og:url" content="https://fxavigomez.es/">
-  <meta property="og:image" content="https://fxavigomez.es/assets/images/hero-xavier.png">
+  <meta property="og:image" content="https://fxavigomez.es/assets/images/og-xavier.jpg">
   <meta property="og:image:alt" content="Xavier Gómez">
+
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Xavier Gómez | Tecnología, desarrollo y proyectos">
   <meta name="twitter:description" content="Trayectoria, tecnología y proyectos propios: desarrollo Android, iOS y web, Ingeniería Informática y aprendizaje continuo.">
-  <meta name="twitter:image" content="https://fxavigomez.es/assets/images/hero-xavier.png">
+  <meta name="twitter:image" content="https://fxavigomez.es/assets/images/og-xavier.jpg">
 
   <script type="application/ld+json">
   {
@@ -59,7 +65,7 @@
         "@id": "https://fxavigomez.es/#person",
         "name": "Xavier Gómez",
         "url": "https://fxavigomez.es/",
-        "image": "https://fxavigomez.es/assets/images/hero-xavier.png",
+        "image": "https://fxavigomez.es/assets/images/og-xavier.jpg",
         "mainEntityOfPage": {
           "@id": "https://fxavigomez.es/#profile"
         },
@@ -80,81 +86,223 @@
     ]
   }
   </script>
-  <style>
-    :root{--bg:#081019;--text:#f7f8fa;--muted:#b8c1ca;--accent:#f0a55a;--paper:#f1f0ea;--ink:#111a22;--pm:#5c6670;--deep:#0b294c;--deep2:#081d36;--line:rgba(255,255,255,.15);--pline:rgba(17,26,34,.14)}
-    *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-user-select:none;user-select:none}input,textarea{-webkit-user-select:text;user-select:text}a{color:inherit}button,input,textarea{font:inherit}.inner{width:min(1220px,100%);margin:auto}.kicker{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px}.title{font-size:clamp(3rem,6vw,6.3rem);line-height:.95;letter-spacing:-.055em}
-    .hero{min-height:100vh;position:relative;display:grid;align-items:center;overflow:hidden;background-image:linear-gradient(90deg,rgba(5,12,18,.97) 0%,rgba(5,12,18,.86) 30%,rgba(5,12,18,.28) 57%,rgba(5,12,18,.02) 82%),linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.2)),url('assets/images/hero-xavier.webp');background-size:cover;background-position:center}.hero:after{content:"";position:absolute;inset:auto 0 0;height:24%;background:linear-gradient(transparent,rgba(5,12,18,.78))}header{position:absolute;z-index:7;top:0;left:0;width:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:28px;padding:22px clamp(22px,5vw,80px)}.logo{width:58px;height:58px;border-radius:50%;object-fit:cover;border:1px solid rgba(255,255,255,.2);box-shadow:0 10px 32px rgba(0,0,0,.28)}.nav{justify-self:center;display:flex;gap:26px}.nav a{text-decoration:none;color:rgba(255,255,255,.72);font-size:.8rem}.nav a:hover{color:#fff}.langs{display:flex;justify-self:end;width:max-content;max-width:100%;gap:4px;padding:5px;border:1px solid var(--line);border-radius:999px;background:rgba(8,16,25,.35);backdrop-filter:blur(10px)}.langs button{border:0;background:transparent;color:rgba(255,255,255,.65);font-size:.73rem;font-weight:800;padding:7px 9px;border-radius:999px;cursor:pointer}.langs button.active,.langs button:hover{background:rgba(255,255,255,.13);color:#fff}.hero-content{position:relative;z-index:2;width:min(1200px,calc(100% - 48px));margin:auto;padding-top:90px}.hero-copy{max-width:650px}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--accent);font-size:.82rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:22px}.eyebrow:before{content:"";width:32px;height:1px;background:currentColor}.hero h1{font-size:clamp(3.5rem,7vw,7rem);line-height:.92;letter-spacing:-.055em;margin-bottom:28px}.intro{max-width:610px;color:var(--muted);font-size:clamp(1.05rem,1.7vw,1.35rem);line-height:1.66}.pills{margin-top:32px;display:flex;gap:10px;flex-wrap:wrap}.pills a{display:inline-flex;align-items:center;border:1px solid var(--line);background:rgba(8,16,25,.36);padding:10px 14px;border-radius:999px;color:rgba(255,255,255,.82);font-size:.85rem;text-decoration:none;transition:background .2s ease,border-color .2s ease,color .2s ease}.pills a:hover,.pills a:focus-visible{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.28);color:#fff}.scroll{position:absolute;z-index:3;left:clamp(22px,5vw,80px);bottom:26px}.scroll a{text-decoration:none;color:rgba(255,255,255,.72);font-size:.76rem;letter-spacing:.12em;text-transform:uppercase}.section-next{margin-top:42px}.section-next a,.timeline-head a{text-decoration:none;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;transition:opacity .2s ease,color .2s ease}.section-next a:hover,.section-next a:focus-visible,.timeline-head a:hover,.timeline-head a:focus-visible{opacity:1}.about .section-next a,.projects .section-next a,.skills .section-next a,.timeline-head a{color:#6f431f;opacity:1}.diving .section-next a{color:#7fc2ff}.present .section-next a{color:var(--accent)}.diving .section-next a,.present .section-next a{opacity:.9}.timeline .stop[id]{scroll-margin-top:80px}
-    .about{background:var(--paper);color:var(--ink);padding:clamp(84px,10vw,150px) clamp(24px,6vw,96px)}.about-top{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(48px,8vw,120px);margin-bottom:clamp(72px,9vw,120px)}.about .kicker,.projects .kicker,.skills .kicker{color:#8f5b28}.about h2{max-width:560px}.lead{font-size:clamp(1.35rem,2.2vw,2rem);line-height:1.42;letter-spacing:-.025em}.about-copy .lead{margin-bottom:28px}.about-copy .body{color:var(--pm);font-size:1.04rem;line-height:1.8;max-width:68ch}.timeline-head{display:flex;justify-content:space-between;align-items:end;gap:20px;border-bottom:1px solid var(--pline);padding-bottom:18px;margin-bottom:30px}.timeline-head h3{font-size:clamp(1.4rem,2vw,1.85rem)}.timeline-head span{color:var(--pm);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}.timeline{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--pline);border-bottom:1px solid var(--pline)}.stop{min-height:250px;padding:26px 24px 30px;border-right:1px solid var(--pline);display:flex;flex-direction:column}.stop:last-child{border-right:0}.time{color:#8f5b28;font-size:.78rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;margin-bottom:auto}.stop h4{font-size:1.25rem;line-height:1.2;margin:34px 0 12px}.stop p{color:var(--pm);font-size:.92rem;line-height:1.65}
-    .diving{position:relative;overflow:hidden;background:radial-gradient(circle at 78% 18%,rgba(73,145,215,.22),transparent 34%),linear-gradient(145deg,var(--deep),var(--deep2));padding:clamp(88px,11vw,155px) clamp(24px,6vw,96px)}.diving:before{content:"";position:absolute;width:540px;height:540px;border:1px solid rgba(255,255,255,.07);border-radius:50%;right:-210px;top:-220px}.diving .kicker{color:#7fc2ff}.diving-head{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(50px,8vw,120px);align-items:end;margin-bottom:clamp(70px,9vw,105px)}.diving h2{max-width:690px}.diving-copy .lead{margin-bottom:26px}.diving-copy .body{color:rgba(255,255,255,.68);font-size:1.03rem;line-height:1.8}.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.stat{padding:30px;min-height:230px;border-right:1px solid var(--line)}.stat:last-child{border-right:0}.stat .big{display:block;font-size:clamp(2.2rem,4.2vw,4.7rem);line-height:1;letter-spacing:-.05em;margin-bottom:22px}.stat strong{display:block;font-size:1.05rem;margin-bottom:10px}.stat p{color:rgba(255,255,255,.62);font-size:.92rem;line-height:1.65;max-width:31ch}.career{display:flex;justify-content:flex-end;margin-top:42px}.career p{max-width:620px;color:rgba(255,255,255,.64);line-height:1.75;border-left:2px solid #7fc2ff;padding-left:22px}.archive{margin-top:72px}.archive-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:24px}.archive-head h3{font-size:clamp(1.55rem,2.5vw,2.35rem);letter-spacing:-.035em}.archive-head p{color:rgba(255,255,255,.70);font-size:.9rem;max-width:440px;line-height:1.6}.gallery{display:grid;grid-template-columns:1.05fr .95fr;grid-template-rows:260px 260px;gap:16px}.photo{position:relative;overflow:hidden;border-radius:22px;border:1px solid rgba(255,255,255,.12);cursor:zoom-in;background:#071527}.photo:first-child{grid-row:1/3}.photo img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .45s ease,filter .35s ease}.photo:hover img{transform:scale(1.025);filter:brightness(1.06)}.photo .caption{position:absolute;left:0;right:0;bottom:0;padding:42px 20px 18px;background:linear-gradient(transparent,rgba(3,11,20,.88));font-size:.86rem;color:rgba(255,255,255,.84)}.photo.award img{object-fit:contain;background:#fff}.lightbox{position:fixed;z-index:50;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:30px}.lightbox.open{display:flex}.lightbox img{max-width:min(1200px,94vw);max-height:90vh;object-fit:contain}.lightbox button{position:absolute;top:20px;right:24px;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.3);color:#fff;width:44px;height:44px;border-radius:50%;font-size:1.5rem;cursor:pointer}
-    .present{background:#070b10;padding:clamp(90px,11vw,155px) clamp(24px,6vw,96px)}.present-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(50px,9vw,140px);align-items:center}.mark{display:grid;place-items:center;position:relative;min-height:410px}.mark:before{content:"";position:absolute;width:min(380px,80%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(240,165,90,.18),transparent 68%)}.mark img{position:relative;width:min(340px,78%);height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:50%;box-shadow:0 30px 80px rgba(0,0,0,.45)}.present .kicker{color:var(--accent)}.present h2{margin-bottom:30px}.present .lead{margin-bottom:24px}.present .body{color:rgba(255,255,255,.62);font-size:1.02rem;line-height:1.8;max-width:70ch}
-    .projects{background:#e9e7df;color:var(--ink);padding:clamp(90px,11vw,155px) clamp(24px,6vw,96px)}.projects-head{display:flex;justify-content:space-between;align-items:end;gap:48px;margin-bottom:54px}.projects-head p{color:var(--pm);max-width:440px;line-height:1.7}.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}.card{grid-column:span 2}.card{min-height:410px;background:#f7f6f1;border:1px solid rgba(17,26,34,.1);border-radius:22px;padding:30px;display:flex;flex-direction:column;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:0 20px 50px rgba(17,26,34,.09)}.meta{display:flex;justify-content:space-between;color:#8f5b28;font-size:.76rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase}.card h3{font-size:clamp(1.7rem,2.3vw,2.4rem);line-height:1.05;letter-spacing:-.04em;margin:50px 0 20px}.card p{color:var(--pm);line-height:1.75;font-size:.96rem}.project-links{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px}.project-links>a:first-child{color:#6f431f;font-size:.82rem;font-weight:800}.play-badge-link{display:inline-block;align-self:flex-start}.play-badge-link img{display:block;height:48px;width:auto}.tags{margin-top:auto;padding-top:34px;display:flex;flex-wrap:wrap;gap:8px}.tags span{border:1px solid var(--pline);border-radius:999px;padding:7px 10px;font-size:.75rem;color:#4f5961}
-    .download-links{display:flex;flex-wrap:wrap;gap:10px;width:100%}.download-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:135px;padding:10px 16px;border-radius:10px;background:#132019;color:#fff;text-decoration:none;font-size:.9rem;font-weight:800;transition:background .2s ease,transform .2s ease}.download-link:hover{background:#2c4838;transform:translateY(-2px)}.download-link:focus-visible{outline:3px solid #8f5b28;outline-offset:3px}
-    .skills{background:#fff;color:var(--ink);padding:clamp(90px,10vw,145px) clamp(24px,6vw,96px)}.skills-head{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:end;margin-bottom:58px}.skills-head p{color:var(--pm);font-size:1.07rem;line-height:1.8;max-width:660px}.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--pline);border-bottom:1px solid var(--pline)}.skill{padding:34px 28px 38px;border-right:1px solid var(--pline)}.skill:last-child{border-right:0}.skill .num{color:#8f5b28;font-size:.76rem;font-weight:800;letter-spacing:.1em;margin-bottom:48px}.skill h3{font-size:1.45rem;margin-bottom:14px}.skill p{color:var(--pm);line-height:1.7;font-size:.94rem}
-    .contact{background:linear-gradient(145deg,#101821,#081019);padding:clamp(90px,11vw,150px) clamp(24px,6vw,96px)}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(50px,9vw,140px)}.contact .kicker{color:var(--accent)}.contact h2{margin-bottom:28px}.contact-copy>p{color:rgba(255,255,255,.62);line-height:1.8;max-width:590px}.socials{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}.social{display:inline-flex;align-items:center;gap:9px;padding:11px 15px;border:1px solid var(--line);border-radius:999px;text-decoration:none;background:rgba(255,255,255,.04)}.social:hover{background:rgba(255,255,255,.1)}.form{border:1px solid rgba(255,255,255,.13);border-radius:24px;padding:clamp(24px,4vw,42px);background:rgba(255,255,255,.035)}.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{margin-bottom:18px}.field label{display:block;font-size:.8rem;color:rgba(255,255,255,.7);margin-bottom:8px}.field input,.field textarea{width:100%;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:#fff;border-radius:12px;padding:13px 14px;outline:none}.field textarea{min-height:140px;resize:vertical}.field input:focus,.field textarea:focus{border-color:rgba(240,165,90,.7)}.field input:-webkit-autofill,.field input:-webkit-autofill:hover,.field input:-webkit-autofill:focus{-webkit-text-fill-color:#fff;caret-color:#fff;-webkit-box-shadow:0 0 0 1000px #202833 inset;box-shadow:0 0 0 1000px #202833 inset}.form-foot{display:flex;justify-content:space-between;gap:18px;align-items:center;margin-top:4px}.form-note{font-size:.76rem;line-height:1.55;color:rgba(255,255,255,.72);max-width:410px}.submit{border:0;border-radius:999px;background:var(--accent);color:#17110b;font-weight:800;padding:12px 18px;cursor:pointer}.submit:disabled{opacity:.45;cursor:not-allowed}.form-status{margin-top:14px;color:rgba(255,255,255,.62);font-size:.8rem}.turnstile{margin:8px 0 16px}
-    footer{background:#05090d;border-top:1px solid rgba(255,255,255,.08);padding:24px clamp(24px,6vw,96px);display:flex;justify-content:space-between;align-items:center;color:rgba(255,255,255,.72);font-size:.78rem}footer img{width:36px;height:36px;border-radius:50%}
-    @media(max-width:1000px){header{padding-top:82px}.nav{position:fixed;z-index:70;top:0;left:0;right:0;width:100%;height:58px;padding:0 clamp(16px,5vw,60px);display:flex;align-items:center;justify-content:center;gap:clamp(18px,5vw,52px);background:rgba(8,16,25,.95);border-bottom:1px solid rgba(255,255,255,.1);box-shadow:0 8px 26px rgba(0,0,0,.18);backdrop-filter:blur(14px)}.nav a{font-size:clamp(.76rem,2.1vw,.92rem);white-space:nowrap;color:rgba(255,255,255,.86)}section[id]{scroll-margin-top:70px}.timeline{grid-template-columns:1fr 1fr}.stop{border-bottom:1px solid var(--pline)}.stop:nth-child(2n){border-right:0}.cards{grid-template-columns:1fr}.card,.card:nth-child(4),.card:nth-child(5){grid-column:auto}.skill-grid{grid-template-columns:1fr}.skill{border-right:0;border-bottom:1px solid var(--pline)}.gallery{grid-template-columns:1fr;grid-template-rows:340px 260px 260px}.photo:first-child{grid-row:auto}.contact-grid,.present-grid,.about-top,.diving-head,.skills-head{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line)}}
-    @media(max-width:700px){header{grid-template-columns:auto 1fr;gap:12px;padding:76px 20px 18px}.nav{height:54px;padding:0 12px;gap:clamp(10px,4.2vw,24px)}.nav a{font-size:clamp(.68rem,3.05vw,.82rem)}.langs{justify-self:end;gap:1px;padding:4px}.langs button{padding:7px 6px;font-size:.68rem}.logo{width:48px;height:48px}.hero{align-items:end;background-position:68% center;background-image:linear-gradient(180deg,rgba(5,12,18,.08),rgba(5,12,18,.28) 38%,rgba(5,12,18,.94) 76%,#050c12 100%),url('assets/images/hero-xavier-mobile.webp')}.hero-content{width:100%;padding:120px 22px 70px}.hero h1{font-size:clamp(3.2rem,15vw,5.3rem)}.pills{margin-top:24px;gap:8px}.pills a{font-size:.78rem;padding:9px 12px}.scroll{display:block;left:22px;bottom:22px}.section-next{margin-top:34px}.about,.diving,.present,.projects,.skills,.contact{padding-left:22px;padding-right:22px}.timeline{grid-template-columns:1fr}.stop{min-height:auto;border-right:0}.time{margin-bottom:24px}.stop h4{margin-top:0}.projects-head,.archive-head,.timeline-head{align-items:flex-start;flex-direction:column}.gallery{grid-template-rows:280px 220px 220px}.row{grid-template-columns:1fr}.form-foot{align-items:flex-start;flex-direction:column}.submit{width:100%}}
-    @media(max-width:420px){.card{padding:22px}.card--featured .store-links{column-gap:6px}.card.card--featured .store-badge{height:42px}}
-    @media(max-width:380px){.nav{flex-wrap:wrap;height:auto;min-height:54px;padding:7px 12px;row-gap:2px}.nav a{flex:1 1 calc(50% - 12px);text-align:center;font-size:.74rem;padding:4px 2px}header{padding-top:94px}section[id]{scroll-margin-top:90px}}
-    .card--with-icon .project-app-icon,.card--with-icon .project-generic-icon{display:block;width:96px;height:96px;flex:none;margin:32px auto 0;border-radius:22%;box-shadow:0 12px 26px rgba(17,26,34,.13)}.card--with-icon .project-app-icon{object-fit:cover}.card--with-icon h3{margin-top:22px}.project-generic-icon{display:grid!important;place-items:center;background:linear-gradient(145deg,#16344d,#091928);color:#fff}.project-generic-icon span{font-size:2.75rem;font-weight:800;line-height:1}.card--featured .project-links>a:first-child{width:100%}.card--featured .store-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:10px;width:100%;max-width:100%}.card--featured .store-badge{display:flex;align-items:center;justify-content:center;min-width:0;width:100%;height:46px;background:#000;border:1px solid rgba(255,255,255,.4);border-radius:9px;overflow:hidden;transition:opacity .2s ease}.card--featured .store-badge:hover{opacity:.82}.card--featured .store-badge:focus-visible{outline:3px solid #8f5b28;outline-offset:4px}.card--featured .store-badge img{display:block;width:100%;height:100%!important;max-height:none;object-fit:contain}.card--featured .store-badge--google img{transform:scale(1.13)}.apple-credit{display:block;margin-top:7px;font-size:.68rem;color:rgba(255,255,255,.55)}.card--with-icon .project-app-icon{background:#0c1d29}
-  </style>
 </head>
 <body>
-  <main class="hero" id="inicio">
-    <header>
-      <img class="logo" src="assets/images/redgumer-logo-512.webp" alt="Redgumer Dev" width="58" height="58" decoding="async">
-      <nav class="nav" id="mainNav"><a href="#sobre-mi" data-i18n="navAbout">Sobre mí</a><a href="#proyectos" data-i18n="navProjects">Proyectos</a><a href="#tecnologia" data-i18n="navTech">Tecnología</a><a href="#contacto" data-i18n="navContact">Contacto</a></nav>
-      <div class="langs" role="group" aria-label="Idioma"><button type="button" class="active" data-lang="es">ES</button><button type="button" data-lang="ca">CA</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="th">TH</button></div>
-    </header>
-    <div class="hero-content"><div class="hero-copy"><div class="eyebrow" data-i18n="eyebrow">Tecnología · proyectos · aprendizaje</div><h1>Xavier<br>Gómez</h1><p class="intro" data-i18n="intro">De la tecnología al buceo profesional y de vuelta al código. Hoy estudio Ingeniería Informática en la URV y desarrollo proyectos digitales propios.</p><div class="pills"><a href="https://www.urv.cat/ca/" target="_blank" rel="noopener noreferrer" data-i18n="pill1">Ingeniería Informática · URV</a><a href="#proyectos" data-i18n="pill2">Proyectos propios</a><a href="https://www.google.com/maps/search/?api=1&query=Cambrils%2C%20Tarragona" target="_blank" rel="noopener noreferrer">Cambrils · Tarragona</a></div></div></div>
-    <div class="scroll"><a href="#sobre-mi" data-i18n="scroll">Una historia en evolución ↓</a></div>
+  <a class="skip-link" href="#proyectos" data-i18n="skip">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="#inicio"><img src="/assets/images/redgumer-logo-512.webp" alt="" width="40" height="40" decoding="async"><span>Xavier Gómez</span></a>
+      <div class="panel" id="menuPanel">
+        <nav class="nav" aria-label="Principal" data-i18n-aria="navLabel">
+          <a href="#proyectos" data-i18n="navProjects">Proyectos</a>
+          <a href="#sobre-mi" data-i18n="navAbout">Sobre mí</a>
+          <a href="#tecnologia" data-i18n="navTech">Tecnología</a>
+          <a href="#contacto" data-i18n="navContact">Contacto</a>
+        </nav>
+        <div class="langs" role="group" aria-label="Idioma" data-i18n-aria="langLabel">
+          <button type="button" data-lang="es" lang="es" aria-pressed="true">ES</button>
+          <button type="button" data-lang="ca" lang="ca" aria-pressed="false">CA</button>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+          <button type="button" data-lang="th" lang="th" aria-pressed="false">TH</button>
+        </div>
+      </div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menuPanel"><span class="visually-hidden" data-i18n="menuOpen">Abrir menú</span><span class="bars" aria-hidden="true"></span></button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero is-dark" id="inicio">
+      <div class="wrap">
+        <div class="hero-copy">
+          <span class="kicker" data-i18n="eyebrow">Apps para Android e iOS · Ingeniería Informática en la URV</span>
+          <h1>Xavier Gómez</h1>
+          <p class="intro" data-i18n="intro">De la tecnología al buceo profesional y de vuelta al código. Hoy estudio Ingeniería Informática en la URV y desarrollo proyectos digitales propios.</p>
+          <div class="hero-actions">
+            <a class="btn btn--accent" href="#proyectos" data-i18n="ctaProjects">Ver mis apps</a>
+            <a class="text-link" href="#contacto" data-i18n="ctaContact">Escríbeme</a>
+          </div>
+          <ul class="hero-meta">
+            <li><a href="https://www.urv.cat/ca/" target="_blank" rel="noopener noreferrer" data-i18n="pill1">Ingeniería Informática · URV</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Cambrils%2C%20Tarragona" target="_blank" rel="noopener noreferrer">Cambrils · Tarragona</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section is-light" id="proyectos" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="split projects-head reveal">
+          <div><span class="kicker" data-i18n="projectsKicker">Proyectos</span><h2 class="title" id="projects-title" data-i18n="projectsTitle">Aprender construyendo.</h2></div>
+          <p class="body" data-i18n="projectsIntro">Aquí reúno las aplicaciones y proyectos que he desarrollado hasta ahora, desde herramientas personales hasta los proyectos que siguen creciendo.</p>
+        </div>
+        <div class="cards">
+          <article class="card card--featured reveal">
+            <div class="card-top">
+              <img class="app-icon" src="/assets/images/asistente-taxista-salou-logo.png" alt="" width="96" height="96" loading="lazy" decoding="async">
+              <div><span class="status status--live" data-i18n="published">Publicada</span><span class="platforms">Android · iOS</span></div>
+            </div>
+            <h3>Asistente Taxista Salou</h3>
+            <p data-i18n="taxi">Aplicación para Android e iOS con consultas y herramientas para taxistas: vuelos, trenes, eventos, farmacias, tarifas y funciones profesionales según permisos.</p>
+            <div class="card-links">
+              <div class="stores" role="group" aria-label="Descargar Asistente Taxista Salou">
+                <a class="store store--apple" href="https://apps.apple.com/es/app/asistente-taxista-salou/id6821425402" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Descargar en App Store" width="144" height="48" loading="lazy" decoding="async"></a>
+                <a class="store store--google" href="https://play.google.com/store/apps/details?id=com.taxisalou.app" target="_blank" rel="noopener noreferrer"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Disponible en Google Play" width="180" height="70" loading="lazy" decoding="async"></a>
+              </div>
+              <a class="text-link" href="/asistente-taxista-salou/" data-i18n="taxiLink">Información, soporte y privacidad</a>
+            </div>
+            <ul class="stack"><li>Kotlin</li><li>SwiftUI</li><li>Android Auto</li><li>GPS</li></ul>
+          </article>
+
+          <article class="card card--b reveal">
+            <div class="card-top">
+              <img class="app-icon" src="/assets/images/placablava-icon.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div><span class="status" data-i18n="testing">En pruebas</span><span class="platforms">Android · iOS</span></div>
+            </div>
+            <h3>PlacaBlava</h3>
+            <p data-i18n="placablava">App para Android e iOS que lee la matrícula azul de taxis y VTC y ayuda a comprobar en el registro oficial si tienen autorización en vigor. La lectura se hace en el propio móvil y no se guardan fotos.</p>
+            <div class="card-links"><a class="text-link" href="/placablava/" data-i18n="placablavaLink">Información y privacidad</a></div>
+            <ul class="stack"><li>Flutter</li><li>OCR</li><li>Apple Vision</li><li>ML Kit</li></ul>
+          </article>
+
+          <article class="card card--c reveal">
+            <div class="card-top">
+              <img class="app-icon" src="/assets/images/taxi-assistant-icon.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div><span class="status" data-i18n="projectLabel">Proyecto</span><span class="platforms">Android</span></div>
+            </div>
+            <h3>Taxi Assistant</h3>
+            <p data-i18n="taxiAssistant">Aplicación Android para registrar y organizar información del trabajo diario del taxi, con OCR, geolocalización, almacenamiento local y gestión segura del histórico.</p>
+            <ul class="stack"><li>Android</li><li>OCR</li><li>Room</li><li>GPS</li></ul>
+          </article>
+
+          <article class="card card--d reveal">
+            <div class="card-top">
+              <img class="app-icon" src="/assets/images/taxi-zone-mapper-icon.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div><span class="status" data-i18n="projectLabel">Proyecto</span><span class="platforms">Android</span></div>
+            </div>
+            <h3>Taxi Zone Mapper</h3>
+            <p data-i18n="taxiMapper">Herramienta Android creada para capturar y estructurar información de zonas mediante geolocalización y reconocimiento de texto con ML Kit.</p>
+            <ul class="stack"><li>Kotlin</li><li>Android</li><li>ML Kit</li><li>GPS</li></ul>
+          </article>
+
+          <article class="card card--e reveal">
+            <div class="card-top">
+              <div class="app-icon generic-icon" aria-hidden="true">Q</div>
+              <div><span class="status" data-i18n="completed">Completada</span><span class="platforms">Windows</span></div>
+            </div>
+            <h3>CuestionarioApp</h3>
+            <p data-i18n="quiz">Aplicación de escritorio para Windows desarrollada en C# y .NET, con interfaz WinForms, sistema de acceso y base de datos SQLite para trabajar con cuestionarios.</p>
+            <ul class="stack"><li>C#</li><li>.NET 8</li><li>WinForms</li><li>SQLite</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section is-light is-raised story" id="sobre-mi" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="split reveal">
+          <div><span class="kicker" data-i18n="aboutKicker">Sobre mí</span><h2 class="title" id="about-title" data-i18n="aboutTitle">Un camino poco lineal.</h2></div>
+          <div><p class="lead" data-i18n="aboutLead">Siempre he estado cerca de la tecnología, aunque mi camino hasta la Ingeniería Informática ha pasado por muchos lugares antes de volver al código.</p><p class="body" data-i18n="aboutBody">Nací en Cambrils en 1981. Empecé entre diseño, redes y hardware, levanté una pequeña empresa tecnológica y más tarde cambié de escenario por completo. Viví siete años en Tailandia, donde convertí el buceo en mi profesión y llegué a formar a otros instructores. Una lesión de espalda cerró aquella etapa y abrió otra: hoy sigo estudiando, programando y construyendo proyectos propios.</p></div>
+        </div>
+        <h3 class="visually-hidden" data-i18n="timelineTitle">Mi historia, paso a paso</h3>
+        <ol class="timeline reveal">
+          <li class="stop"><span class="time nums">1981</span><h3 data-i18n="t1title">Nací en Cambrils</h3><p data-i18n="t1">Desde pequeño me interesaron los ordenadores, el diseño y los videojuegos.</p></li>
+          <li class="stop"><span class="time nums" data-i18n="t2time">2003–2009 (aprox.)</span><h3 data-i18n="t2title">Creé DIIX</h3><p data-i18n="t2">Entre los 22 y los 28 años trabajé en diseño, redes y ordenadores, y monté mi propia empresa.</p></li>
+          <li class="stop"><span class="time" data-i18n="t3time">Después</span><h3 data-i18n="t3title">Viví en Tailandia</h3><p data-i18n="t3">Me mudé a Tailandia, donde viví siete años. Allí convertí mi afición al buceo en mi profesión.</p></li>
+          <li class="stop"><span class="time nums">2016–2024</span><h3 data-i18n="t4title">Formé instructores de buceo</h3><p data-i18n="t4">En 2016 obtuve la titulación SSI Instructor Trainer. Durante esta etapa formé instructores y recibí premios en 2017 y 2018.</p></li>
+          <li class="stop"><span class="time" data-i18n="today">Hoy</span><h3 data-i18n="t5title">Volví a la informática</h3><p data-i18n="t5">Tras dejar el buceo profesional, regresé a la informática. Ahora estudio en la URV y desarrollo aplicaciones.</p></li>
+        </ol>
+        <div class="present reveal" id="presente">
+          <img src="/assets/images/redgumer-logo-512.webp" alt="Redgumer Dev" width="160" height="160" loading="lazy" decoding="async">
+          <div>
+            <span class="kicker" data-i18n="presentKicker">El presente</span>
+            <h3 data-i18n="presentTitle">Volver al código, pero con otra perspectiva.</h3>
+            <p class="lead" data-i18n="presentLead">La tecnología no es una etapa nueva: es el hilo que ha ido apareciendo una y otra vez a lo largo de mi vida.</p>
+            <p class="body" data-i18n="presentBody">Actualmente curso Ingeniería Informática en la Universitat Rovira i Virgili y dedico buena parte de mi aprendizaje a construir cosas reales. Me interesa transformar problemas concretos en herramientas útiles y seguir ampliando mi forma de desarrollar software.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section diving grain" id="ssi" aria-labelledby="ssi-title">
+      <div class="wrap">
+        <div class="split reveal">
+          <div><span class="kicker" data-i18n="ssiKicker">Tailandia · SSI</span><h2 class="title" id="ssi-title" data-i18n="ssiTitle">De instructor a formar instructores.</h2></div>
+          <div><p class="lead" data-i18n="ssiLead">El buceo empezó como una forma de aprender algo nuevo y acabó convirtiéndose en una carrera profesional.</p><p class="body" data-i18n="ssiBody">En septiembre de 2016 alcancé el nivel de SSI Instructor Trainer. Durante los años siguientes pasé a formar a instructores para que ellos pudieran enseñar a otros. Ese recorrido recibió el reconocimiento de SSI con el premio Instructor Trainer of the Year dos años consecutivos, en 2017 y 2018.</p></div>
+        </div>
+        <ul class="stats reveal">
+          <li class="stat"><span class="big nums" data-i18n="seven">7 años</span><strong data-i18n="livingThailand">Viviendo en Tailandia</strong><p data-i18n="stat1">Una etapa personal y profesional que marcó gran parte de mi trayectoria.</p></li>
+          <li class="stat"><span class="big nums">2016–2024</span><strong>SSI Instructor Trainer</strong><p data-i18n="stat2">Formación de profesionales e instructores dentro del sistema SSI.</p></li>
+          <li class="stat"><span class="big nums">2017 · 2018</span><strong>Instructor Trainer of the Year</strong><p data-i18n="stat3">Reconocimiento de SSI recibido durante dos años consecutivos.</p></li>
+        </ul>
+        <p class="career reveal" data-i18n="career">Una lesión de espalda terminó cerrando mi etapa profesional en el buceo. Fue el momento de cambiar de dirección y recuperar una parte de mí que siempre había estado ahí: la tecnología.</p>
+        <div class="archive reveal">
+          <div class="archive-head"><h3 data-i18n="archiveTitle">Archivo de una etapa importante</h3><p data-i18n="archiveIntro">Formación de instructores, preparación de inmersiones y el reconocimiento de SSI de 2018.</p></div>
+          <div class="gallery">
+            <figure class="photo"><button type="button" data-full="/assets/images/ssi-training.jpg" aria-label="Ampliar foto" data-i18n-aria="lbOpen"><img src="/assets/images/ssi-training.jpg" alt="Xavier Gómez formando instructores SSI" loading="lazy" decoding="async"></button><figcaption data-i18n="cap1">Formación de profesionales e instructores en Tailandia.</figcaption></figure>
+            <figure class="photo"><button type="button" data-full="/assets/images/ssi-diving.jpg" aria-label="Ampliar foto" data-i18n-aria="lbOpen"><img src="/assets/images/ssi-diving.jpg" alt="Xavier Gómez preparando equipo de buceo" loading="lazy" decoding="async"></button><figcaption data-i18n="cap2">Preparación y entrenamiento: la parte práctica de una profesión que fue mucho más que bucear.</figcaption></figure>
+            <figure class="photo award"><button type="button" data-full="/assets/images/ssi-award-2018.jpg" aria-label="Ampliar foto" data-i18n-aria="lbOpen"><img src="/assets/images/ssi-award-2018.jpg" alt="Diploma SSI Instructor Trainer of the Year 2018" loading="lazy" decoding="async"></button><figcaption data-i18n="cap3">SSI Instructor Trainer of the Year 2018.</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section is-dark grain tech" id="tecnologia" aria-labelledby="tech-title">
+      <div class="wrap split">
+        <div class="tech-intro reveal"><span class="kicker" data-i18n="techKicker">Tecnología</span><h2 class="title" id="tech-title" data-i18n="techTitle">Herramientas que voy convirtiendo en oficio.</h2><p class="body" data-i18n="techIntro">Prefiero mostrar las áreas en las que estoy trabajando de verdad y actualizarlas conforme avance.</p></div>
+        <ol class="skills reveal">
+          <li class="skill"><span class="num nums">01</span><div><h3>Android · Kotlin</h3><p data-i18n="skill1">Aplicaciones Android, interfaces móviles, persistencia de datos, geolocalización e integración con Android Auto.</p></div></li>
+          <li class="skill"><span class="num nums">02</span><div><h3 data-i18n="appleTitle">Apple · iOS y iPadOS</h3><p data-i18n="skill3">Desarrollo con Swift y SwiftUI en macOS, con Asistente Taxista Salou ya publicada en la App Store para iPhone y iPad.</p></div></li>
+          <li class="skill"><span class="num nums">03</span><div><h3>Web · Git</h3><p data-i18n="skill2">HTML, CSS, JavaScript, control de versiones y despliegues automáticos. Esta web también forma parte del aprendizaje.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section is-dark contact" id="contacto" aria-labelledby="contact-title">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="kicker" data-i18n="contactKicker">Contacto</span>
+          <h2 class="title" id="contact-title" data-i18n="contactTitle">Si quieres hablar, aquí me encuentras.</h2>
+          <p class="body" data-i18n="contactBody">Para proyectos, tecnología o cualquier propuesta que tenga sentido. El formulario enviará el mensaje de forma privada sin publicar mi dirección de correo.</p>
+          <ul class="socials">
+            <li><a class="text-link" href="https://www.instagram.com/fxavigomez/" target="_blank" rel="noopener noreferrer">Instagram · @fxavigomez</a></li>
+            <li><a class="text-link" href="https://www.youtube.com/c/XaviGomezC" target="_blank" rel="noopener noreferrer">YouTube · XaviGomezC</a></li>
+          </ul>
+        </div>
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="row">
+            <div class="field"><label for="name" data-i18n="name">Nombre</label><input id="name" name="name" type="text" required autocomplete="name" aria-describedby="name-error"><span class="field-error" id="name-error"></span></div>
+            <div class="field"><label for="email" data-i18n="email">Correo</label><input id="email" name="email" type="email" required autocomplete="email" aria-describedby="email-error"><span class="field-error" id="email-error"></span></div>
+          </div>
+          <div class="field"><label for="subject" data-i18n="subject">Asunto</label><input id="subject" name="subject" type="text" required aria-describedby="subject-error"><span class="field-error" id="subject-error"></span></div>
+          <div class="field"><label for="message" data-i18n="message">Mensaje</label><textarea id="message" name="message" required aria-describedby="message-error"></textarea><span class="field-error" id="message-error"></span></div>
+          <div class="turnstile cf-turnstile" data-sitekey="0x4AAAAAAEWffOAxL2xtgbCS" data-theme="dark" data-callback="onTurnstileSuccess" data-expired-callback="onTurnstileExpired" data-error-callback="onTurnstileError"></div>
+          <div class="form-foot">
+            <p class="form-note" data-i18n="privacy">Tu correo no se publica. El formulario se protege con Cloudflare Turnstile.</p>
+            <button class="btn btn--accent" id="submitBtn" type="submit" disabled data-i18n="send">Enviar mensaje</button>
+          </div>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite" data-i18n="formWaiting">Verificando que eres una persona…</p>
+        </form>
+      </div>
+    </section>
   </main>
 
-  <section class="about" id="sobre-mi"><div class="inner">
-    <div class="about-top"><div><div class="kicker" data-i18n="aboutKicker">Sobre mí</div><h2 class="title" data-i18n="aboutTitle">Un camino poco lineal.</h2></div><div class="about-copy"><p class="lead" data-i18n="aboutLead">Siempre he estado cerca de la tecnología, aunque mi camino hasta la Ingeniería Informática ha pasado por muchos lugares antes de volver al código.</p><p class="body" data-i18n="aboutBody">Nací en Cambrils en 1981. Empecé entre diseño, redes y hardware, levanté una pequeña empresa tecnológica y más tarde cambié de escenario por completo. Viví siete años en Tailandia, donde convertí el buceo en mi profesión y llegué a formar a otros instructores. Una lesión de espalda cerró aquella etapa y abrió otra: hoy sigo estudiando, programando y construyendo proyectos propios.</p></div></div>
-    <div class="timeline-head"><h3 data-i18n="timelineTitle">Mi historia, paso a paso</h3><a href="#ssi" data-i18n="timelineHint">Mi etapa en el buceo ↓</a></div>
-    <div class="timeline">
-      <article class="stop" id="timeline-start"><div class="time">1981</div><h4 data-i18n="t1title">Nací en Cambrils</h4><p data-i18n="t1">Desde pequeño me interesaron los ordenadores, el diseño y los videojuegos.</p></article>
-      <article class="stop"><div class="time" data-i18n="t2time">2003–2009 (aprox.)</div><h4 data-i18n="t2title">Creé DIIX</h4><p data-i18n="t2">Entre los 22 y los 28 años trabajé en diseño, redes y ordenadores, y monté mi propia empresa.</p></article>
-      <article class="stop"><div class="time" data-i18n="t3time">Después</div><h4 data-i18n="t3title">Viví en Tailandia</h4><p data-i18n="t3">Me mudé a Tailandia, donde viví siete años. Allí convertí mi afición al buceo en mi profesión.</p></article>
-      <article class="stop"><div class="time">2016–2024</div><h4 data-i18n="t4title">Formé instructores de buceo</h4><p data-i18n="t4">En 2016 obtuve la titulación SSI Instructor Trainer. Durante esta etapa formé instructores y recibí premios en 2017 y 2018.</p></article>
-      <article class="stop"><div class="time" data-i18n="today">Hoy</div><h4 data-i18n="t5title">Volví a la informática</h4><p data-i18n="t5">Tras dejar el buceo profesional, regresé a la informática. Ahora estudio en la URV y desarrollo aplicaciones.</p></article>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div><a class="foot-brand" href="#inicio"><img src="/assets/images/redgumer-logo-512.webp" alt="" width="40" height="40" loading="lazy" decoding="async">Xavier Gómez</a></div>
+        <div class="foot-col"><h2 data-i18n="footProjects">Proyectos</h2><ul><li><a href="/asistente-taxista-salou/">Asistente Taxista Salou</a></li><li><a href="/placablava/">PlacaBlava</a></li></ul></div>
+        <div class="foot-col"><h2 data-i18n="footFollow">Dónde encontrarme</h2><ul><li><a href="https://www.instagram.com/fxavigomez/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.youtube.com/c/XaviGomezC" target="_blank" rel="noopener noreferrer">YouTube</a></li><li><a href="#contacto" data-i18n="navContact">Contacto</a></li></ul></div>
+      </div>
+      <div class="foot-legal"><span>© 2026 Xavier Gómez · fxavigomez.es</span><span>Apple y el logotipo de Apple son marcas comerciales de Apple Inc.</span></div>
     </div>
-    <div class="section-next"><a href="#ssi" data-i18n="nextThailand">Antes de volver al código, hubo otra vida ↓</a></div>
-  </div></section>
+  </footer>
 
-  <section class="diving" id="ssi"><div class="inner">
-    <div class="diving-head"><div><div class="kicker" data-i18n="ssiKicker">Tailandia · SSI</div><h2 class="title" data-i18n="ssiTitle">De instructor a formar instructores.</h2></div><div class="diving-copy"><p class="lead" data-i18n="ssiLead">El buceo empezó como una forma de aprender algo nuevo y acabó convirtiéndose en una carrera profesional.</p><p class="body" data-i18n="ssiBody">En septiembre de 2016 alcancé el nivel de SSI Instructor Trainer. Durante los años siguientes pasé a formar a instructores para que ellos pudieran enseñar a otros. Ese recorrido recibió el reconocimiento de SSI con el premio Instructor Trainer of the Year dos años consecutivos, en 2017 y 2018.</p></div></div>
-    <div class="stats"><article class="stat"><span class="big" data-i18n="seven">7 años</span><strong data-i18n="livingThailand">Viviendo en Tailandia</strong><p data-i18n="stat1">Una etapa personal y profesional que marcó gran parte de mi trayectoria.</p></article><article class="stat"><span class="big">2016–2024</span><strong>SSI Instructor Trainer</strong><p data-i18n="stat2">Formación de profesionales e instructores dentro del sistema SSI.</p></article><article class="stat"><span class="big">2017 · 2018</span><strong>Instructor Trainer of the Year</strong><p data-i18n="stat3">Reconocimiento de SSI recibido durante dos años consecutivos.</p></article></div>
-    <div class="career"><p data-i18n="career">Una lesión de espalda terminó cerrando mi etapa profesional en el buceo. Fue el momento de cambiar de dirección y recuperar una parte de mí que siempre había estado ahí: la tecnología.</p></div>
-    <div class="archive"><div class="archive-head"><h3 data-i18n="archiveTitle">Archivo de una etapa importante</h3><p data-i18n="archiveIntro">Formación de instructores, preparación de inmersiones y el reconocimiento de SSI de 2018.</p></div><div class="gallery">
-      <figure class="photo" data-full="assets/images/ssi-training.jpg"><img src="assets/images/ssi-training.jpg" alt="Xavier Gómez formando instructores SSI" loading="lazy" decoding="async"><figcaption class="caption" data-i18n="cap1">Formación de profesionales e instructores en Tailandia.</figcaption></figure>
-      <figure class="photo" data-full="assets/images/ssi-diving.jpg"><img src="assets/images/ssi-diving.jpg" alt="Xavier Gómez preparando equipo de buceo" loading="lazy" decoding="async"><figcaption class="caption" data-i18n="cap2">Preparación y entrenamiento: la parte práctica de una profesión que fue mucho más que bucear.</figcaption></figure>
-      <figure class="photo award" data-full="assets/images/ssi-award-2018.jpg"><img src="assets/images/ssi-award-2018.jpg" alt="Instructor Trainer of the Year 2018 SSI" loading="lazy" decoding="async"><figcaption class="caption" data-i18n="cap3">SSI Instructor Trainer of the Year 2018.</figcaption></figure>
-    </div></div>
-    <div class="section-next"><a href="#presente" data-i18n="nextPresent">De Tailandia al presente ↓</a></div>
-  </div></section>
+  <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada">
+    <button type="button" aria-label="Cerrar" data-i18n-aria="lbClose">×</button>
+    <img src="" alt="">
+  </dialog>
 
-  <section class="present" id="presente"><div class="inner present-grid"><div class="mark"><img src="assets/images/redgumer-logo-512.webp" alt="Redgumer Dev" width="340" height="340" loading="lazy" decoding="async"></div><div><div class="kicker" data-i18n="presentKicker">El presente</div><h2 class="title" data-i18n="presentTitle">Volver al código, pero con otra perspectiva.</h2><p class="lead" data-i18n="presentLead">La tecnología no es una etapa nueva: es el hilo que ha ido apareciendo una y otra vez a lo largo de mi vida.</p><p class="body" data-i18n="presentBody">Actualmente curso Ingeniería Informática en la Universitat Rovira i Virgili y dedico buena parte de mi aprendizaje a construir cosas reales. Me interesa transformar problemas concretos en herramientas útiles y seguir ampliando mi forma de desarrollar software.</p><div class="section-next"><a href="#proyectos" data-i18n="nextProjects">Lo que estoy construyendo ahora ↓</a></div></div></div></section>
-
-  <section class="projects" id="proyectos"><div class="inner"><div class="projects-head"><div><div class="kicker" data-i18n="projectsKicker">Proyectos</div><h2 class="title" data-i18n="projectsTitle">Aprender construyendo.</h2></div><p data-i18n="projectsIntro">Aquí reúno las aplicaciones y proyectos que he desarrollado hasta ahora, desde herramientas personales hasta los proyectos que siguen creciendo.</p></div><div class="cards">
-    <article class="card card--featured card--with-icon"><div class="meta"><span data-i18n="published">Publicada</span><span>Android · iOS</span></div><img class="project-app-icon" src="/assets/images/asistente-taxista-salou-logo.png" alt="Icono de Asistente Taxista Salou" width="88" height="88" loading="lazy" decoding="async"><h3>Asistente Taxista Salou</h3><p data-i18n="taxi">Aplicación para Android e iOS con consultas y herramientas para taxistas: vuelos, trenes, eventos, farmacias, tarifas y funciones profesionales según permisos.</p><div class="project-links"><a href="/asistente-taxista-salou/">Información, soporte y privacidad</a><div class="store-links" role="group" aria-label="Descargar Asistente Taxista Salou"><a class="store-badge store-badge--apple" href="https://apps.apple.com/es/app/asistente-taxista-salou/id6821425402" target="_blank" rel="noopener noreferrer" aria-label="Descargar Asistente Taxista Salou en App Store"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Descargar en App Store" width="144" height="48" loading="lazy" decoding="async"></a><a class="store-badge store-badge--google" href="https://play.google.com/store/apps/details?id=com.taxisalou.app" target="_blank" rel="noopener noreferrer" aria-label="Descargar Asistente Taxista Salou en Google Play"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Disponible en Google Play" width="162" height="63" loading="lazy" decoding="async"></a></div></div><div class="tags"><span>Kotlin</span><span>SwiftUI</span><span>Android</span><span>iOS</span><span>Android Auto</span><span>GPS</span></div></article>
-    <article class="card card--with-icon"><div class="meta"><span data-i18n="testing">En pruebas</span><span>Android · iOS</span></div><img class="project-app-icon" src="/assets/images/placablava-icon.svg" alt="Icono de PlacaBlava" width="96" height="96" loading="lazy" decoding="async"><h3>PlacaBlava</h3><p data-i18n="placablava">App para Android e iOS que lee la matrícula azul de taxis y VTC y ayuda a comprobar en el registro oficial si tienen autorización en vigor. La lectura se hace en el propio móvil y no se guardan fotos.</p><div class="project-links"><a href="/placablava/" data-i18n="placablavaLink">Información y privacidad</a></div><div class="tags"><span>Flutter</span><span>OCR</span><span>Apple Vision</span><span>ML Kit</span></div></article>
-
-    <article class="card card--with-icon"><div class="meta"><span data-i18n="projectLabel">Proyecto</span><span>Android</span></div><img class="project-app-icon" src="/assets/images/taxi-assistant-icon.svg" alt="Icono de Taxi Assistant" width="96" height="96" loading="lazy" decoding="async"><h3>Taxi Assistant</h3><p data-i18n="taxiAssistant">Aplicación Android para registrar y organizar información del trabajo diario del taxi, con OCR, geolocalización, almacenamiento local y gestión segura del histórico.</p><div class="tags"><span>Android</span><span>OCR</span><span>Room</span><span>GPS</span></div></article>
-    <article class="card card--with-icon"><div class="meta"><span data-i18n="projectLabel">Proyecto</span><span>Android</span></div><img class="project-app-icon" src="/assets/images/taxi-zone-mapper-icon.svg" alt="Icono de Taxi Zone Mapper" width="96" height="96" loading="lazy" decoding="async"><h3>Taxi Zone Mapper</h3><p data-i18n="taxiMapper">Herramienta Android creada para capturar y estructurar información de zonas mediante geolocalización y reconocimiento de texto con ML Kit.</p><div class="tags"><span>Kotlin</span><span>Android</span><span>ML Kit</span><span>GPS</span></div></article>
-    <article class="card card--with-icon"><div class="meta"><span data-i18n="completed">Completada</span><span>Windows</span></div><div class="project-generic-icon" role="img" aria-label="Icono genérico de CuestionarioApp"><span aria-hidden="true">Q</span></div><h3>CuestionarioApp</h3><p data-i18n="quiz">Aplicación de escritorio para Windows desarrollada en C# y .NET, con interfaz WinForms, sistema de acceso y base de datos SQLite para trabajar con cuestionarios.</p><div class="tags"><span>C#</span><span>.NET 8</span><span>WinForms</span><span>SQLite</span></div></article>
-  </div><div class="section-next"><a href="#tecnologia" data-i18n="nextTech">Las herramientas detrás de los proyectos ↓</a></div></div></section>
-
-  <section class="skills" id="tecnologia"><div class="inner"><div class="skills-head"><div><div class="kicker" data-i18n="techKicker">Tecnología</div><h2 class="title" data-i18n="techTitle">Herramientas que voy convirtiendo en oficio.</h2></div><p data-i18n="techIntro">Prefiero mostrar las áreas en las que estoy trabajando de verdad y actualizarlas conforme avance.</p></div><div class="skill-grid"><article class="skill"><div class="num">01</div><h3>Android · Kotlin</h3><p data-i18n="skill1">Aplicaciones Android, interfaces móviles, persistencia de datos, geolocalización e integración con Android Auto.</p></article><article class="skill"><div class="num">02</div><h3>Web · Git</h3><p data-i18n="skill2">HTML, CSS, JavaScript, control de versiones y despliegues automáticos. Esta web también forma parte del aprendizaje.</p></article><article class="skill"><div class="num">03</div><h3 data-i18n="appleTitle">Apple · iOS y iPadOS</h3><p data-i18n="skill3">Desarrollo con Swift y SwiftUI en macOS, con Asistente Taxista Salou ya publicada en la App Store para iPhone y iPad.</p></article></div><div class="section-next"><a href="#contacto" data-i18n="nextContact">Hablemos ↓</a></div></div></section>
-
-  <section class="contact" id="contacto"><div class="inner contact-grid"><div class="contact-copy"><div class="kicker" data-i18n="contactKicker">Contacto</div><h2 class="title" data-i18n="contactTitle">Si quieres hablar, aquí me encuentras.</h2><p data-i18n="contactBody">Para proyectos, tecnología o cualquier propuesta que tenga sentido. El formulario enviará el mensaje de forma privada sin publicar mi dirección de correo.</p><div class="socials"><a class="social" href="https://www.instagram.com/fxavigomez/" target="_blank" rel="noopener noreferrer">Instagram · @fxavigomez</a><a class="social" href="https://www.youtube.com/c/XaviGomezC" target="_blank" rel="noopener noreferrer">YouTube · XaviGomezC</a></div></div>
-    <form class="form" id="contactForm" novalidate><div class="row"><div class="field"><label for="name" data-i18n="name">Nombre</label><input id="name" name="name" type="text" required autocomplete="name"></div><div class="field"><label for="email" data-i18n="email">Correo</label><input id="email" name="email" type="email" required autocomplete="email"></div></div><div class="field"><label for="subject" data-i18n="subject">Asunto</label><input id="subject" name="subject" type="text" required></div><div class="field"><label for="message" data-i18n="message">Mensaje</label><textarea id="message" name="message" required></textarea></div><div class="turnstile cf-turnstile" data-sitekey="0x4AAAAAAEWffOAxL2xtgbCS" data-theme="dark" data-callback="onTurnstileSuccess" data-expired-callback="onTurnstileExpired" data-error-callback="onTurnstileError"></div><div class="form-foot"><p class="form-note" data-i18n="privacy">Tu correo no se publica. El formulario se protege con Cloudflare Turnstile.</p><button class="submit" id="submitBtn" type="submit" disabled data-i18n="send">Enviar mensaje</button></div><p class="form-status" id="formStatus">Verificando que eres una persona…</p></form>
-  </div></section>
-
-  <footer><div>© 2026 Xavier Gómez · fxavigomez.es <small class="apple-credit">Apple y el logotipo de Apple son marcas comerciales de Apple Inc.</small></div><img src="assets/images/redgumer-logo-512.webp" alt="Redgumer Dev" width="36" height="36" loading="lazy" decoding="async"></footer>
-
-  <div class="lightbox" id="lightbox" aria-hidden="true"><button type="button" tabindex="-1" aria-label="Cerrar">×</button><img src="assets/images/ssi-training.jpg" alt="Imagen ampliada"></div>
-    <script src="assets/app.js" defer></script>
+  <script src="/assets/app.js" defer></script>
 </body>
 </html>
