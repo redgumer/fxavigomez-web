@@ -82,7 +82,29 @@ Degradado de texto de izquierda a derecha: `#F5F3EE` → `#A8A296` sobre oscuro,
 - 500 ms para movimiento (`--t-move`), 300 ms para color y opacidad (`--t-fade`), nunca menos de 200 ms.
 - Apariciones al hacer scroll con la clase `.reveal`: 700 ms, una sola vez por elemento, mediante `IntersectionObserver`.
 - Con `prefers-reduced-motion: reduce`, solo fundidos y sin scroll suave.
-- Animar solo `transform` y `opacity`.
+- Animar solo `transform` y `opacity` (o sus propiedades sueltas `translate` y `scale`).
+
+### Animación ligada al scroll
+
+Va en el bloque "Motion" de `home.css`. Es solo CSS (`animation-timeline: scroll()` / `view()`), sin JavaScript ni librerías. Está dentro de `@supports (animation-timeline: view())`: en los navegadores que no lo soportan, la página se ve estática y completa.
+
+| Efecto | Dónde |
+|---|---|
+| Barra de progreso de lectura de 2 px, en acento | Borde superior de la ventana |
+| La foto de portada baja más despacio que la página y el texto se eleva y se desvanece | Portada |
+| La línea de cada etapa se dibuja al llegar (en escritorio, de izquierda a derecha como una sola línea) | Historia |
+| La página "se hunde": la sección se tiñe de `#0C1B2B` mientras sale, y el capítulo de buceo empieza sin corte | Historia → buceo |
+| Burbujas que suben lentamente (decorativas, `aria-hidden`) | Buceo |
+| Las fotos se desplazan un poco dentro del marco, salvo el diploma | Galería |
+| La línea de cada área se dibuja en acento | Tecnología |
+
+Además, al cargar, los elementos de la portada entran escalonados (80 ms entre ellos) y las tarjetas de proyectos aparecen una tras otra.
+
+### Transiciones entre páginas
+
+`base.css` activa `@view-transition` para navegar entre la portada y las páginas de apps. La cabecera se mantiene en su sitio, y el icono de la app pasa de la tarjeta de la portada a la página de la app. Para eso, cada página tiene que tener como mucho una imagen de cada icono. Si una app nueva necesita el mismo efecto, añade su selector junto a los de `app-taxi-salou` y `app-placablava`.
+
+Con `prefers-reduced-motion: reduce` no hay ninguna de estas animaciones, ni las transiciones entre páginas.
 
 ## Componentes
 

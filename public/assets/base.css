@@ -191,6 +191,17 @@ p { text-wrap: pretty; }
   .foot-grid { grid-template-columns: 1fr; }
 }
 
+/* Page transitions between the home page and the app pages (Chrome, Edge, Safari 18.2+) */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
+::view-transition-group(*) { animation-duration: var(--t-move); animation-timing-function: var(--ease); }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: var(--t-fade); }
+.site-header { view-transition-name: site-header; }
+/* The same app icon on the home page and on its own page morphs between both */
+img[src*="asistente-taxista-salou-logo"] { view-transition-name: app-taxi-salou; }
+img[src*="placablava-icon"] { view-transition-name: app-placablava; }
+
 /* Scroll reveal */
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity 700ms var(--ease), transform 700ms var(--ease); }
 .reveal.is-visible { opacity: 1; transform: none; }
