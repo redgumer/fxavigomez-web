@@ -1,6 +1,6 @@
 # Xavier Gómez
 
-> Web personal de Xavier Gómez, estudiante de Ingeniería Informática en la Universitat Rovira i Virgili (URV) y desarrollador de apps para Android e iOS. Incluye sus proyectos, su trayectoria y las páginas públicas de sus aplicaciones.
+> Web personal de Xavier Gómez, estudiante de Ingeniería Informática y desarrollador de apps para Android e iOS. Incluye sus proyectos, su trayectoria y las páginas públicas de sus aplicaciones.
 
 La portada está disponible en castellano, catalán, inglés y tailandés (el idioma se cambia en la propia página; la URL es la misma). Las páginas de PlacaBlava existen en castellano y en catalán.
 
