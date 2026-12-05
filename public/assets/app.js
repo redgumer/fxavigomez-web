@@ -36,19 +36,16 @@
     setLang((()=>{try{return localStorage.getItem('fxavi-lang')}catch(e){return null}})()||'es');
 
     /* Current section in navigation */
+    /* Every section maps to the menu entry it belongs to; the hero to none. The diving chapter is part of "Sobre mí". */
     const navLinks=[...document.querySelectorAll('.nav a')];
-    const sections=navLinks.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    const navFor={proyectos:'#proyectos','sobre-mi':'#sobre-mi',ssi:'#sobre-mi',tecnologia:'#tecnologia',contacto:'#contacto'};
+    function setCurrent(href){navLinks.forEach(a=>{if(a.getAttribute('href')===href)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
     if('IntersectionObserver' in window){
+      /* One observer and a thin band across the middle of the screen: whichever section crosses it is the current one */
       const navObserver=new IntersectionObserver(entries=>{
-        entries.forEach(entry=>{
-          if(!entry.isIntersecting)return;
-          navLinks.forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+entry.target.id));
-          navLinks.forEach(a=>{if(a.hasAttribute('aria-current'))a.setAttribute('aria-current','true')});
-        });
+        entries.forEach(entry=>{if(entry.isIntersecting)setCurrent(navFor[entry.target.id]||null)});
       },{rootMargin:'-45% 0px -50% 0px'});
-      sections.forEach(s=>navObserver.observe(s));
-      const hero=document.getElementById('inicio');
-      new IntersectionObserver(([e])=>{if(e.isIntersecting)navLinks.forEach(a=>a.removeAttribute('aria-current'))},{rootMargin:'-45% 0px -50% 0px'}).observe(hero);
+      ['inicio',...Object.keys(navFor)].forEach(id=>{const s=document.getElementById(id);if(s)navObserver.observe(s)});
 
       /* Scroll reveals, once per element */
       const revealObserver=new IntersectionObserver(entries=>{

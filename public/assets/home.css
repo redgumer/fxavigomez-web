@@ -285,7 +285,7 @@ body { background: var(--d-base); color: var(--d-text); }
 }
 .store:hover { opacity: .85; }
 .store:active { transform: scale(.98); }
-.store img { height: 100%; width: auto; }
+.store img { flex: none; height: 100%; width: auto; max-width: none; }
 .store--apple { padding: 0; }
 .store--apple img { height: 48px; }
 .store--google img { height: 70px; margin: -11px -4px; }
@@ -560,7 +560,7 @@ body { background: var(--d-base); color: var(--d-text); }
   .form { padding: 24px; }
   .form-foot { flex-direction: column; align-items: stretch; }
   .career { margin-left: 0; }
-  .brand span { display: none; }
+  .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
 
 /* ───────── Motion ─────────
