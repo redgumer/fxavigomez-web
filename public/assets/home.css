@@ -162,13 +162,27 @@ body { background: var(--d-base); color: var(--d-text); }
   align-items: end;
   padding: 160px 48px 96px;
   overflow: hidden;
+  isolation: isolate;
   background-color: var(--d-base);
+  view-timeline: --hero;
+}
+/* Photo and its veil live on separate layers so the photo can move on scroll */
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.hero::before {
+  z-index: -2;
+  background: url("/assets/images/hero-xavier.webp") center / cover no-repeat;
+}
+.hero::after {
+  z-index: -1;
   background-image:
     linear-gradient(90deg, rgba(20, 18, 15, .96) 0%, rgba(20, 18, 15, .82) 32%, rgba(20, 18, 15, .2) 62%, rgba(20, 18, 15, 0) 85%),
-    linear-gradient(180deg, rgba(20, 18, 15, 0) 60%, rgba(20, 18, 15, .9) 100%),
-    url("/assets/images/hero-xavier.webp");
-  background-size: cover;
-  background-position: center;
+    linear-gradient(180deg, rgba(20, 18, 15, 0) 60%, rgba(20, 18, 15, .9) 100%);
 }
 .hero-copy { max-width: 680px; }
 .hero .kicker { margin-bottom: 24px; }
@@ -290,6 +304,7 @@ body { background: var(--d-base); color: var(--d-text); }
 .card--featured .stack { color: var(--d-muted); }
 
 /* ───────── Story ───────── */
+.story { position: relative; view-timeline: --story; }
 .story .split { margin-bottom: 96px; }
 .story .lead { margin-bottom: 24px; }
 .timeline {
@@ -298,7 +313,7 @@ body { background: var(--d-base); color: var(--d-text); }
   gap: 24px;
   list-style: none;
 }
-.stop { padding-top: 24px; border-top: 1px solid var(--l-line); }
+.stop { position: relative; padding-top: 24px; border-top: 1px solid var(--l-line); }
 .stop .time { display: block; margin-bottom: 40px; font-size: var(--fs-sm); line-height: var(--lh-sm); font-weight: 600; color: var(--accent-ink); }
 .stop h3 { font-size: var(--fs-lg); line-height: var(--lh-lg); margin-bottom: 8px; letter-spacing: -.01em; }
 .stop p { font-size: var(--fs-sm); line-height: var(--lh-sm); color: var(--l-muted); }
@@ -318,7 +333,7 @@ body { background: var(--d-base); color: var(--d-text); }
 .present .lead { font-size: var(--fs-xl); line-height: var(--lh-xl); margin-bottom: 16px; }
 
 /* ───────── Diving chapter ───────── */
-.diving { background: var(--sea-base); color: var(--d-text); }
+.diving { background: var(--sea-base); color: var(--d-text); overflow: hidden; }
 .diving .body { color: var(--sea-muted); }
 .diving .split { margin-bottom: 80px; }
 .diving .lead { margin-bottom: 24px; }
@@ -421,6 +436,7 @@ body { background: var(--d-base); color: var(--d-text); }
   gap: 16px;
   padding: 32px 0;
   border-top: 1px solid var(--d-line);
+  position: relative;
 }
 .skill:last-child { border-bottom: 1px solid var(--d-line); }
 .skill .num { font-size: var(--fs-sm); line-height: var(--lh-sm); font-weight: 600; color: var(--accent); padding-top: 4px; }
@@ -528,12 +544,8 @@ body { background: var(--d-base); color: var(--d-text); }
 }
 
 @media (max-width: 700px) {
-  .hero {
-    background-image:
-      linear-gradient(180deg, rgba(20, 18, 15, .1) 0%, rgba(20, 18, 15, .3) 36%, rgba(20, 18, 15, .94) 72%, #14120F 100%),
-      url("/assets/images/hero-xavier-mobile.webp");
-    background-position: 68% top;
-  }
+  .hero::before { background-image: url("/assets/images/hero-xavier-mobile.webp"); background-position: 68% top; }
+  .hero::after { background-image: linear-gradient(180deg, rgba(20, 18, 15, .1) 0%, rgba(20, 18, 15, .3) 36%, rgba(20, 18, 15, .94) 72%, #14120F 100%); }
   .hero .intro { font-size: var(--fs-lg); line-height: var(--lh-lg); }
   .lead { font-size: var(--fs-xl); line-height: var(--lh-xl); }
   .body { font-size: var(--fs-base); line-height: var(--lh-base); }
@@ -549,6 +561,149 @@ body { background: var(--d-base); color: var(--d-text); }
   .form-foot { flex-direction: column; align-items: stretch; }
   .career { margin-left: 0; }
   .brand span { display: none; }
+}
+
+/* ───────── Motion ─────────
+   Everything here is progressive: without support or with reduced motion the page is static and complete.
+   Only transform, translate, scale and opacity are animated. */
+
+/* Hero entrance on load */
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+@keyframes fade-in { from { opacity: 0; } }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy > * { animation: rise 800ms var(--ease) both; }
+  .hero-copy > :nth-child(2) { animation-delay: 80ms; }
+  .hero-copy > :nth-child(3) { animation-delay: 160ms; }
+  .hero-copy > :nth-child(4) { animation-delay: 240ms; }
+  .hero-copy > :nth-child(5) { animation-delay: 320ms; }
+  .hero::before { animation: fade-in 1200ms var(--ease) both; }
+
+  /* Project cards arrive one after another */
+  .cards .reveal.is-visible:nth-child(2) { transition-delay: 80ms; }
+  .cards .reveal.is-visible:nth-child(3) { transition-delay: 160ms; }
+  .cards .reveal.is-visible:nth-child(4) { transition-delay: 80ms; }
+  .cards .reveal.is-visible:nth-child(5) { transition-delay: 160ms; }
+  .cards .card:hover { transition-delay: 0s; }
+}
+
+/* Bubbles in the diving chapter */
+.bubbles { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.bubbles span {
+  position: absolute;
+  bottom: -32px;
+  width: 12px;
+  height: 12px;
+  border: 1px solid rgba(159, 183, 204, .35);
+  border-radius: var(--r-full);
+  opacity: 0;
+}
+@keyframes bubble {
+  0% { opacity: 0; transform: translateY(0); }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-110vh); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bubbles span { animation: bubble 14s linear infinite; }
+  .bubbles span:nth-child(1) { left: 8%; animation-delay: 0s; }
+  .bubbles span:nth-child(2) { left: 22%; width: 8px; height: 8px; animation-delay: 4s; animation-duration: 11s; }
+  .bubbles span:nth-child(3) { left: 41%; width: 16px; height: 16px; animation-delay: 8s; animation-duration: 17s; }
+  .bubbles span:nth-child(4) { left: 63%; width: 8px; height: 8px; animation-delay: 2s; animation-duration: 12s; }
+  .bubbles span:nth-child(5) { left: 79%; animation-delay: 6s; animation-duration: 15s; }
+  .bubbles span:nth-child(6) { left: 92%; width: 6px; height: 6px; animation-delay: 10s; animation-duration: 10s; }
+}
+
+/* Scroll-driven motion (Chrome, Edge, Safari 26+) */
+@keyframes hero-drift { to { translate: 0 18%; scale: 1.08; } }
+@keyframes hero-leave { to { opacity: 0; translate: 0 -64px; } }
+@keyframes draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes sink { from { opacity: 0; } to { opacity: .88; } }
+@keyframes photo-drift { from { translate: 0 -5%; } to { translate: 0 5%; } }
+@keyframes progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    /* Reading progress along the top edge */
+    body::before {
+      content: "";
+      position: fixed;
+      z-index: calc(var(--z-header) + 1);
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--accent);
+      transform-origin: 0 50%;
+      animation: progress linear both;
+      animation-timeline: scroll(root);
+    }
+
+    /* Hero: the photo drifts slower than the page and the text lifts away */
+    .hero::before {
+      animation: fade-in 1200ms var(--ease) both, hero-drift linear both;
+      animation-timeline: auto, --hero;
+      animation-range: normal, exit 0% exit 100%;
+    }
+    .hero .wrap { animation: hero-leave linear both; animation-timeline: --hero; animation-range: exit 0% exit 70%; }
+
+    /* Story: the timeline draws itself, stop by stop */
+    .stop::before {
+      content: "";
+      position: absolute;
+      top: -1px;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--accent-ink);
+      transform-origin: 0 50%;
+      animation: draw linear both;
+      animation-timeline: view();
+      animation-range: entry 100% cover 55%;
+    }
+
+    /* Story → diving: the page sinks into deep water as the chapter ends */
+    .story::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: var(--sea-base);
+      pointer-events: none;
+      animation: sink linear both;
+      animation-timeline: --story;
+      animation-range: exit 5% exit 95%;
+    }
+
+    /* Gallery photos move slightly inside their frames (not the diploma, its text must stay whole) */
+    .photo:not(.award) img { scale: 1.12; animation: photo-drift linear both; animation-timeline: view(); }
+
+    /* Technology: each skill line draws in accent */
+    .skill::before {
+      content: "";
+      position: absolute;
+      top: -1px;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: var(--accent);
+      transform-origin: 0 50%;
+      animation: draw linear both;
+      animation-timeline: view();
+      animation-range: entry 100% cover 45%;
+    }
+  }
+}
+
+/* Desktop timeline is one row: draw it left to right as a single line */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) and (min-width: 1081px) {
+    .timeline { view-timeline: --timeline; }
+    .stop::before { animation-timeline: --timeline; }
+    .stop:nth-child(1)::before { animation-range: entry 100% cover 30%; }
+    .stop:nth-child(2)::before { animation-range: cover 30% cover 36%; }
+    .stop:nth-child(3)::before { animation-range: cover 36% cover 42%; }
+    .stop:nth-child(4)::before { animation-range: cover 42% cover 48%; }
+    .stop:nth-child(5)::before { animation-range: cover 48% cover 54%; }
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
