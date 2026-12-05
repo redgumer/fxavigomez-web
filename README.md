@@ -20,7 +20,7 @@ Web personal de Xavier Gómez: portfolio, trayectoria y páginas públicas de su
 │   ├── placablava/                 Landing + privacidad y condiciones en castellano
 │   │   └── ca/                     Las mismas páginas en catalán
 │   ├── proyectos/                  Fichas de los proyectos sin página propia de app
-│   │   ├── diveprelude/            App de buceo (en desarrollo)
+│   │   ├── diveprelude/            App de buceo (en desarrollo), con versión en inglés en en/
 │   │   ├── taxi-assistant/
 │   │   ├── taxi-zone-mapper/
 │   │   └── cuestionarioapp/
@@ -155,7 +155,7 @@ Con `cwebp` (Homebrew): `cwebp -q 80 -resize 800 0 foto.jpg -o foto-800.webp`.
 | `/placablava/` · `/placablava/ca/` | Información (castellano · catalán) |
 | `/placablava/privacidad/` · `/placablava/ca/privacitat/` | Privacidad |
 | `/placablava/condiciones/` · `/placablava/ca/condicions/` | Condiciones de uso |
-| `/proyectos/diveprelude/` | Ficha de DivePrelude (app de buceo en desarrollo) |
+| `/proyectos/diveprelude/` · `/proyectos/diveprelude/en/` | Ficha de DivePrelude (castellano · inglés) |
 | `/proyectos/taxi-assistant/` · `/proyectos/taxi-zone-mapper/` · `/proyectos/cuestionarioapp/` | Fichas del resto de proyectos |
 
 Los textos legales de Asistente Taxista Salou se migraron de las páginas antiguas de Firebase Hosting. Firebase sigue siendo infraestructura técnica de la app; fxavigomez.es es su identidad pública.

@@ -14,6 +14,8 @@
       document.documentElement.lang=lang;
       nodes.forEach(n=>{const k=n.dataset.i18n;if(!k){if(n===status)n.textContent='';return}const v=t(k);if(v)n.textContent=v});
       ariaNodes.forEach(n=>{const v=t(n.dataset.i18nAria);if(v)n.setAttribute('aria-label',v)});
+      /* Pages that exist in English: point to them when the page is in English */
+      document.querySelectorAll('[data-href-en]').forEach(a=>{if(!a.dataset.hrefEs)a.dataset.hrefEs=a.getAttribute('href');a.setAttribute('href',lang==='en'?a.dataset.hrefEn:a.dataset.hrefEs)});
       langButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
       updateMenuLabel();
       document.querySelectorAll('#contactForm [aria-invalid="true"]').forEach(validateField);
