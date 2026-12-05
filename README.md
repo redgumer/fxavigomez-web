@@ -113,7 +113,16 @@ La cabecera y el pie de página están repetidos en cada HTML (13 archivos). Si 
 
 - Fotos en WebP, con una versión de 800 px y otra a tamaño completo (máximo 1600 px), usando `srcset` y `sizes`.
 - Iconos de apps en WebP al doble del tamaño mostrado.
-- Las imágenes para redes sociales (`og:image`) en JPG o PNG, a 1200×630.
+- Las imágenes para redes sociales (`og:image`) en JPG o PNG, a 1200×630. Cada app tiene la suya (`og-asistente-taxista-salou.jpg`, `og-placablava.jpg` y `og-placablava-ca.jpg`), compartida por todas sus páginas. Se generan a partir de una página HTML de 1200×630 con el mismo estilo de la web, capturada con Chrome sin interfaz:
+
+  ```bash
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars --allow-file-access-from-files --window-size=1200,630 --screenshot=og.png plantilla.html
+  sips -s format jpeg -s formatOptions 82 og.png --out og.jpg
+  ```
+
+### Datos estructurados (Google)
+
+Cada página lleva JSON-LD en el `<head>`: la portada, `Person` y `WebSite`; las páginas principales de las apps, `MobileApplication` (con enlaces a las tiendas, capturas y precio, si está publicada); y todas las páginas interiores, `BreadcrumbList` (Inicio › App › Página). Si cambias el nombre, la descripción o las tiendas de una app, actualiza también su JSON-LD. Para comprobarlo: https://search.google.com/test/rich-results
 
 Con `cwebp` (Homebrew): `cwebp -q 80 -resize 800 0 foto.jpg -o foto-800.webp`.
 
