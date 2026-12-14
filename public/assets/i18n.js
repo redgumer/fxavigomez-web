@@ -4,7 +4,7 @@
 window.I18N = {
   es: {
     inDev: "En desarrollo",
-    divePrelude: "App Android para preparar inmersiones: un mapa con los puntos de buceo y fichas con profundidad, dificultad, acceso, fauna y riesgos. Empieza con 48 puntos de Koh Tao, en Tailandia.",
+    divePrelude: "App Android para preparar inmersiones: un mapa con los puntos de buceo y fichas con profundidad, dificultad, acceso, fauna y riesgos. El catálogo empieza en Koh Tao, Tailandia.",
     projectLink: "Ver la ficha del proyecto",
     ssiApp: "Hoy esa experiencia vuelve en forma de app.",
     navAbout: "Sobre mí",
@@ -107,7 +107,7 @@ window.I18N = {
   },
   ca: {
     inDev: "En desenvolupament",
-    divePrelude: "App Android per preparar immersions: un mapa amb els punts de busseig i fitxes amb profunditat, dificultat, accés, fauna i riscos. Comença amb 48 punts de Koh Tao, a Tailàndia.",
+    divePrelude: "App Android per preparar immersions: un mapa amb els punts de busseig i fitxes amb profunditat, dificultat, accés, fauna i riscos. El catàleg comença a Koh Tao, Tailàndia.",
     projectLink: "Veure la fitxa del projecte",
     ssiApp: "Avui aquesta experiència torna en forma d’app.",
     navAbout: "Sobre mi",
@@ -210,7 +210,7 @@ window.I18N = {
   },
   en: {
     inDev: "In development",
-    divePrelude: "Android app to plan dives: a map of dive sites and site guides with depth, difficulty, access, marine life and hazards. It starts with 48 sites in Koh Tao, Thailand.",
+    divePrelude: "Android app to plan dives: a map of dive sites and site guides with depth, difficulty, access, marine life and hazards. The catalogue starts in Koh Tao, Thailand.",
     projectLink: "See the project page",
     ssiApp: "Today that experience comes back as an app.",
     navAbout: "About me",
@@ -313,7 +313,7 @@ window.I18N = {
   },
   th: {
     inDev: "กำลังพัฒนา",
-    divePrelude: "แอป Android สำหรับเตรียมการดำน้ำ: แผนที่จุดดำน้ำและข้อมูลแต่ละจุด ทั้งความลึก ระดับความยาก การเดินทาง สัตว์ทะเล และความเสี่ยง เริ่มต้นด้วย 48 จุดที่เกาะเต่า ประเทศไทย",
+    divePrelude: "แอป Android สำหรับเตรียมการดำน้ำ: แผนที่จุดดำน้ำและข้อมูลแต่ละจุด ทั้งความลึก ระดับความยาก การเดินทาง สัตว์ทะเล และความเสี่ยง แคตตาล็อกเริ่มต้นที่เกาะเต่า ประเทศไทย",
     projectLink: "ดูรายละเอียดโครงการ",
     ssiApp: "วันนี้ประสบการณ์นั้นกลับมาในรูปแบบแอป",
     navAbout: "เกี่ยวกับผม",

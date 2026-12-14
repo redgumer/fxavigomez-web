@@ -1,0 +1,42 @@
+.diveprelude {
+  --dp-abyss: #081823;
+  --dp-navy: #132c3e;
+  --dp-reef: #237494;
+  --dp-lagoon: #38c1d4;
+  --dp-foam: #f0f9fa;
+  --dp-mist: #a4ceda;
+}
+
+.diveprelude .hero {
+  background: var(--dp-abyss);
+  color: var(--dp-foam);
+}
+
+.diveprelude .eyebrow { color: var(--dp-lagoon); }
+.diveprelude .hero__lead { color: var(--dp-mist); }
+
+.diveprelude .hero h1 {
+  background: none;
+  padding: 0;
+}
+
+.diveprelude h1 img {
+  width: min(100%, 560px);
+  height: auto;
+  margin-block: 20px;
+}
+
+.diveprelude .app-logo {
+  box-shadow: none;
+  border: 1px solid var(--dp-reef);
+}
+
+.diveprelude .project-shots img {
+  border-color: var(--dp-navy);
+  background: var(--dp-abyss);
+}
+
+@media (max-width: 900px) {
+  .diveprelude .hero__inner { grid-template-columns: minmax(0, 1fr); }
+  .diveprelude .app-logo { display: none; }
+}
