@@ -11,6 +11,8 @@ La portada está disponible en castellano, catalán, inglés y tailandés (el id
 ## Proyectos
 
 - [Asistente Taxista Salou](https://fxavigomez.es/asistente-taxista-salou/): App publicada para Android, iPhone y iPad con consultas y herramientas para taxistas de Salou y su entorno. Aplicación independiente y no oficial. Información, soporte y textos legales.
+- [Funcionalidades de Asistente Taxista Salou](https://fxavigomez.es/asistente-taxista-salou/funciones/): Consultas, herramientas, acceso profesional y funciones según dispositivo, incluido Wear OS.
+- [Fuentes de información de Asistente Taxista Salou](https://fxavigomez.es/asistente-taxista-salou/fuentes/): Proveedores, enlaces originales y límites de actualización de los datos.
 - [Asistente Taxista Salou en Google Play](https://play.google.com/store/apps/details?id=com.taxisalou.app)
 - [Asistente Taxista Salou en App Store](https://apps.apple.com/es/app/asistente-taxista-salou/id6821425402)
 - [PlacaBlava](https://fxavigomez.es/placablava/): App en pruebas, todavía no publicada en las tiendas. Lee la matrícula azul de taxis y VTC en Cataluña y ayuda a comprobar en el registro oficial si tienen autorización en vigor. Aplicación independiente y no oficial.
