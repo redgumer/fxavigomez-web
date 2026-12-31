@@ -76,7 +76,9 @@
 - CSS añadido solo dentro de la página de privacidad, con relleno fluido y ajuste de `640px`. Se mantiene el diseño global.
 - Actualización única de `lastmod` del sitemap; no se alteran otros URLs.
 - **Pendiente de comprobación en navegador con recursos reales:** W3C validator, contrastes instrumentados, pruebas de teclado de extremo a extremo, capturas fieles móvil/escritorio y ausencia de desbordamiento en todas las anchuras. No dar por ejecutadas esas pruebas si no constan capturas y resultados reales.
-- **Vista previa real de Cloudflare:** no creada. La rama debe evaluarse localmente con el proceso existente del proyecto antes de aceptación; no desplegar en Cloudflare Pages.
+- **Previsualización de referencia:** se generaron capturas **ilustrativas** en Chromium (móvil de 390 px y escritorio de 1440 px) y una maqueta HTML local con los primeros apartados. Las capturas son de una recreación visual, **no** de una compilación fiel de la rama ni de Cloudflare; en esa maqueta no se observó desbordamiento horizontal en ninguno de los dos anchos. Para comprobar el CSS y el HTML reales queda pendiente servir `public/` desde un checkout y repetir las capturas.
+- **Contraste calculado en el nuevo bloque:** texto `#15130F` sobre `#F3F8F4`, **17,27:1**; acento `#8A5626` sobre `#F3F8F4`, **5,68:1** (contraste de color, no auditoría integral de accesibilidad).
+- **Vista previa real de Cloudflare:** no creada ni desplegada. Requiere revisión de la rama antes de aceptación; no desplegar en Cloudflare Pages.
 
 ## 8. Condición de aceptación
 
