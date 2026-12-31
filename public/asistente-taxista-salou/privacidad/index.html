@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Política de privacidad — Asistente Taxista Salou</title>
-  <meta name="description" content="Política de privacidad de Asistente Taxista Salou: datos tratados, servicios técnicos, conservación y derechos del usuario.">
+  <meta name="description" content="Privacidad de Asistente Taxista Salou en Android, Wear OS, iPhone y iPad: ubicación GPS, datos, sincronización del reloj y comunicaciones por correo.">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="theme-color" content="#14120F">
   <link rel="canonical" href="https://fxavigomez.es/asistente-taxista-salou/privacidad/">
@@ -42,6 +42,22 @@
     ]
   }
   </script>
+  <style>
+    /* WEB-ATS-02: resumen editorial exclusivo de la política de privacidad */
+    .privacy-commitment {
+      margin: 28px 0 32px;
+      padding: clamp(20px, 4vw, 28px);
+      border: 1px solid rgba(15, 56, 38, .20);
+      border-left: 4px solid var(--accent-ink);
+      border-radius: 16px;
+      background: #f3f8f4;
+      color: var(--l-text);
+    }
+    .privacy-commitment h2 { margin: 0 0 12px; font-size: clamp(1.35rem, 3vw, 1.8rem); line-height: 1.25; }
+    .privacy-commitment p { margin: 0; max-width: 68ch; color: var(--l-text); }
+    .privacy-commitment p + p { margin-top: 12px; }
+    @media (max-width: 640px) { .privacy-commitment { padding: 18px; border-radius: 12px; } }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -51,7 +67,12 @@
     <div class="legal-layout">
       <nav class="legal-nav" aria-label="Páginas de la aplicación"><a href="/asistente-taxista-salou/">Inicio</a><a href="/asistente-taxista-salou/privacidad/" aria-current="page">Privacidad</a><a href="/asistente-taxista-salou/terminos/">Condiciones</a><a href="/asistente-taxista-salou/eliminar-cuenta/">Eliminar cuenta</a></nav>
       <article class="legal">
-        <div class="metadata"><p><strong>Aplicación:</strong> Asistente Taxista Salou<br><strong>Marca/proyecto:</strong> Redgumer<br><strong>Responsable del tratamiento:</strong> Francesc Xavier Gómez Calero<br><strong>Plataformas:</strong> Android, Wear OS, iOS y iPadOS<br><strong>Contacto:</strong> <a href="mailto:redgumer@gmail.com">redgumer@gmail.com</a><br><strong>Última actualización:</strong> 11 de diciembre de 2026</p></div>
+        <div class="metadata"><p><strong>Aplicación:</strong> Asistente Taxista Salou<br><strong>Marca/proyecto:</strong> Redgumer<br><strong>Responsable del tratamiento:</strong> Francesc Xavier Gómez Calero<br><strong>Plataformas:</strong> Android, Wear OS, iOS y iPadOS<br><strong>Contacto:</strong> <a href="mailto:redgumer@gmail.com">redgumer@gmail.com</a><br><strong>Última actualización:</strong> 31 de diciembre de 2026</p></div>
+        <aside class="privacy-commitment" aria-labelledby="privacy-commitment-title">
+          <h2 id="privacy-commitment-title">Tu ubicación es privada</h2>
+          <p>Hemos diseñado las nuevas versiones de Asistente Taxista Salou para que puedas trabajar sin compartir tu posición GPS. En los clientes nuevos revisados, la aplicación no pide acceso a la ubicación ni sigue los desplazamientos del conductor.</p>
+          <p>Los mapas muestran <strong>lugares públicos</strong>, no dónde te encuentras. Algunas versiones antiguas todavía instaladas o distribuidas pueden funcionar de otra forma. Los servicios externos, como mapas o acceso con Google, pueden tratar la dirección IP según sus propias condiciones; lo explicamos más abajo.</p>
+        </aside>
         <h2>1. Finalidades del tratamiento</h2>
         <p>Francesc Xavier Gómez Calero es el responsable del tratamiento. Redgumer es la marca del proyecto.</p>
         <p>Tratamos datos para crear y gestionar cuentas, autenticar al usuario y mantener su sesión, asignar y aplicar roles y permisos y tramitar solicitudes de acceso profesional. También los utilizamos para proteger el servicio y prevenir usos indebidos, atender consultas, sugerencias e informes de errores, diagnosticar problemas, mantener y mejorar técnicamente la aplicación y tramitar solicitudes de eliminación de cuenta y de ejercicio de derechos de privacidad.</p>
@@ -76,17 +97,34 @@
         </ul>
         <p>Para gestionar el acceso son necesarios los datos que permiten identificar y autenticar la cuenta, como el correo y el identificador de usuario, y, para las funciones restringidas, los datos necesarios para comprobar la autorización. Sin ellos no se podrá gestionar el inicio de sesión o, según el caso, conceder acceso a la función restringida. Enviar sugerencias o informes de errores es voluntario.</p>
 
-        <h2>4. Ubicación y cartografía</h2>
-        <p>Las nuevas versiones de Asistente Taxista Salou no solicitan ni consultan la posición precisa o aproximada del dispositivo. La aplicación no realiza geolocalización propia mediante IP ni seguimiento geográfico del usuario. Algunas versiones anteriores todavía distribuidas pueden contar con permisos de ubicación para funciones de proximidad. En las versiones con ordenación de desfibriladores por proximidad, ese cálculo se realiza en el dispositivo al usar la función. Las coordenadas de las fichas DEA corresponden a desfibriladores municipales.</p>
-        <p>En Android, cuando está disponible el mapa DEA, la aplicación utiliza MapLibre como componente cartográfico y abre una vista centrada en Salou. OpenFreeMap y su infraestructura de distribución reciben la dirección IP de la conexión y las peticiones del área visible para servir el mapa. Esa área describe la parte del mapa que se está consultando y no equivale a la posición del dispositivo.</p>
-        <p>En iOS y iPadOS se utiliza MapKit. En estas plataformas, Google Sign-In puede estimar una ubicación general a partir de la IP, por ejemplo, para prevenir el fraude. Esa estimación la realiza Google sin que la app utilice el GPS para ello.</p>
-        <p>Cuando está disponible, «Cómo llegar» entrega exclusivamente las coordenadas públicas del destino seleccionado a la aplicación externa de navegación. En iPhone y iPad se abre Apple Maps. El servicio externo aplica su propia política de privacidad.</p>
+        <h2>4. Comunicaciones por correo electrónico</h2>
+        <p>Podemos utilizar el correo asociado a tu cuenta, obtenido al registrarte o iniciar sesión mediante un proveedor de identidad, para comunicaciones relacionadas con la aplicación. La dirección que nos escribas para una consulta o una solicitud se utilizará también para responder a esa gestión. No se considera que aceptes publicidad por el simple hecho de crear una cuenta o instalar la app.</p>
+        <ul>
+          <li><strong>Mensajes necesarios para el servicio:</strong> avisos relevantes sobre el acceso a tu cuenta, incidencias de seguridad, cambios imprescindibles, gestión de solicitudes y otras comunicaciones directamente necesarias para atender el servicio solicitado. Su tratamiento se basa, según el caso, en el artículo 6.1.b del RGPD, en una obligación legal (6.1.c) o en un interés legítimo de seguridad debidamente justificado (6.1.f).</li>
+          <li><strong>Comunicaciones voluntarias:</strong> novedades del proyecto, nuevas funciones, mejoras de la aplicación, actualizaciones de información operativa o comunicaciones promocionales que no resulten necesarias para prestar el servicio. Para enviarlas se necesita una autorización válida (artículo 6.1.a del RGPD y artículo 21 de la LSSI), salvo que en el caso concreto se cumplan <em>todos</em> los requisitos de la excepción por relación contractual previa del artículo 21.2 de la LSSI, junto con una base jurídica válida del RGPD y la posibilidad efectiva de oposición. No se presume esa excepción por tener una cuenta.</li>
+        </ul>
+        <p>Antes de usar una dirección para comunicaciones voluntarias, se verificará la base jurídica, la información facilitada al usuario y, cuando corresponda, la prueba del consentimiento. La publicación o actualización de esta política no autoriza envíos promocionales anteriores ni futuros por sí sola.</p>
+        <p>Los mensajes se remitirán desde el servicio de correo que se utilice para las comunicaciones del proyecto; ese proveedor tratará los datos de entrega necesarios conforme a sus condiciones aplicables. Cuando se contacte con varios destinatarios, sus direcciones no deberán exponerse entre sí: se emplearán mensajes individualizados o copia oculta (CCO). No publicamos aquí el nombre de un proveedor específico de envíos masivos porque no se ha verificado la contratación o activación de ninguno.</p>
+        <p><strong>Baja gratuita de mensajes voluntarios:</strong> responde a cualquiera de esos correos con la palabra <strong>BAJA</strong> o escribe a <a href="mailto:redgumer@gmail.com?subject=BAJA%20comunicaciones%20Asistente%20Taxista%20Salou">redgumer@gmail.com</a>. Dejaremos de enviar comunicaciones voluntarias a la dirección afectada tras tramitar la solicitud. Se conservará únicamente la información mínima necesaria para respetar la oposición y evitar nuevos envíos indebidos, durante el tiempo justificado para esa finalidad. Puedes retirar tu consentimiento u oponerte en cualquier momento.</p>
+        <p><strong>Dejar de recibir correos voluntarios no elimina tu cuenta</strong> ni impide utilizar Asistente Taxista Salou. Una solicitud de eliminación de cuenta sigue un <a href="/asistente-taxista-salou/eliminar-cuenta/">procedimiento distinto</a>. Los mensajes necesarios para la seguridad o para una gestión solicitada pueden continuar si existe la base jurídica correspondiente.</p>
 
-        <h2>5. TaxiData y almacenamiento local</h2>
+        <h2>5. Ubicación, GPS y cartografía</h2>
+        <p><strong>En las nuevas versiones de los clientes revisados</strong>, Asistente Taxista Salou no solicita autorización para conocer la ubicación precisa, aproximada ni en segundo plano, no consulta la posición GPS del dispositivo, no sigue al conductor y no registra sus trayectos ni crea historiales personales de recorridos. La integración revisada no envía coordenadas del usuario a Firebase ni a servidores del proyecto y no realiza geolocalización propia mediante la dirección IP. Los manifiestos fuente nuevos de Android y Wear OS retiran expresamente los tres permisos de ubicación; el cliente iOS/iPadOS revisado no invoca las APIs de localización del usuario.</p>
+        <p><strong>Versiones anteriores:</strong> algunos paquetes que continúen instalados o distribuidos, especialmente en Wear OS, pueden conservar permisos de ubicación y funciones de proximidad. En esas versiones, la búsqueda de desfibriladores próximos podía usar la posición únicamente para calcular distancias localmente al solicitarlo; no debe confundirse esa conducta histórica con la de las nuevas versiones. La retirada de un permiso del código fuente no actualiza automáticamente una versión que ya está instalada.</p>
+        <p><strong>Coordenadas de destinos:</strong> las ubicaciones de desfibriladores (DEA), establecimientos y otros lugares del catálogo son datos de lugares públicos, no de la posición del usuario. El mapa DEA para Android utiliza MapLibre y OpenFreeMap con vista inicial fija en Salou. OpenFreeMap y su infraestructura reciben solicitudes del área visible y pueden tratar la dirección IP de la conexión para entregar mapas o gestionar seguridad e incidencias. Consultar un área del mapa no significa que la aplicación le haya enviado el GPS del dispositivo.</p>
+        <p>En iOS y iPadOS el mapa se presenta mediante MapKit. Los proveedores de mapas y autenticación pueden tratar información de conexión según sus propias políticas. En particular, Google Sign-In puede tratar datos de ubicación general inferida de la IP para prevenir abusos; esto no supone que Asistente Taxista Salou consulte el GPS. No garantizamos que los proveedores externos desconozcan la IP ni controlamos sus políticas de conservación.</p>
+        <p>Al elegir voluntariamente <strong>«Cómo llegar»</strong>, la aplicación facilita al servicio externo de navegación las coordenadas públicas del <em>destino seleccionado</em>, no el origen obtenido por GPS. En iPhone y iPad se abre Apple Maps; el servicio elegido puede, por su cuenta y con sus permisos, determinar tu ubicación conforme a su propia política.</p>
+
+        <h2>6. Wear OS: sincronización con el teléfono</h2>
+        <p>La aplicación para relojes Wear OS funciona como complemento de un teléfono Android vinculado, no como una fuente independiente de datos operativos. Usa <strong>Wear OS Data Layer</strong> para recibir desde el móvil información de consultas y avisos, como vuelos, trenes, farmacia, mercadillos y catálogos públicos de DEA, junto con las marcas de actualización. No incorpora datos de ubicación del usuario en esos mensajes.</p>
+        <p>El reloj puede conservar temporalmente una copia privada de la última información recibida para mostrarla sin conexión. Si falta conexión, una actualización no se confirma o los datos están desactualizados, se muestra esa limitación; la información antigua no debe interpretarse como actual. Las preferencias de avisos de vuelos, trenes y farmacia se pueden consultar o proponer desde el reloj, pero el teléfono aplica y confirma los cambios. La gestión de alarmas y la entrega de notificaciones dependen del teléfono y del sistema operativo.</p>
+        <p>Cuando se cierra sesión en el teléfono y se sincroniza el cambio, el reloj deja de ofrecer los datos operativos de la sesión y marca el estado como desconectado. Algunas preferencias de avisos se conservan para facilitar la configuración posterior; el catálogo municipal público de desfibriladores puede seguir almacenado. Si el reloj permanece desconectado durante el cierre, puede conservar temporalmente datos previos hasta recibir la actualización; la caché no constituye una sesión independiente con acceso autorizado. Los nuevos clientes revisados no solicitan ni recopilan coordenadas GPS del reloj.</p>
+
+        <h2>7. TaxiData y almacenamiento local</h2>
         <p>En las plataformas que permiten la importación, eliges o compartes voluntariamente el archivo <code>TaxiData.zip</code>. La aplicación obtiene acceso al documento seleccionado, valida su contenido y guarda los datos importados en su almacenamiento privado. Ese acceso se limita al documento y no da acceso general al almacenamiento ni a tu cuenta de Drive. Este flujo de importación no transmite TaxiData al desarrollador ni a Firebase.</p>
         <p>El archivo original permanece bajo tu control. Puedes gestionar las copias importadas con las funciones disponibles en tu plataforma. La gestión de los archivos locales es independiente de la eliminación de la cuenta. Las preferencias y los avisos locales se gestionan según las funciones de cada plataforma. Por ejemplo, la configuración del modo turno, la guía inicial y la última versión vista, cuando existen, se guardan en el dispositivo y no se envían a Firestore.</p>
 
-        <h2>6. Proveedores externos</h2>
+        <h2>8. Proveedores externos</h2>
         <p>La aplicación utiliza los siguientes servicios según la plataforma, la versión y la función.</p>
         <ul>
           <li>Google, Microsoft y Apple proporcionan métodos de inicio de sesión donde están habilitados. Cada proveedor puede actuar como responsable independiente para la gestión de su propia cuenta y para los tratamientos que decide conforme a su política.</li>
@@ -97,32 +135,32 @@
         </ul>
         <p>Consulta la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>, la <a href="https://firebase.google.com/support/privacy">información de privacidad de Firebase</a>, la <a href="https://privacy.microsoft.com/privacystatement">declaración de privacidad de Microsoft</a>, la <a href="https://www.apple.com/legal/privacy/">política de privacidad de Apple</a> y la <a href="https://openfreemap.org/privacy/">política de privacidad de OpenFreeMap</a>.</p>
 
-        <h2>7. Transferencias internacionales</h2>
+        <h2>9. Transferencias internacionales</h2>
         <p>El uso de estos servicios puede implicar que los datos se traten o que se acceda a ellos desde fuera del Espacio Económico Europeo. El mecanismo aplicable depende del servicio, la entidad receptora y el destino. Cuando una decisión de adecuación de la Comisión Europea cubra la transferencia, esta podrá basarse en dicha decisión. En los demás casos que requieran garantías adecuadas podrán utilizarse cláusulas contractuales tipo de la Comisión Europea y, cuando proceda, medidas suplementarias. Puedes solicitar información sobre el mecanismo aplicable y una copia de las garantías que correspondan en <a href="mailto:redgumer@gmail.com">redgumer@gmail.com</a>.</p>
 
-        <h2>8. Publicidad y analítica</h2>
+        <h2>10. Publicidad y analítica</h2>
         <p>Asistente Taxista Salou no vende datos personales, no incorpora publicidad comercial y no realiza seguimiento publicitario propio ni utiliza herramientas propias de analítica de comportamiento del usuario. Los proveedores técnicos pueden tratar información de seguridad, funcionamiento, mantenimiento, diagnóstico o análisis conforme a las condiciones y políticas de sus servicios. Actualmente no hay pagos ni compras dentro de la aplicación.</p>
 
-        <h2>9. Conservación de datos</h2>
+        <h2>11. Conservación de datos</h2>
         <p>Los datos de cuenta se conservarán mientras resulten necesarios para prestar el servicio, mantener la cuenta, gestionar autorizaciones y cumplir las obligaciones aplicables.</p>
         <p>Las sugerencias y los informes de errores se conservarán durante un máximo de 24 meses desde su resolución, salvo cuando resulte necesario conservarlos durante más tiempo para cumplir obligaciones legales o para el ejercicio y defensa de reclamaciones. Transcurrido el periodo aplicable, los datos deberán eliminarse o anonimizarse de forma irreversible.</p>
 
-        <h2>10. Seguridad</h2>
+        <h2>12. Seguridad</h2>
         <p>La aplicación utiliza mecanismos de autenticación y controles de acceso para que las funciones y los datos sujetos a permisos queden limitados al rol y al estado de autorización que correspondan. Se aplican medidas técnicas y organizativas acordes al tratamiento, incluido limitar el acceso administrativo a quienes lo necesitan y verificar la identidad cuando procede para proteger la cuenta y sus datos.</p>
 
-        <h2>11. Derechos de protección de datos</h2>
+        <h2>13. Derechos de protección de datos</h2>
         <p>Puedes ejercer, cuando proceda, los derechos de acceso, rectificación, supresión, limitación del tratamiento, oposición y portabilidad, así como retirar el consentimiento en cualquier momento cuando sea la base del tratamiento. La retirada no afecta a la licitud del tratamiento anterior.</p>
         <p>Escribe a <a href="mailto:redgumer@gmail.com">redgumer@gmail.com</a>. Puede ser necesario verificar tu identidad. También puedes presentar una reclamación ante la <a href="https://www.aepd.es/">Agencia Española de Protección de Datos</a>.</p>
         <p>Actualmente no se ofrece un procedimiento específico de eliminación parcial de datos manteniendo la cuenta. Esto no limita tus derechos de protección de datos.</p>
 
-        <h2>12. Eliminación de cuenta</h2>
+        <h2>14. Eliminación de cuenta</h2>
         <p>En las versiones que incorporan la eliminación autenticada, puedes solicitarla desde la aplicación tras confirmar la acción y volver a identificarte mediante un método vinculado. Si tu cuenta está vinculada a Apple, realiza el proceso desde la aplicación en iPhone o iPad y sigue la autorización de Apple para que pueda revocarse el acceso de «Iniciar sesión con Apple». La eliminación solo se da por completada si la aplicación confirma el resultado.</p>
         <p>Las opciones disponibles dependen de la versión. Consulta la <a href="/asistente-taxista-salou/eliminar-cuenta/">página pública de eliminación de cuenta</a> para ver los pasos y el contacto si no puedes acceder a la aplicación. El uso de la app se regula también mediante las <a href="/asistente-taxista-salou/terminos/">Condiciones del servicio</a>.</p>
 
-        <h2>13. Cambios futuros</h2>
+        <h2>15. Cambios futuros</h2>
         <p>Esta política se revisará cuando cambien los tratamientos, los proveedores, las funcionalidades o los requisitos aplicables.</p>
 
-        <h2>14. Aviso de independencia</h2>
+        <h2>16. Aviso de independencia</h2>
         <p>Asistente Taxista Salou es una aplicación independiente y no oficial de Redgumer. No pertenece ni está afiliada a ninguna asociación, emisora, administración pública ni entidad oficial del taxi.</p>
       </article>
     </div>
